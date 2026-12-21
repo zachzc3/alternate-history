@@ -40,7 +40,7 @@ Browse by [Era](by-era.md) or [Region](by-region.md).
 - [ ] **31.** African Americans Go to Liberia *(listed as "AA go to Liberia")*
 - [ ] **32.** Swedish Colonies
 - [ ] **33.** America Stays Germanized
-- [ ] **34.** America Wins the War of 1812
+- [x] **34.** America Wins the War of 1812 — [View Scenario](../scenarios/us-victory-war-of-1812/README.md)
 - [ ] **35.** Quebec Breaks Free
 - [ ] **36.** Scotland Marries Norway
 - [ ] **37.** Castile Marries Portugal
