@@ -97,10 +97,8 @@ function parseScenarioReadme(md) {
 async function loadScenarios() {
   if (state.scenarios) return state.scenarios;
   const md = await getText('README.md');
-  // Scenarios listed in data/new-scenarios.md (same table format) show up here too.
-  const extra = await getText('data/new-scenarios.md').catch(() => '');
   const list = [];
-  for (const row of (md + '\n' + extra).split('\n')) {
+  for (const row of md.split('\n')) {
     if (!/^\|\s*\[/.test(row)) continue;
     const cells = row.split('|').slice(1, -1).map(c => c.trim());
     const m = cells[0].match(/\[\*{0,2}(.+?)\*{0,2}\]\((?:\.\.\/)?(scenarios\/([^/)]+)[^)]*)\)/);

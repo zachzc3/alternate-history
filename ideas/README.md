@@ -12,9 +12,9 @@ Browse by [Era](by-era.md) or [Region](by-region.md).
 - [ ] **3.** Byzantine-Hungarian Union
 - [ ] **4.** No Robespierre
 - [ ] **5.** No Manifest Destiny
-- [ ] **6.** Nixon Wins 1960
+- [x] **6.** Nixon Wins 1960 — [View Scenario](../scenarios/nixon-wins-1960/README.md)
 - [ ] **7.** Texas Secedes *(listed as "Texas Succeeds")*
-- [ ] **8.** Russia Stays in North America
+- [x] **8.** Russia Stays in North America — [View Scenario](../scenarios/russia-stays-in-north-america/README.md)
 - [ ] **9.** Whites Win the Russian Civil War
 - [ ] **10.** San Andreas Megaearthquake
 - [ ] **11.** No JFK Assassination
@@ -24,7 +24,7 @@ Browse by [Era](by-era.md) or [Region](by-region.md).
 - [ ] **15.** Commonwealth Dominates
 - [ ] **16.** Early Lincoln Assassination
 - [ ] **17.** Scotland Free
-- [ ] **18.** Julius Caesar Not Assassinated
+- [x] **18.** Julius Caesar Not Assassinated — [View Scenario](../scenarios/julius-caesar-not-assassinated/README.md)
 - [ ] **19.** No Pearl Harbor
 - [ ] **20.** Russian Victory in WWII *(verify title)*
 - [ ] **21.** Russia Wins the Crimean War

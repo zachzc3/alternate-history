@@ -11,6 +11,9 @@ A collection of "what if?" alternate history scenarios, worldbuilding notes, tou
 | [**US Victory in the War of 1812**](scenarios/us-victory-war-of-1812/README.md) | A wider Nordic front keeps Britain tied down against Napoleon; the US annexes Canada by 1814. | Napoleonic Wars (1807–1820) |
 | [**An American Lost in Paris**](scenarios/an-american-lost-in-paris/README.md) | The Anglosphere Divide sends the US into WWI alongside the Central Powers — leaving an American soldier in occupied Paris. | World War I (1916+) |
 | [**Hitler Flu**](scenarios/hitler-flu/README.md) | A catastrophic pandemic erupts in occupied Anhui, China in October 1942, killing over 756 million by April 1943. | World War II (1942–1943) |
+| [**Julius Caesar Not Assassinated**](scenarios/julius-caesar-not-assassinated/README.md) | Caesar skips the Senate on the Ides of March, 44 BC, then conquers Dacia, Mesopotamia and Germania to the Elbe. | Late Roman Republic (44 BC – AD 100) |
+| [**Russia Stays in North America**](scenarios/russia-stays-in-north-america/README.md) | Russia refuses to sell Alaska in 1867; after 1922 it becomes a White Russian state, a "Russian Taiwan" in America. | 19th Century to Modern (1867–2010) |
+| [**Nixon Wins 1960**](scenarios/nixon-wins-1960/README.md) | Nixon carries Illinois, Texas and Missouri; Castro falls, JFK lives, and Bobby Kennedy wins in 1968. | Cold War (1960–1976) |
 
 ## Ideas Backlog
 
@@ -33,9 +36,16 @@ alternate-history/
 │   ├── american-imperial-empire/
 │   ├── an-american-lost-in-paris/
 │   ├── hitler-flu/
+│   ├── julius-caesar-not-assassinated/
+│   ├── nixon-wins-1960/
+│   ├── russia-stays-in-north-america/
 │   └── us-victory-war-of-1812/
-└── templates/
-    └── scenario-template.md
+├── templates/
+│   ├── scenario-template.md
+│   └── world-template.md
+├── data/                 (base maps and US state outlines for the map tab)
+├── tools/build_maps.py   (rebuilds map data)
+└── backups/              (earlier versions of the site)
 ```
 
 ## Website
@@ -48,6 +58,9 @@ This repo is also a website (`index.html` + `assets/`). It reads these markdown 
   - A new scenario appears once it's added to the **Scenarios** table above. Its tabs come from the files listed in its own `README.md`.
   - Ideas come from `ideas/README.md`, `by-era.md` and `by-region.md`.
   - Story map pins come from the coordinates column in `ideas/short-story-concepts.md`.
+  - A scenario's **Map, Real vs. alt, Butterfly effect, Artifacts and Script** tabs come from its `world.json`. See [`templates/world-template.md`](templates/world-template.md). The **Atlas** page lists every scenario with a map.
+  - Map regions are built with `python3 tools/build_maps.py` (needs `pip install shapely`). Real borders come from [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0).
+- **Test page:** `beta.html` loads the same site, for trying changes before they go live.
 
 ## Starting a New Scenario
 
