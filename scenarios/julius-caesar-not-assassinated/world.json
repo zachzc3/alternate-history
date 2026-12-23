@@ -40,7 +40,9 @@
    }
   ],
   "regions": "regions.geojson",
-  "merge": {},
+  "merge": {
+   "Roman Empire": "Rome"
+  },
   "colors": {
    "Roman Republic": "#a8323e",
    "Roman Empire": "#a8323e",
@@ -50,7 +52,8 @@
    "Ptolemaic Egypt": "#6fb3a8",
    "Egypt (Roman client)": "#c96a74",
    "Nabatean Kingdom": "#b58fc2",
-   "Britons": "#8ab0a0"
+   "Britons": "#8ab0a0",
+   "Rome": "#a8323e"
   },
   "regionDefs": [
    {
@@ -238,7 +241,7 @@
    {
     "t": -43,
     "region": "dacia",
-    "owner": "Roman Republic"
+    "owner": "Rome"
    },
    {
     "t": -40,
@@ -246,27 +249,17 @@
      "armenia",
      "mesopotamia"
     ],
-    "owner": "Roman Republic"
+    "owner": "Rome"
    },
    {
     "t": -34,
     "region": "germania",
-    "owner": "Roman Republic"
-   },
-   {
-    "t": -27,
-    "regions": [
-     "dacia",
-     "armenia",
-     "mesopotamia",
-     "germania"
-    ],
-    "owner": "Roman Empire"
+    "owner": "Rome"
    },
    {
     "t": 14,
     "region": "egypt",
-    "owner": "Roman Empire"
+    "owner": "Rome"
    },
    {
     "t": 100,
