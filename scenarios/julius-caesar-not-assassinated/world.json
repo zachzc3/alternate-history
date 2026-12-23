@@ -496,7 +496,7 @@
    {
     "t": 117,
     "real": "Hadrian gives up Mesopotamia and Armenia.",
-    "alt": "Rome has held Mesopotamia for 157 years.",
+    "alt": "Rome has held Mesopotamia for 156 years.",
     "key": true
    }
   ]
@@ -743,6 +743,7 @@
  },
  "script": {
   "hook": "On the Ides of March, 44 BC, Julius Caesar was supposed to die. What if he just stayed home?",
-  "outro": "Rome on the Elbe and the Tigris, and maybe a Europe that speaks Latin from Lisbon to Berlin. Should Caesar have lived? Tell me in the comments."
+  "outro": "Rome on the Elbe and the Tigris, and maybe a Europe that speaks Latin from Lisbon to Berlin. Should Caesar have lived? Tell me in the comments.",
+  "title": "What if Julius Caesar Survived the Ides of March?"
  }
 }

@@ -202,9 +202,9 @@ async function viewHome() {
   <h2 class="section">Points of divergence</h2>
   <p class="section-sub">Where each timeline splits from ours.</p>
   <div class="podline"><div class="axis"></div>
-    ${scen.filter(s => s.podYear < 9999).map(s => `
-      <a class="pod" href="#/s/${s.slug}" style="left:${pos(s.podYear)}%">
-        <span class="yr">${s.podYear}</span><span class="dot"></span><span class="lbl">${esc(s.title)}</span></a>`).join('')}
+    ${scen.filter(s => s.podYear < 9999).map((s, i, all) => `
+      <a class="pod" href="#/s/${s.slug}" style="left:${all.length > 1 ? 7 + 86 * i / (all.length - 1) : 50}%">
+        <span class="yr">${esc(yearLabel(s.podYear))}</span><span class="dot"></span><span class="lbl">${esc(s.title)}</span></a>`).join('')}
   </div>
 
   <a class="atlas-strip" href="#/atlas">
@@ -280,6 +280,7 @@ async function viewScenario(slug, file) {
   const doc = document.getElementById('doc');
   if (file && file.startsWith('@')) {
     doc.className = 'world-view';
+    app.querySelector('.scen-head').classList.add('compact');
     if (file === '@map' && w && w.map) await renderWorldMap(doc, slug, w);
     else if (file === '@compare' && w && w.compare) renderCompare(doc, w);
     else if (file === '@butterfly' && w && w.butterfly) renderButterfly(doc, w);

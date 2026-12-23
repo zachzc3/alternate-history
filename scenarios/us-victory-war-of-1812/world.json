@@ -1,164 +1,1039 @@
 {
-  "map": {
-    "title": "North America and Europe, 1807–1820",
-    "kind": "Borders",
-    "start": 1807, "end": 1820, "step": 1, "tickEvery": 13,
-    "view": { "center": [52, -35], "zoom": 2.5 },
-    "bases": [
-      { "from": 1807, "file": "data/basemaps/world_1800.geojson", "label": "real borders of 1800" },
-      { "from": 1815, "file": "data/basemaps/world_1815.geojson", "label": "real borders of 1815" }
-    ],
-    "regions": "regions.geojson",
-    "merge": {
-      "UK": "British Empire", "United Kingdom of Great Britain and Ireland": "British Empire", "Canada": "British Empire",
-      "Rupert's Land": "British Empire", "Acadian Peninsula (UK)": "British Empire", "Kingdom of Ireland": "British Empire",
-      "United States of America": "United States", "Russian Empire": "Russian Empire", "Sweden–Norway": "Sweden–Norway",
-      "Denmark-Norway": "Denmark–Norway", "Finnmark": "Denmark–Norway"
-    },
-    "colors": {
-      "United States": "#5b8ee0", "US-occupied Canada": "#8fb3ec", "British Empire": "#c8463d", "French Empire": "#7b5cc4",
-      "French-occupied": "#a993dd", "Bonaparte Portugal": "#a993dd", "Russian Empire": "#4f9a5a", "Sweden": "#e0c040",
-      "Sweden–Norway": "#e0c040", "Denmark–Norway": "#e08a3c", "Portugal": "#3c9e8c", "Spain": "#d9b25a", "Austrian Empire": "#e8e0c8"
-    },
-    "regionDefs": [
-      { "id": "bna-1800", "name": "British North America", "base": 1800, "names": ["Quebec"] },
-      { "id": "upper-canada", "name": "Upper Canada", "base": 1815, "names": ["Canada"],
-        "mask": [[-90,46],[-90,49.5],[-79.5,49.5],[-74.4,45.6],[-74.4,44.9],[-79,43],[-83.5,41.5],[-90,46]] },
-      { "id": "lower-canada", "name": "Lower Canada (Quebec)", "base": 1815, "names": ["Canada"],
-        "mask": [[-79.5,49.5],[-79.5,53],[-64,53],[-57.1,51.4],[-64,48.7],[-67.5,48],[-69.2,47.4],[-70.6,45],[-74.4,44.9],[-74.4,45.6],[-79.5,49.5]],
-        "minus": ["upper-canada"] },
-      { "id": "napoleon-north", "name": "Low Countries and German coast", "base": 1815,
-        "mask": [[2.5,51],[3.3,51.4],[4.5,53.5],[7.2,53.6],[8.5,53.9],[10.5,54],[10.8,53.4],[8.5,52.3],[6.8,51],[6.2,49.6],[2.5,51]] },
-      { "id": "napoleon-italy", "name": "Northwest Italy", "base": 1815,
-        "mask": [[6.6,45],[7,46.2],[8.5,46.4],[9.5,45.2],[11,44.4],[12.5,42.5],[13,41.6],[11,42],[9,44],[7.5,43.8],[6.6,45]] },
-      { "id": "portugal", "name": "Portugal", "base": 1815, "names": ["Portugal"] },
-      { "id": "denmark", "name": "Denmark", "base": 1815, "mask": [[8,54.6],[8,57.8],[10.8,57.9],[12.8,56.2],[12.7,54.4],[9.6,54.4],[8,54.6]] },
-      { "id": "norway", "name": "Norway", "base": 1815, "names": ["Sweden–Norway"],
-        "mask": [[4.5,57.8],[7,57.8],[11.2,58.8],[12.2,60.4],[12.6,61.5],[12,63.2],[14,64.4],[14.6,66],[16.2,67.9],[18.6,69],[20.5,69.1],[22,68.6],[25,68.6],[27,69.9],[31.5,70],[31.5,71.6],[3,71.6],[4.5,57.8]] },
-      { "id": "sweden", "name": "Sweden", "base": 1815, "names": ["Sweden–Norway"], "minus": ["norway"] },
-      { "id": "finland-west", "name": "Western Finland", "base": 1815,
-        "mask": [[20.4,59.6],[26,60.2],[26,69.2],[24,68.6],[21,69.1],[21.2,63],[20.4,59.6]] },
-      { "id": "finland-east", "name": "Eastern Finland", "base": 1815,
-        "mask": [[26,60.2],[28.8,60.4],[29.8,61.2],[31.6,62.9],[29.6,64.5],[30,67],[28.8,69],[26,69.2],[26,60.2]] }
-    ],
-    "changes": [
-      { "t": 1807, "until": 1815, "view": "both", "region": "bna-1800", "owner": "British Empire" },
-      { "t": 1807, "until": 1814, "view": "both", "regions": ["napoleon-north", "napoleon-italy"], "owner": "French Empire" },
-      { "t": 1809, "until": 1815, "view": "real", "regions": ["finland-west", "finland-east"], "owner": "Russian Empire" },
-
-      { "t": 1808, "region": "denmark", "owner": "French-occupied" },
-      { "t": 1809, "region": "portugal", "owner": "French-occupied" },
-      { "t": 1810, "region": "portugal", "owner": "Bonaparte Portugal" },
-      { "t": 1810, "region": "norway", "owner": "French-occupied" },
-      { "t": 1811, "regions": ["sweden", "finland-west", "finland-east"], "owner": "French-occupied" },
-      { "t": 1811, "region": "upper-canada", "owner": "US-occupied Canada" },
-      { "t": 1812, "region": "lower-canada", "owner": "US-occupied Canada" },
-      { "t": 1814, "regions": ["upper-canada", "lower-canada"], "owner": "United States" },
-      { "t": 1814, "region": "finland-east", "owner": "Russian Empire" },
-      { "t": 1815, "region": "portugal", "owner": "Portugal" },
-      { "t": 1815, "region": "finland-west", "owner": "Sweden" },
-      { "t": 1815, "region": "sweden", "owner": "Sweden" },
-      { "t": 1815, "region": "norway", "owner": "French-occupied" },
-      { "t": 1815, "region": "denmark", "owner": "French-occupied" },
-      { "t": 1818, "regions": ["denmark", "norway"], "owner": "Denmark–Norway" }
-    ],
-    "events": [
-      { "t": 1807, "title": "Denmark-Norway says no to Napoleon", "text": "The Danes refuse to hand over their fleet and join Sweden and Britain against France. France invades Schleswig-Holstein.", "at": [55.5, 9.5] },
-      { "t": 1808, "title": "Battle of Kolding", "text": "The Grande Armée crushes the Danish-Norwegian and Swedish armies, though a British-Danish fleet wins at the Samsø Belt and Danish guerrillas keep fighting.", "at": [55.49, 9.47] },
-      { "t": 1809, "title": "Lisbon and Copenhagen fall", "text": "Portugal's royal family escapes to Brazil and Denmark's to Oslo. Wellesley is sent to Norway, not Portugal.", "at": [38.72, -9.14] },
-      { "t": 1810, "title": "Oslo falls and America declares war", "text": "Napoleon lands in Norway and takes Oslo. With Britain stretched thin, the United States declares war to take Canada.", "at": [59.91, 10.75] },
-      { "t": 1811, "title": "The US takes southern Canada", "text": "American armies overrun Upper Canada while Napoleon takes Stockholm and Helsinki and Sweden capitulates.", "at": [43.65, -79.38] },
-      { "t": 1812, "title": "Quebec falls", "text": "The United States captures Quebec. In Europe, Napoleon besieges St. Petersburg and marches on Moscow.", "at": [46.81, -71.21] },
-      { "t": 1813, "title": "Retreat from Moscow", "text": "Napoleon finds Moscow burned and turns back. Austria besieges him at Regensburg, but he forces Austria into peace again.", "at": [55.75, 37.62] },
-      { "t": 1814, "title": "Britain cedes Canada", "text": "**Britain is forced to cede Canada to the United States.** Anglo-Russian forces clear Finland and Russia keeps the eastern half.", "at": [45.42, -75.7] },
-      { "t": 1815, "title": "Napoleon is killed in Bavaria", "text": "France falls into chaos. Portugal is freed and Sweden takes back western Finland.", "at": [48.77, 11.42] },
-      { "t": 1818, "title": "The French are pushed home", "text": "After losing battle after battle, the French fall back to fight in France itself. Norway and Denmark are reunited.", "at": [50.6, 4.4] },
-      { "t": 1820, "title": "Paris is sacked", "text": "France returns to its original borders. Britain comes out of the wars greatly reduced, and the United States runs from the Gulf to Hudson Bay.", "at": [48.86, 2.35] }
-    ],
-    "realEvents": [
-      { "t": 1807, "title": "Britain bombards Copenhagen", "text": "Britain seizes the Danish fleet, pushing Denmark-Norway into Napoleon's camp." },
-      { "t": 1809, "title": "Russia takes Finland", "text": "After the Finnish War, Sweden cedes Finland to Russia." },
-      { "t": 1812, "title": "The War of 1812 begins", "text": "The US declares war on Britain. Its invasions of Canada fail, and Napoleon's march on Moscow ends in disaster." },
-      { "t": 1814, "title": "Treaty of Ghent", "text": "The war ends with no change in borders. Denmark hands Norway to Sweden." },
-      { "t": 1815, "title": "Waterloo", "text": "Napoleon is defeated and exiled to Saint Helena. The Congress of Vienna redraws Europe." }
-    ]
+ "map": {
+  "title": "North America and Europe, 1807–1820",
+  "kind": "Borders",
+  "start": 1807,
+  "end": 1820,
+  "step": 1,
+  "tickEvery": 13,
+  "view": {
+   "center": [
+    52,
+    -35
+   ],
+   "zoom": 2.5
   },
-
-  "compare": {
-    "pod": 1807,
-    "podLabel": "Denmark refuses Napoleon",
+  "bases": [
+   {
+    "from": 1807,
+    "file": "data/basemaps/world_1800.geojson",
+    "label": "real borders of 1800"
+   },
+   {
+    "from": 1815,
+    "file": "data/basemaps/world_1815.geojson",
+    "label": "real borders of 1815"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "UK": "British Empire",
+   "United Kingdom of Great Britain and Ireland": "British Empire",
+   "Canada": "British Empire",
+   "Rupert's Land": "British Empire",
+   "Acadian Peninsula (UK)": "British Empire",
+   "Kingdom of Ireland": "British Empire",
+   "United States of America": "United States",
+   "Russian Empire": "Russian Empire",
+   "Sweden–Norway": "Sweden–Norway",
+   "Denmark-Norway": "Denmark–Norway",
+   "Finnmark": "Denmark–Norway"
+  },
+  "colors": {
+   "United States": "#5b8ee0",
+   "US-occupied Canada": "#8fb3ec",
+   "British Empire": "#c8463d",
+   "French Empire": "#7b5cc4",
+   "French-occupied": "#a993dd",
+   "Bonaparte Portugal": "#a993dd",
+   "Russian Empire": "#4f9a5a",
+   "Sweden": "#e0c040",
+   "Sweden–Norway": "#e0c040",
+   "Denmark–Norway": "#e08a3c",
+   "Portugal": "#3c9e8c",
+   "Spain": "#d9b25a",
+   "Austrian Empire": "#e8e0c8"
+  },
+  "regionDefs": [
+   {
+    "id": "bna-1800",
+    "name": "British North America",
+    "base": 1800,
+    "names": [
+     "Quebec"
+    ]
+   },
+   {
+    "id": "upper-canada",
+    "name": "Upper Canada",
+    "base": 1815,
+    "names": [
+     "Canada"
+    ],
+    "mask": [
+     [
+      -90,
+      46
+     ],
+     [
+      -90,
+      49.5
+     ],
+     [
+      -79.5,
+      49.5
+     ],
+     [
+      -74.4,
+      45.6
+     ],
+     [
+      -74.4,
+      44.9
+     ],
+     [
+      -79,
+      43
+     ],
+     [
+      -83.5,
+      41.5
+     ],
+     [
+      -90,
+      46
+     ]
+    ]
+   },
+   {
+    "id": "lower-canada",
+    "name": "Lower Canada (Quebec)",
+    "base": 1815,
+    "names": [
+     "Canada"
+    ],
+    "mask": [
+     [
+      -79.5,
+      49.5
+     ],
+     [
+      -79.5,
+      53
+     ],
+     [
+      -64,
+      53
+     ],
+     [
+      -57.1,
+      51.4
+     ],
+     [
+      -64,
+      48.7
+     ],
+     [
+      -67.5,
+      48
+     ],
+     [
+      -69.2,
+      47.4
+     ],
+     [
+      -70.6,
+      45
+     ],
+     [
+      -74.4,
+      44.9
+     ],
+     [
+      -74.4,
+      45.6
+     ],
+     [
+      -79.5,
+      49.5
+     ]
+    ],
+    "minus": [
+     "upper-canada"
+    ]
+   },
+   {
+    "id": "napoleon-north",
+    "name": "Low Countries and German coast",
+    "base": 1815,
+    "mask": [
+     [
+      2.5,
+      51
+     ],
+     [
+      3.3,
+      51.4
+     ],
+     [
+      4.5,
+      53.5
+     ],
+     [
+      7.2,
+      53.6
+     ],
+     [
+      8.5,
+      53.9
+     ],
+     [
+      10.5,
+      54
+     ],
+     [
+      10.8,
+      53.4
+     ],
+     [
+      8.5,
+      52.3
+     ],
+     [
+      6.8,
+      51
+     ],
+     [
+      6.2,
+      49.6
+     ],
+     [
+      2.5,
+      51
+     ]
+    ]
+   },
+   {
+    "id": "napoleon-italy",
+    "name": "Northwest Italy",
+    "base": 1815,
+    "mask": [
+     [
+      6.6,
+      45
+     ],
+     [
+      7,
+      46.2
+     ],
+     [
+      8.5,
+      46.4
+     ],
+     [
+      9.5,
+      45.2
+     ],
+     [
+      11,
+      44.4
+     ],
+     [
+      12.5,
+      42.5
+     ],
+     [
+      13,
+      41.6
+     ],
+     [
+      11,
+      42
+     ],
+     [
+      9,
+      44
+     ],
+     [
+      7.5,
+      43.8
+     ],
+     [
+      6.6,
+      45
+     ]
+    ]
+   },
+   {
+    "id": "portugal",
+    "name": "Portugal",
+    "base": 1815,
+    "names": [
+     "Portugal"
+    ]
+   },
+   {
+    "id": "denmark",
+    "name": "Denmark",
+    "base": 1815,
+    "mask": [
+     [
+      8,
+      54.6
+     ],
+     [
+      8,
+      57.8
+     ],
+     [
+      10.8,
+      57.9
+     ],
+     [
+      12.8,
+      56.2
+     ],
+     [
+      12.7,
+      54.4
+     ],
+     [
+      9.6,
+      54.4
+     ],
+     [
+      8,
+      54.6
+     ]
+    ]
+   },
+   {
+    "id": "norway",
+    "name": "Norway",
+    "base": 1815,
+    "names": [
+     "Sweden–Norway"
+    ],
+    "mask": [
+     [
+      4.5,
+      57.8
+     ],
+     [
+      7,
+      57.8
+     ],
+     [
+      11.2,
+      58.8
+     ],
+     [
+      12.2,
+      60.4
+     ],
+     [
+      12.6,
+      61.5
+     ],
+     [
+      12,
+      63.2
+     ],
+     [
+      14,
+      64.4
+     ],
+     [
+      14.6,
+      66
+     ],
+     [
+      16.2,
+      67.9
+     ],
+     [
+      18.6,
+      69
+     ],
+     [
+      20.5,
+      69.1
+     ],
+     [
+      22,
+      68.6
+     ],
+     [
+      25,
+      68.6
+     ],
+     [
+      27,
+      69.9
+     ],
+     [
+      31.5,
+      70
+     ],
+     [
+      31.5,
+      71.6
+     ],
+     [
+      3,
+      71.6
+     ],
+     [
+      4.5,
+      57.8
+     ]
+    ]
+   },
+   {
+    "id": "sweden",
+    "name": "Sweden",
+    "base": 1815,
+    "names": [
+     "Sweden–Norway"
+    ],
+    "minus": [
+     "norway"
+    ]
+   },
+   {
+    "id": "finland-west",
+    "name": "Western Finland",
+    "base": 1815,
+    "mask": [
+     [
+      20.4,
+      59.6
+     ],
+     [
+      26,
+      60.2
+     ],
+     [
+      26,
+      69.2
+     ],
+     [
+      24,
+      68.6
+     ],
+     [
+      21,
+      69.1
+     ],
+     [
+      21.2,
+      63
+     ],
+     [
+      20.4,
+      59.6
+     ]
+    ]
+   },
+   {
+    "id": "finland-east",
+    "name": "Eastern Finland",
+    "base": 1815,
+    "mask": [
+     [
+      26,
+      60.2
+     ],
+     [
+      28.8,
+      60.4
+     ],
+     [
+      29.8,
+      61.2
+     ],
+     [
+      31.6,
+      62.9
+     ],
+     [
+      29.6,
+      64.5
+     ],
+     [
+      30,
+      67
+     ],
+     [
+      28.8,
+      69
+     ],
+     [
+      26,
+      69.2
+     ],
+     [
+      26,
+      60.2
+     ]
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": 1807,
+    "until": 1815,
+    "view": "both",
+    "region": "bna-1800",
+    "owner": "British Empire"
+   },
+   {
+    "t": 1807,
+    "until": 1814,
+    "view": "both",
+    "regions": [
+     "napoleon-north",
+     "napoleon-italy"
+    ],
+    "owner": "French Empire"
+   },
+   {
+    "t": 1809,
+    "until": 1815,
+    "view": "real",
+    "regions": [
+     "finland-west",
+     "finland-east"
+    ],
+    "owner": "Russian Empire"
+   },
+   {
+    "t": 1808,
+    "region": "denmark",
+    "owner": "French-occupied"
+   },
+   {
+    "t": 1809,
+    "region": "portugal",
+    "owner": "French-occupied"
+   },
+   {
+    "t": 1810,
+    "region": "portugal",
+    "owner": "Bonaparte Portugal"
+   },
+   {
+    "t": 1810,
+    "region": "norway",
+    "owner": "French-occupied"
+   },
+   {
+    "t": 1811,
+    "regions": [
+     "sweden",
+     "finland-west",
+     "finland-east"
+    ],
+    "owner": "French-occupied"
+   },
+   {
+    "t": 1811,
+    "region": "upper-canada",
+    "owner": "US-occupied Canada"
+   },
+   {
+    "t": 1812,
+    "region": "lower-canada",
+    "owner": "US-occupied Canada"
+   },
+   {
+    "t": 1814,
+    "regions": [
+     "upper-canada",
+     "lower-canada"
+    ],
+    "owner": "United States"
+   },
+   {
+    "t": 1814,
+    "region": "finland-east",
+    "owner": "Russian Empire"
+   },
+   {
+    "t": 1815,
+    "region": "portugal",
+    "owner": "Portugal"
+   },
+   {
+    "t": 1815,
+    "region": "finland-west",
+    "owner": "Sweden"
+   },
+   {
+    "t": 1815,
+    "region": "sweden",
+    "owner": "Sweden"
+   },
+   {
+    "t": 1815,
+    "region": "norway",
+    "owner": "French-occupied"
+   },
+   {
+    "t": 1815,
+    "region": "denmark",
+    "owner": "French-occupied"
+   },
+   {
+    "t": 1818,
+    "regions": [
+     "denmark",
+     "norway"
+    ],
+    "owner": "Denmark–Norway"
+   }
+  ],
+  "events": [
+   {
+    "t": 1807,
+    "title": "Denmark-Norway says no to Napoleon",
+    "text": "The Danes refuse to hand over their fleet and join Sweden and Britain against France. France invades Schleswig-Holstein.",
+    "at": [
+     55.5,
+     9.5
+    ]
+   },
+   {
+    "t": 1808,
+    "title": "Battle of Kolding",
+    "text": "The Grande Armée crushes the Danish-Norwegian and Swedish armies, though a British-Danish fleet wins at the Samsø Belt and Danish guerrillas keep fighting.",
+    "at": [
+     55.49,
+     9.47
+    ]
+   },
+   {
+    "t": 1809,
+    "title": "Lisbon and Copenhagen fall",
+    "text": "Portugal's royal family escapes to Brazil and Denmark's to Oslo. Wellesley is sent to Norway, not Portugal.",
+    "at": [
+     38.72,
+     -9.14
+    ]
+   },
+   {
+    "t": 1810,
+    "title": "Oslo falls and America declares war",
+    "text": "Napoleon lands in Norway and takes Oslo. With Britain stretched thin, the United States declares war to take Canada.",
+    "at": [
+     59.91,
+     10.75
+    ]
+   },
+   {
+    "t": 1811,
+    "title": "The US takes southern Canada",
+    "text": "American armies overrun Upper Canada while Napoleon takes Stockholm and Helsinki and Sweden capitulates.",
+    "at": [
+     43.65,
+     -79.38
+    ]
+   },
+   {
+    "t": 1812,
+    "title": "Quebec falls",
+    "text": "The United States captures Quebec. In Europe, Napoleon besieges St. Petersburg and marches on Moscow.",
+    "at": [
+     46.81,
+     -71.21
+    ]
+   },
+   {
+    "t": 1813,
+    "title": "Retreat from Moscow",
+    "text": "Napoleon finds Moscow burned and turns back. Austria besieges him at Regensburg, but he forces Austria into peace again.",
+    "at": [
+     55.75,
+     37.62
+    ]
+   },
+   {
+    "t": 1814,
+    "title": "Britain cedes Canada",
+    "text": "**Britain is forced to cede Canada to the United States.** Anglo-Russian forces clear Finland and Russia keeps the eastern half.",
+    "at": [
+     45.42,
+     -75.7
+    ]
+   },
+   {
+    "t": 1815,
+    "title": "Napoleon is killed in Bavaria",
+    "text": "France falls into chaos. Portugal is freed and Sweden takes back western Finland.",
+    "at": [
+     48.77,
+     11.42
+    ]
+   },
+   {
+    "t": 1818,
+    "title": "The French are pushed home",
+    "text": "After losing battle after battle, the French fall back to fight in France itself. Norway and Denmark are reunited.",
+    "at": [
+     50.6,
+     4.4
+    ]
+   },
+   {
+    "t": 1820,
+    "title": "Paris is sacked",
+    "text": "France returns to its original borders. Britain comes out of the wars greatly reduced, and the United States runs from the Gulf to Hudson Bay.",
+    "at": [
+     48.86,
+     2.35
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1807,
+    "title": "Britain bombards Copenhagen",
+    "text": "Britain seizes the Danish fleet, pushing Denmark-Norway into Napoleon's camp."
+   },
+   {
+    "t": 1809,
+    "title": "Russia takes Finland",
+    "text": "After the Finnish War, Sweden cedes Finland to Russia."
+   },
+   {
+    "t": 1812,
+    "title": "The War of 1812 begins",
+    "text": "The US declares war on Britain. Its invasions of Canada fail, and Napoleon's march on Moscow ends in disaster."
+   },
+   {
+    "t": 1814,
+    "title": "Treaty of Ghent",
+    "text": "The war ends with no change in borders. Denmark hands Norway to Sweden."
+   },
+   {
+    "t": 1815,
+    "title": "Waterloo",
+    "text": "Napoleon is defeated and exiled to Saint Helena. The Congress of Vienna redraws Europe."
+   }
+  ]
+ },
+ "compare": {
+  "pod": 1807,
+  "podLabel": "Denmark refuses Napoleon",
+  "rows": [
+   {
+    "t": 1803,
+    "same": true,
+    "text": "The Napoleonic Wars resume between Britain and France."
+   },
+   {
+    "t": 1806,
+    "same": true,
+    "text": "Napoleon's Continental System tries to shut Britain out of European trade."
+   },
+   {
+    "t": 1807,
+    "real": "Britain bombards Copenhagen and seizes the Danish fleet. Denmark-Norway joins Napoleon.",
+    "alt": "Denmark-Norway refuses Napoleon's demand for its fleet and joins Britain and Sweden. France invades Schleswig-Holstein.",
+    "key": true
+   },
+   {
+    "t": 1808,
+    "real": "Napoleon puts his brother Joseph on the Spanish throne and the Peninsular War begins.",
+    "alt": "Napoleon crushes the Danes and Swedes at Kolding, but a British-Danish fleet wins at the Samsø Belt."
+   },
+   {
+    "t": 1809,
+    "real": "Russia conquers Finland. Wellesley lands in Portugal and starts pushing the French out of Iberia.",
+    "alt": "Lisbon and Copenhagen fall. Wellesley goes to Norway instead of Portugal."
+   },
+   {
+    "t": 1810,
+    "real": "Sweden picks Napoleon's marshal Bernadotte as crown prince.",
+    "alt": "Napoleon takes Oslo and beats the Royal Navy at Skagerrak. The United States declares war on Britain to take Canada.",
+    "key": true
+   },
+   {
+    "t": 1811,
+    "real": "Tensions build between the US and Britain over impressment and trade.",
+    "alt": "Napoleon takes Stockholm and Helsinki. The US captures southern Canada.",
+    "key": true
+   },
+   {
+    "t": 1812,
+    "real": "The US declares war on Britain, and its first invasions of Canada fail. Napoleon invades Russia.",
+    "alt": "The US captures Quebec. Napoleon besieges St. Petersburg and marches on Moscow.",
+    "key": true
+   },
+   {
+    "t": 1813,
+    "real": "Napoleon loses at Leipzig. The US briefly burns York (Toronto).",
+    "alt": "Napoleon retreats from a burned Moscow and forces Austria to make peace again."
+   },
+   {
+    "t": 1814,
+    "real": "The British burn Washington. The Treaty of Ghent ends the war with no change in borders.",
+    "alt": "Britain is forced to cede Canada to the United States.",
+    "key": true
+   },
+   {
+    "t": 1815,
+    "real": "Napoleon loses at Waterloo and is exiled to Saint Helena.",
+    "alt": "Napoleon is killed in battle in Bavaria, and France falls into chaos."
+   },
+   {
+    "t": 1820,
+    "real": "Britain is the world's leading power for the next century. Canada stays British.",
+    "alt": "Paris is sacked and France returns to its old borders. Britain is greatly weakened and the United States reaches Hudson Bay.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "One Danish \"no\" in 1807 changes who wins two wars on two continents.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1807,
+    "title": "Denmark-Norway refuses Napoleon",
+    "big": true,
+    "text": "Instead of handing over its fleet, Denmark-Norway joins Britain and Sweden."
+   },
+   {
+    "id": "north",
+    "parent": "pod",
+    "year": 1808,
+    "title": "A northern front opens",
+    "text": "Napoleon has to fight through Denmark, Norway and Sweden."
+   },
+   {
+    "id": "wellesley",
+    "parent": "north",
+    "year": 1809,
+    "title": "Wellesley goes to Norway",
+    "text": "Britain's best general is sent north, so Portugal is written off and Lisbon falls."
+   },
+   {
+    "id": "brazil",
+    "parent": "wellesley",
+    "year": 1809,
+    "title": "Portugal's court in Brazil for good",
+    "text": "With a Bonaparte on the Portuguese throne, the royal family settles in Rio."
+   },
+   {
+    "id": "skagerrak",
+    "parent": "north",
+    "year": 1810,
+    "title": "Royal Navy beaten at Skagerrak",
+    "text": "Britain's navy is stretched and, for once, beaten."
+   },
+   {
+    "id": "uswar",
+    "parent": "skagerrak",
+    "year": 1810,
+    "title": "America declares war early",
+    "text": "With Britain distracted, Washington goes for Canada two years early.",
+    "big": true
+   },
+   {
+    "id": "canada",
+    "parent": "uswar",
+    "year": 1814,
+    "title": "Canada becomes American",
+    "big": true,
+    "text": "Britain cedes Canada. No Laura Secord, no Canadian national myth of 1812."
+   },
+   {
+    "id": "hudson",
+    "parent": "canada",
+    "year": 1840,
+    "title": "The US border runs to Hudson Bay",
+    "text": "Manifest Destiny points north as well as west."
+   },
+   {
+    "id": "hockey",
+    "parent": "canada",
+    "year": 1875,
+    "title": "Hockey is an American sport",
+    "text": "Montreal's first indoor game is played in an American city."
+   },
+   {
+    "id": "napoleon",
+    "parent": "north",
+    "year": 1815,
+    "title": "Napoleon dies in battle",
+    "text": "Killed in Bavaria, so there's no Waterloo and no Saint Helena.",
+    "big": true
+   },
+   {
+    "id": "nordic",
+    "parent": "napoleon",
+    "year": 1820,
+    "title": "Denmark and Norway stay united",
+    "text": "Norway never passes to Sweden."
+   },
+   {
+    "id": "britain",
+    "parent": "napoleon",
+    "year": 1820,
+    "title": "A weaker Britain",
+    "text": "Without Canada and with its navy bruised, Britain's century of dominance shrinks."
+   },
+   {
+    "id": "spanish",
+    "parent": "britain",
+    "year": 1820,
+    "title": "Britain grabs Spanish colonies instead",
+    "text": "London makes up for Canada with Spanish possessions."
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1810,
+    "masthead": "National Intelligencer",
+    "city": "Washington City",
+    "date": "June 1810",
+    "price": "Six Cents",
+    "headline": "War With Britain!",
+    "deck": "Congress answers the President: the British are beaten at sea and the road to Canada lies open.",
+    "columns": [
+     {
+      "head": "News from the North Sea",
+      "text": "Word arrives by fast packet that the French navy has defeated the Royal Navy at the Skagerrak. Oslo is besieged and the Danish court is said to be packing for the mountains."
+     },
+     {
+      "head": "The Vote",
+      "text": "The House voted for war by a comfortable margin. Members from the West spoke of Upper Canada as ripe for the taking while Britain's armies are tied down in Norway."
+     },
+     {
+      "head": "Volunteers Wanted",
+      "text": "Militia companies in Kentucky, Ohio and New York are already drilling. Recruiters promise land along the Great Lakes for every man who serves."
+     }
+    ]
+   },
+   {
+    "t": 1814,
+    "masthead": "The New-York Evening Post",
+    "city": "New York",
+    "date": "Autumn 1814",
+    "price": "Price 6 Cents",
+    "headline": "Canada Is Ours",
+    "deck": "Britain signs away the Canadas. The Stars and Stripes fly over Quebec.",
+    "columns": [
+     {
+      "head": "Terms of the Treaty",
+      "text": "His Britannic Majesty cedes Upper and Lower Canada to the United States. The Hudson's Bay lands and the maritime provinces remain British, for now."
+     },
+     {
+      "head": "Rejoicing in the Streets",
+      "text": "Cannon fired from the Battery at noon. Merchants expect the fur trade of the Great Lakes to pass through New York within the year."
+     },
+     {
+      "head": "From Europe",
+      "text": "Napoleon's army is said to be broken after Moscow. Russia has driven the French from eastern Finland."
+     }
+    ]
+   },
+   {
+    "t": 1815,
+    "masthead": "The Times",
+    "city": "London",
+    "date": "1815",
+    "price": "Sixpence",
+    "headline": "Bonaparte Is Dead",
+    "deck": "The Corsican falls in battle in Bavaria. France is without a master.",
+    "columns": [
+     {
+      "head": "The Death of the Emperor",
+      "text": "Reports from the Danube say Napoleon was killed leading a charge. His marshals quarrel over who commands what is left of the Grande Armée."
+     },
+     {
+      "head": "A Costly Peace",
+      "text": "With Canada lost and the fleet still recovering from the Skagerrak, ministers admit Britain will not come out of this war as it went in."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "United States",
+    "years": "1814 (17 stars)",
+    "blurb": "Upper and Lower Canada join the Union as the 18th and 19th states soon after.",
+    "stripes": {
+     "n": 13,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#3c3b6e",
+     "stars": 17,
+     "w": 0.4,
+     "h": 0.54
+    }
+   },
+   {
+    "name": "Denmark–Norway",
+    "years": "1818",
+    "blurb": "Reunited after the French leave, and Norway never passes to Sweden.",
+    "field": "#c8102e",
+    "cross": {
+     "color": "#ffffff",
+     "x": 0.37,
+     "width": 0.13
+    }
+   },
+   {
+    "name": "Bonaparte Portugal",
+    "years": "1810–1815",
+    "blurb": "Napoleon's brother rules from Lisbon while the true royals rule from Rio.",
+    "bands": [
+     "#1e4fa8",
+     "#ffffff",
+     "#1e4fa8"
+    ],
+    "dir": "v",
+    "emblem": {
+     "text": "N",
+     "color": "#d9ad55"
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "New American states from Canada",
+    "columns": [
+     "State",
+     "Admitted",
+     "Old name"
+    ],
     "rows": [
-      { "t": 1803, "same": true, "text": "The Napoleonic Wars resume between Britain and France." },
-      { "t": 1806, "same": true, "text": "Napoleon's Continental System tries to shut Britain out of European trade." },
-      { "t": 1807, "real": "Britain bombards Copenhagen and seizes the Danish fleet. Denmark-Norway joins Napoleon.", "alt": "Denmark-Norway refuses Napoleon's demand for its fleet and joins Britain and Sweden. France invades Schleswig-Holstein.", "key": true },
-      { "t": 1808, "real": "Napoleon puts his brother Joseph on the Spanish throne and the Peninsular War begins.", "alt": "Napoleon crushes the Danes and Swedes at Kolding, but a British-Danish fleet wins at the Samsø Belt." },
-      { "t": 1809, "real": "Russia conquers Finland. Wellesley lands in Portugal and starts pushing the French out of Iberia.", "alt": "Lisbon and Copenhagen fall. Wellesley goes to Norway instead of Portugal." },
-      { "t": 1810, "real": "Sweden picks Napoleon's marshal Bernadotte as crown prince.", "alt": "Napoleon takes Oslo and beats the Royal Navy at Skagerrak. The United States declares war on Britain to take Canada.", "key": true },
-      { "t": 1811, "real": "Tensions build between the US and Britain over impressment and trade.", "alt": "Napoleon takes Stockholm and Helsinki. The US captures southern Canada.", "key": true },
-      { "t": 1812, "real": "The US declares war on Britain, and its first invasions of Canada fail. Napoleon invades Russia.", "alt": "The US captures Quebec. Napoleon besieges St. Petersburg and marches on Moscow.", "key": true },
-      { "t": 1813, "real": "Napoleon loses at Leipzig. The US briefly burns York (Toronto).", "alt": "Napoleon retreats from a burned Moscow and forces Austria to make peace again." },
-      { "t": 1814, "real": "The British burn Washington. The Treaty of Ghent ends the war with no change in borders.", "alt": "Britain is forced to cede Canada to the United States.", "key": true },
-      { "t": 1815, "real": "Napoleon loses at Waterloo and is exiled to Saint Helena.", "alt": "Napoleon is killed in battle in Bavaria, and France falls into chaos." },
-      { "t": 1820, "real": "Britain is the world's leading power for the next century. Canada stays British.", "alt": "Paris is sacked and France returns to its old borders. Britain is greatly weakened and the United States reaches Hudson Bay.", "key": true }
-    ]
-  },
-
-  "butterfly": {
-    "intro": "One Danish \"no\" in 1807 changes who wins two wars on two continents.",
-    "nodes": [
-      { "id": "pod", "year": 1807, "title": "Denmark-Norway refuses Napoleon", "big": true, "text": "Instead of handing over its fleet, Denmark-Norway joins Britain and Sweden." },
-      { "id": "north", "parent": "pod", "year": 1808, "title": "A northern front opens", "text": "Napoleon has to fight through Denmark, Norway and Sweden." },
-      { "id": "wellesley", "parent": "north", "year": 1809, "title": "Wellesley goes to Norway", "text": "Britain's best general is sent north, so Portugal is written off and Lisbon falls." },
-      { "id": "brazil", "parent": "wellesley", "year": 1809, "title": "Portugal's court in Brazil for good", "text": "With a Bonaparte on the Portuguese throne, the royal family settles in Rio." },
-      { "id": "skagerrak", "parent": "north", "year": 1810, "title": "Royal Navy beaten at Skagerrak", "text": "Britain's navy is stretched and, for once, beaten." },
-      { "id": "uswar", "parent": "skagerrak", "year": 1810, "title": "America declares war early", "text": "With Britain distracted, Washington goes for Canada two years early.", "big": true },
-      { "id": "canada", "parent": "uswar", "year": 1814, "title": "Canada becomes American", "big": true, "text": "Britain cedes Canada. No Laura Secord, no Canadian national myth of 1812." },
-      { "id": "hudson", "parent": "canada", "year": 1840, "title": "The US border runs to Hudson Bay", "text": "Manifest Destiny points north as well as west." },
-      { "id": "hockey", "parent": "canada", "year": 1875, "title": "Hockey is an American sport", "text": "Montreal's first indoor game is played in an American city." },
-      { "id": "napoleon", "parent": "north", "year": 1815, "title": "Napoleon dies in battle", "text": "Killed in Bavaria, so there's no Waterloo and no Saint Helena.", "big": true },
-      { "id": "nordic", "parent": "napoleon", "year": 1820, "title": "Denmark and Norway stay united", "text": "Norway never passes to Sweden." },
-      { "id": "britain", "parent": "napoleon", "year": 1820, "title": "A weaker Britain", "text": "Without Canada and with its navy bruised, Britain's century of dominance shrinks." },
-      { "id": "spanish", "parent": "britain", "year": 1820, "title": "Britain grabs Spanish colonies instead", "text": "London makes up for Canada with Spanish possessions." }
-    ]
-  },
-
-  "artifacts": {
-    "papers": [
-      { "t": 1810, "masthead": "National Intelligencer", "city": "Washington City", "date": "June 1810", "price": "Six Cents",
-        "headline": "War With Britain!", "deck": "Congress answers the President: the British are beaten at sea and the road to Canada lies open.",
-        "columns": [
-          { "head": "News from the North Sea", "text": "Word arrives by fast packet that the French navy has defeated the Royal Navy at the Skagerrak. Oslo is besieged and the Danish court is said to be packing for the mountains." },
-          { "head": "The Vote", "text": "The House voted for war by a comfortable margin. Members from the West spoke of Upper Canada as ripe for the taking while Britain's armies are tied down in Norway." },
-          { "head": "Volunteers Wanted", "text": "Militia companies in Kentucky, Ohio and New York are already drilling. Recruiters promise land along the Great Lakes for every man who serves." }
-        ] },
-      { "t": 1814, "masthead": "The New-York Evening Post", "city": "New York", "date": "Autumn 1814", "price": "Price 6 Cents",
-        "headline": "Canada Is Ours", "deck": "Britain signs away the Canadas. The Stars and Stripes fly over Quebec.",
-        "columns": [
-          { "head": "Terms of the Treaty", "text": "His Britannic Majesty cedes Upper and Lower Canada to the United States. The Hudson's Bay lands and the maritime provinces remain British, for now." },
-          { "head": "Rejoicing in the Streets", "text": "Cannon fired from the Battery at noon. Merchants expect the fur trade of the Great Lakes to pass through New York within the year." },
-          { "head": "From Europe", "text": "Napoleon's army is said to be broken after Moscow. Russia has driven the French from eastern Finland." }
-        ] },
-      { "t": 1815, "masthead": "The Times", "city": "London", "date": "1815", "price": "Sixpence",
-        "headline": "Bonaparte Is Dead", "deck": "The Corsican falls in battle in Bavaria. France is without a master.",
-        "columns": [
-          { "head": "The Death of the Emperor", "text": "Reports from the Danube say Napoleon was killed leading a charge. His marshals quarrel over who commands what is left of the Grande Armée." },
-          { "head": "A Costly Peace", "text": "With Canada lost and the fleet still recovering from the Skagerrak, ministers admit Britain will not come out of this war as it went in." }
-        ] }
+     [
+      "Ontario",
+      "1816",
+      "Upper Canada"
+     ],
+     [
+      "Quebec",
+      "1819",
+      "Lower Canada"
+     ]
     ],
-    "flags": [
-      { "name": "United States", "years": "1814 (17 stars)", "blurb": "Upper and Lower Canada join the Union as the 18th and 19th states soon after.", "stripes": { "n": 13, "colors": ["#b22234", "#ffffff"] }, "canton": { "color": "#3c3b6e", "stars": 17, "w": 0.4, "h": 0.54 } },
-      { "name": "Denmark–Norway", "years": "1818", "blurb": "Reunited after the French leave, and Norway never passes to Sweden.", "field": "#c8102e", "cross": { "color": "#ffffff", "x": 0.37, "width": 0.13 } },
-      { "name": "Bonaparte Portugal", "years": "1810–1815", "blurb": "Napoleon's brother rules from Lisbon while the true royals rule from Rio.", "bands": ["#1e4fa8", "#ffffff", "#1e4fa8"], "dir": "v", "emblem": { "text": "N", "color": "#d9ad55" } }
-    ],
-    "lists": [
-      { "title": "New American states from Canada", "columns": ["State", "Admitted", "Old name"],
-        "rows": [["Ontario", "1816", "Upper Canada"], ["Quebec", "1819", "Lower Canada"]],
-        "note": "Suggested admission dates; the scenario only says Canada is ceded in 1814." }
-    ]
-  },
-
-  "script": {
-    "hook": "In 1814, the United States finished the War of 1812 with every inch of Canada it had invaded. And it all started with Denmark.",
-    "outro": "So what does North America look like with no Canada? Let me know in the comments, and tell me which war I should flip next."
-  }
+    "note": "Suggested admission dates; the scenario only says Canada is ceded in 1814."
+   }
+  ]
+ },
+ "script": {
+  "hook": "In 1814, the United States finished the War of 1812 with every inch of Canada it had invaded. And it all started with Denmark.",
+  "outro": "So what does North America look like with no Canada? Let me know in the comments, and tell me which war I should flip next.",
+  "title": "What if America Won the War of 1812?"
+ }
 }

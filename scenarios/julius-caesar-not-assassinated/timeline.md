@@ -34,4 +34,4 @@
 - Augustus dies. Egypt is annexed *(suggested)*.
 
 ## AD 117
-- Rome has held Mesopotamia for 157 years. In our timeline, Hadrian gives it up this year.
+- Rome has held Mesopotamia for 156 years. In our timeline, Hadrian gives it up this year.

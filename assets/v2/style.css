@@ -340,3 +340,7 @@ tr.real-row td{color:var(--muted)}
   .script-bar{position:static}
   .script-bar .grow{display:none}
 }
+.wm-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;background:rgba(14,34,53,.6);border-radius:var(--radius);z-index:800;pointer-events:none}
+.scen-head.compact h1{font-size:clamp(26px,3.4vw,36px);margin-bottom:10px}
+.scen-head.compact .pod-box{display:none}
+.scen-head.compact + .tabs{margin-top:16px}

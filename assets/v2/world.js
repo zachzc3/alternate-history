@@ -93,7 +93,7 @@ async function renderWorldMap(el, slug, w) {
         <div class="seg" id="wmView"><button data-v="alt" class="active">Alternate</button><button data-v="real">Real history</button><button data-v="split">Split</button></div>
       </div>
       <div class="wm-maps" id="wmMaps">
-        <div class="wm-pane" data-v="alt"><span class="wm-tag alt">Alternate timeline</span><div class="wm-map" id="wmA"></div></div>
+        <div class="wm-pane" data-v="alt"><span class="wm-tag alt">Alternate timeline</span><div class="wm-map" id="wmA"></div><div class="wm-loading" id="wmLoading">Loading the map…</div></div>
         <div class="wm-pane" data-v="real" hidden><span class="wm-tag real">Our timeline</span><div class="wm-map" id="wmB"></div></div>
       </div>
       <div class="wm-ctrl">
@@ -280,6 +280,10 @@ async function renderWorldMap(el, slug, w) {
     el.querySelector('.wm-pane[data-v="alt"] .wm-tag').textContent = ui.view === 'real' ? 'Our timeline' : 'Alternate timeline';
     el.querySelector('.wm-pane[data-v="alt"] .wm-tag').className = `wm-tag ${ui.view === 'real' ? 'real' : 'alt'}`;
     if (ui.view === 'split' && !B) { B = makeMap('wmB'); sync(A.map, B.map); sync(B.map, A.map); }
+    // Each half of the split view is narrower, so zoom out a little to keep the same area in sight
+    const wasSplit = !!ui.split, isSplit = ui.view === 'split';
+    if (wasSplit !== isSplit) A.map.setZoom(A.map.getZoom() + (isSplit ? -0.75 : 0.75), { animate: false });
+    ui.split = isSplit;
     setTimeout(() => { A.map.invalidateSize(); if (B) { B.map.invalidateSize(); B.map.setView(A.map.getCenter(), A.map.getZoom(), { animate: false }); } }, 30);
     update();
   });
@@ -291,6 +295,7 @@ async function renderWorldMap(el, slug, w) {
   WORLD.cleanup = () => { stop(); A.map.remove(); if (B) B.map.remove(); };
   setTimeout(() => A.map.invalidateSize(), 60);
   await update();
+  const ld = el.querySelector('#wmLoading'); if (ld) ld.remove();
 }
 
 /* ---------- Real vs. alternate timeline ---------- */
@@ -468,7 +473,7 @@ function describeChanges(m, regionNames, t) {
     if (c.owner === 'real') continue;
     const names = regs.map(r => regionNames[r] || r);
     const list = names.length > 3 ? `${names.slice(0, 3).join(', ')} and ${names.length - 3} more` : names.join(' and ');
-    out.push(`${list} turns ${c.owner}`);
+    out.push(`color ${list} as ${c.owner}`);
   }
   return out;
 }
@@ -476,7 +481,7 @@ function describeChanges(m, regionNames, t) {
 async function renderScript(el, s, w, readme) {
   const sc = (w && w.script) || {};
   const title = stripMd(s.title || '');
-  const premise = stripMd(readmeSection(readme, 'Premise')).replace(/\n+/g, ' ');
+  const premise = stripMd(readmeSection(readme, 'Premise').split(/\n\s*\n/)[0]).replace(/\n+/g, ' ');
   const m = w && w.map;
   let regionNames = {};
   if (m && m.regions) { try { (await loadGeo(scenPath(s.slug, m.regions))).features.forEach(f => { regionNames[f.properties.id] = f.properties.name; }); } catch (e) { /* no names */ } }
@@ -530,7 +535,7 @@ async function renderScript(el, s, w, readme) {
 
   function full() {
     const L = [];
-    L.push(`# ${sc.title || `What if ${title.replace(/^the\s+/i, 'the ')}?`}`);
+    L.push(`# ${sc.title || `What if: ${title}`}`);
     L.push(`## Cold open`);
     L.push(cue(m ? `open on the ${yearLabel(timesOf(m)[0])} map, zoomed to ${m.title || 'the region'}` : 'title card over an old map'));
     L.push(sc.hook || (premise ? premise.split(/(?<=\.)\s/)[0] : `This is ${title}.`));
@@ -563,7 +568,7 @@ async function renderScript(el, s, w, readme) {
   function short() {
     const keyBeats = after.filter(b => b.key);
     const beats = (keyBeats.length ? keyBeats : [after[0], ...after.slice(1, -1).filter((_, i, a) => i % Math.ceil(a.length / 3 || 1) === 0), after[after.length - 1]]).filter(Boolean).slice(0, 6);
-    const L = [`# ${sc.shortTitle || sc.title || `What if ${title}?`} (Short)`];
+    const L = [`# ${sc.shortTitle || sc.title || `What if: ${title}`} (Short)`];
     L.push(cue('vertical crop, map centered on the action'));
     L.push(sc.shortHook || sc.hook || (premise ? premise.split(/(?<=\.)\s/)[0] : title));
     for (const b of beats) {

@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / 'tools' / '.cache'
 OUT = ROOT / 'data' / 'basemaps'
 SRC = 'https://raw.githubusercontent.com/aourednik/historical-basemaps/master/geojson/world_{}.geojson'
-YEARS = ['bc100', 'bc1', '100', '1715', '1783', '1800', '1815', '1880', '1900', '1914', '1920', '1938', '1945', '1960', '1994', '2010']
+YEARS = ['bc1', '100', '1783', '1800', '1815', '1880', '1900', '1914', '1920', '1938', '1945', '1960', '1994', '2010']
 TOL = 0.07  # degrees; enough detail for a world or continent view
 
 
@@ -47,6 +47,8 @@ def raw(y):
 
 
 def rnd(obj, nd=2):
+    if isinstance(obj, dict):
+        return {k: (rnd(v, nd) if k == 'coordinates' else v) for k, v in obj.items()}
     if isinstance(obj, (list, tuple)):
         if obj and isinstance(obj[0], (int, float)):
             return [round(obj[0], nd), round(obj[1], nd)]
