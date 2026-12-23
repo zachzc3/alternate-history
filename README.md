@@ -38,6 +38,17 @@ alternate-history/
     └── scenario-template.md
 ```
 
+## Website
+
+This repo is also a website (`index.html` + `assets/`). It reads these markdown files directly, so there's no build step. Edit or add markdown and the site updates.
+
+- **Preview locally:** in this folder run `python -m http.server 8000`, then open http://localhost:8000. (Opening `index.html` directly from disk won't work, because browsers block it from reading the markdown files.)
+- **Publish:** on GitHub, go to **Settings → Pages → Build and deployment**, pick **Deploy from a branch**, then `main` / `(root)`. The site goes live at `https://zachzc3.github.io/alternate-history/`.
+- **How content shows up:**
+  - A new scenario appears once it's added to the **Scenarios** table above. Its tabs come from the files listed in its own `README.md`.
+  - Ideas come from `ideas/README.md`, `by-era.md` and `by-region.md`.
+  - Story map pins come from the coordinates column in `ideas/short-story-concepts.md`.
+
 ## Starting a New Scenario
 
 Copy [`templates/scenario-template.md`](templates/scenario-template.md) into `scenarios/<scenario-slug>/README.md` to flesh out any idea from the backlog.
