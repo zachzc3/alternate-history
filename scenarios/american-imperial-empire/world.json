@@ -1,0 +1,1047 @@
+{
+ "map": {
+  "title": "The rise of an American empire, 1763–1803",
+  "kind": "Borders",
+  "start": 1763,
+  "end": 1803,
+  "step": 1,
+  "tickEvery": 10,
+  "view": {
+   "center": [
+    30,
+    -50
+   ],
+   "zoom": 2.5
+  },
+  "bases": [
+   {
+    "from": 1763,
+    "file": "data/basemaps/world_1783.geojson",
+    "label": "real borders of 1783"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "UK": "British Empire",
+   "United Kingdom": "British Empire",
+   "Rupert's Land": "British Empire",
+   "Acadian Peninsula (UK)": "British Empire",
+   "United States of America": "United States"
+  },
+  "colors": {
+   "United States": "#5b8ee0",
+   "Continental rebels": "#8fb3ec",
+   "British Empire": "#c8463d",
+   "British America": "#d77a6f",
+   "Quebec (rebel)": "#3c9e8c",
+   "France": "#7b5cc4",
+   "American Trading Company": "#3b5fa8",
+   "Spain": "#d9b25a"
+  },
+  "regionDefs": [
+   {
+    "id": "colonies",
+    "name": "The Thirteen Colonies",
+    "base": 1783,
+    "names": [
+     "United States of America"
+    ]
+   },
+   {
+    "id": "quebec",
+    "name": "Quebec",
+    "base": 1783,
+    "names": [
+     "Quebec"
+    ]
+   },
+   {
+    "id": "acadia",
+    "name": "Nova Scotia",
+    "base": 1783,
+    "names": [
+     "Acadian Peninsula (UK)"
+    ]
+   },
+   {
+    "id": "ruperts",
+    "name": "Rupert's Land",
+    "base": 1783,
+    "names": [
+     "Rupert's Land"
+    ]
+   },
+   {
+    "id": "newfoundland",
+    "name": "Newfoundland",
+    "base": 1783,
+    "mask": [
+     [
+      -59.6,
+      47.4
+     ],
+     [
+      -52.4,
+      46.4
+     ],
+     [
+      -52.4,
+      51.9
+     ],
+     [
+      -56,
+      51.9
+     ],
+     [
+      -59.6,
+      47.4
+     ]
+    ]
+   },
+   {
+    "id": "panhandle",
+    "name": "Florida panhandle",
+    "base": 1783,
+    "names": [
+     "Florida (Spain)"
+    ],
+    "mask": [
+     [
+      -89.5,
+      28.5
+     ],
+     [
+      -84,
+      28.5
+     ],
+     [
+      -84,
+      32
+     ],
+     [
+      -89.5,
+      32
+     ]
+    ]
+   },
+   {
+    "id": "florida",
+    "name": "Florida",
+    "base": 1783,
+    "names": [
+     "Florida (Spain)"
+    ],
+    "minus": [
+     "panhandle"
+    ]
+   },
+   {
+    "id": "louisiana",
+    "name": "Louisiana",
+    "base": 1783,
+    "names": [
+     "Luisiana"
+    ]
+   },
+   {
+    "id": "cuba",
+    "name": "Cuba",
+    "base": 1783,
+    "mask": [
+     [
+      -85.2,
+      21.6
+     ],
+     [
+      -84,
+      23.4
+     ],
+     [
+      -80,
+      23.6
+     ],
+     [
+      -74,
+      20.6
+     ],
+     [
+      -74,
+      19.6
+     ],
+     [
+      -77.8,
+      19.6
+     ],
+     [
+      -85.2,
+      21.6
+     ]
+    ]
+   },
+   {
+    "id": "puerto-rico",
+    "name": "Puerto Rico",
+    "base": 1783,
+    "mask": [
+     [
+      -67.4,
+      17.8
+     ],
+     [
+      -65.5,
+      17.8
+     ],
+     [
+      -65.5,
+      18.6
+     ],
+     [
+      -67.4,
+      18.6
+     ]
+    ]
+   },
+   {
+    "id": "santo-domingo",
+    "name": "Santo Domingo",
+    "base": 1783,
+    "mask": [
+     [
+      -71.75,
+      17.4
+     ],
+     [
+      -68.1,
+      18.1
+     ],
+     [
+      -68.1,
+      20
+     ],
+     [
+      -71.7,
+      20
+     ],
+     [
+      -71.75,
+      17.4
+     ]
+    ]
+   },
+   {
+    "id": "haiti",
+    "name": "Haiti",
+    "base": 1783,
+    "mask": [
+     [
+      -74.6,
+      17.9
+     ],
+     [
+      -71.75,
+      17.9
+     ],
+     [
+      -71.7,
+      20.2
+     ],
+     [
+      -74.6,
+      20.2
+     ]
+    ]
+   },
+   {
+    "id": "canaries",
+    "name": "Canary Islands",
+    "base": 1783,
+    "mask": [
+     [
+      -18.4,
+      27.4
+     ],
+     [
+      -13.2,
+      27.4
+     ],
+     [
+      -13.2,
+      29.6
+     ],
+     [
+      -18.4,
+      29.6
+     ]
+    ]
+   },
+   {
+    "id": "accra",
+    "name": "Accra",
+    "base": 1783,
+    "mask": [
+     [
+      -1.6,
+      4.9
+     ],
+     [
+      1.1,
+      4.9
+     ],
+     [
+      1.1,
+      6.6
+     ],
+     [
+      -1.6,
+      6.6
+     ]
+    ]
+   },
+   {
+    "id": "catalonia",
+    "name": "Catalonia",
+    "base": 1783,
+    "mask": [
+     [
+      0.2,
+      40.5
+     ],
+     [
+      3.5,
+      41.6
+     ],
+     [
+      3.4,
+      42.5
+     ],
+     [
+      0.7,
+      42.9
+     ],
+     [
+      0.2,
+      40.5
+     ]
+    ]
+   },
+   {
+    "id": "french-guiana",
+    "name": "French Guiana",
+    "base": 1783,
+    "mask": [
+     [
+      -54.6,
+      2.1
+     ],
+     [
+      -51.4,
+      4.4
+     ],
+     [
+      -51.4,
+      5.9
+     ],
+     [
+      -54.1,
+      5.9
+     ],
+     [
+      -54.6,
+      2.1
+     ]
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": 1763,
+    "view": "both",
+    "regions": [
+     "quebec",
+     "acadia"
+    ],
+    "owner": "British Empire"
+   },
+   {
+    "t": 1763,
+    "until": 1774,
+    "view": "alt",
+    "region": "colonies",
+    "owner": "British America"
+   },
+   {
+    "t": 1763,
+    "until": 1776,
+    "view": "real",
+    "region": "colonies",
+    "owner": "British America"
+   },
+   {
+    "t": 1763,
+    "until": 1784,
+    "view": "alt",
+    "region": "florida",
+    "owner": "British Empire"
+   },
+   {
+    "t": 1763,
+    "until": 1785,
+    "view": "alt",
+    "region": "panhandle",
+    "owner": "British Empire"
+   },
+   {
+    "t": 1763,
+    "until": 1783,
+    "view": "real",
+    "regions": [
+     "florida",
+     "panhandle"
+    ],
+    "owner": "British Empire"
+   },
+   {
+    "t": 1770,
+    "region": "quebec",
+    "owner": "Quebec (rebel)"
+   },
+   {
+    "t": 1774,
+    "regions": [
+     "colonies",
+     "quebec",
+     "acadia"
+    ],
+    "owner": "Continental rebels"
+   },
+   {
+    "t": 1776,
+    "view": "real",
+    "region": "colonies",
+    "owner": "United States"
+   },
+   {
+    "t": 1784,
+    "regions": [
+     "colonies",
+     "quebec",
+     "acadia",
+     "ruperts"
+    ],
+    "owner": "United States"
+   },
+   {
+    "t": 1784,
+    "region": "newfoundland",
+    "owner": "France"
+   },
+   {
+    "t": 1784,
+    "region": "florida",
+    "owner": "British Empire"
+   },
+   {
+    "t": 1785,
+    "region": "panhandle",
+    "owner": "United States"
+   },
+   {
+    "t": 1786,
+    "region": "accra",
+    "owner": "American Trading Company"
+   },
+   {
+    "t": 1790,
+    "region": "catalonia",
+    "owner": "France"
+   },
+   {
+    "t": 1791,
+    "regions": [
+     "florida",
+     "cuba",
+     "puerto-rico",
+     "canaries"
+    ],
+    "owner": "United States"
+   },
+   {
+    "t": 1791,
+    "region": "santo-domingo",
+    "owner": "France"
+   },
+   {
+    "t": 1800,
+    "view": "both",
+    "region": "louisiana",
+    "owner": "France"
+   },
+   {
+    "t": 1803,
+    "regions": [
+     "louisiana",
+     "haiti",
+     "french-guiana"
+    ],
+    "owner": "United States"
+   },
+   {
+    "t": 1803,
+    "view": "real",
+    "region": "louisiana",
+    "owner": "United States"
+   }
+  ],
+  "events": [
+   {
+    "t": 1763,
+    "title": "Britain wins the Seven Years' War",
+    "text": "Thomas Gage is stuck governing Quebec, which he calls a \"cursed climate.\" Robert Monckton becomes Commander-in-Chief of North America.",
+    "at": [
+     46.81,
+     -71.21
+    ]
+   },
+   {
+    "t": 1764,
+    "title": "\"Remember Paxton!\"",
+    "text": "After a native ambush kills 20 Paxtonians, the Paxton Boys become martyrs from New Hampshire to Virginia. *The Republic of Old* sells 2,000 copies in a month.",
+    "at": [
+     40.27,
+     -76.77
+    ]
+   },
+   {
+    "t": 1765,
+    "title": "Riot of Quebec",
+    "text": "The *Fils de la Liberté* form in Quebec. When Notre-Dame de Québec burns, many blame Gage.",
+    "at": [
+     46.81,
+     -71.21
+    ]
+   },
+   {
+    "t": 1766,
+    "title": "The Manhattan Protests",
+    "text": "The Crown suspends the New York legislature, setting off weeks of protests and an armed raid on Wall Street.",
+    "at": [
+     40.71,
+     -74.01
+    ]
+   },
+   {
+    "t": 1768,
+    "title": "The Republic of Old is banned",
+    "text": "Possession now means arrest and fines in every colony.",
+    "at": [
+     39.29,
+     -76.61
+    ]
+   },
+   {
+    "t": 1770,
+    "title": "Quebec declares unité",
+    "text": "Quebec's politicians side with the colonies, and the Boston Massacre kills 7.",
+    "at": [
+     42.36,
+     -71.06
+    ]
+   },
+   {
+    "t": 1773,
+    "title": "The Night of Bleeding Massachusetts",
+    "text": "Four days of Sons of Liberty attacks across New England kill 171 colonists and 68 British troops. The First Continental Congress meets with 14 colonies, Quebec included.",
+    "at": [
+     42.36,
+     -71.06
+    ]
+   },
+   {
+    "t": 1774,
+    "title": "War comes two years early",
+    "text": "Blood at Lexington on March 8, then the colonies, Quebec and Nova Scotia declare independence together on June 15.",
+    "at": [
+     42.45,
+     -71.23
+    ]
+   },
+   {
+    "t": 1784,
+    "title": "Britain surrenders at Yorktown",
+    "text": "After ten years of war, the Treaty of Paris creates a United States with Quebec, Nova Scotia and Rupert's Land. France gets Newfoundland; Britain keeps Florida.",
+    "at": [
+     37.24,
+     -76.51
+    ]
+   },
+   {
+    "t": 1785,
+    "title": "The Florida Treaty",
+    "text": "Americans take the Florida panhandle and announce the Washington Doctrine.",
+    "at": [
+     30.44,
+     -84.28
+    ]
+   },
+   {
+    "t": 1786,
+    "title": "The American Trading Company buys Accra",
+    "text": "Hamilton's company, built to rival the Dutch and British East India companies, buys a port on the Gold Coast.",
+    "at": [
+     5.56,
+     -0.2
+    ]
+   },
+   {
+    "t": 1790,
+    "title": "The War of 1790",
+    "text": "The Marseilles Alliance: France invades northern Spain while America attacks Florida and Cuba. The ATC takes the Canary Islands.",
+    "at": [
+     28.47,
+     -16.25
+    ]
+   },
+   {
+    "t": 1791,
+    "title": "Treaty of Barcelona",
+    "text": "Spain cedes Cuba, Florida, Puerto Rico and the Canaries to the United States, and Barcelona and Santo Domingo to France.",
+    "at": [
+     41.39,
+     2.17
+    ]
+   },
+   {
+    "t": 1795,
+    "title": "Washington steps down",
+    "text": "He hands his post to John Adams.",
+    "at": [
+     40.71,
+     -74.01
+    ]
+   },
+   {
+    "t": 1800,
+    "title": "France gets Louisiana back",
+    "text": "John Adams gives up the role of emperor.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   },
+   {
+    "t": 1803,
+    "title": "The American-French Purchase",
+    "text": "France sells Louisiana, Haiti and French Guiana to the United States.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1763,
+    "title": "Treaty of Paris",
+    "text": "Britain gains Canada and Florida."
+   },
+   {
+    "t": 1775,
+    "title": "Lexington and Concord",
+    "text": "The Revolutionary War begins. Quebec stays loyal to Britain."
+   },
+   {
+    "t": 1776,
+    "title": "Declaration of Independence",
+    "text": "Thirteen colonies, not fourteen."
+   },
+   {
+    "t": 1783,
+    "title": "Treaty of Paris",
+    "text": "Britain recognizes the United States, keeps Canada and returns Florida to Spain."
+   },
+   {
+    "t": 1789,
+    "title": "Washington becomes president",
+    "text": "Not emperor."
+   },
+   {
+    "t": 1803,
+    "title": "The Louisiana Purchase",
+    "text": "Jefferson buys Louisiana from Napoleon. Haiti declares independence in 1804."
+   }
+  ],
+  "note": "Quebec and the Thirteen Colonies use their 1783 outlines in every year."
+ },
+ "compare": {
+  "pod": 1763,
+  "podLabel": "A harsher peace in 1763",
+  "intro": "Same victory over France, but Gage in Quebec and Monckton in New York make everything worse, faster.",
+  "rows": [
+   {
+    "t": 1754,
+    "same": true,
+    "text": "The Seven Years' War (French and Indian War) begins in the Ohio Valley."
+   },
+   {
+    "t": 1763,
+    "real": "Gage stays Commander-in-Chief in New York. Quebec gets a governor who tolerates its Catholics.",
+    "alt": "Gage is stuck in Quebec, ends French civil law and distrusts the Catholic majority. Monckton commands in New York.",
+    "key": true
+   },
+   {
+    "t": 1764,
+    "real": "Franklin talks the Paxton Boys out of attacking Philadelphia.",
+    "alt": "A mix-up sends William Penn fleeing anyway, a native ambush kills 20 Paxtonians, and \"Remember Paxton!\" spreads."
+   },
+   {
+    "t": 1765,
+    "real": "The Stamp Act Congress meets with 9 colonies.",
+    "alt": "Quebec forms its own Fils de la Liberté, and Quebec and Acadian delegates join the Stamp Act Congress."
+   },
+   {
+    "t": 1770,
+    "real": "The Boston Massacre. Quebec stays quiet.",
+    "alt": "Quebec declares unité with the colonies weeks before the Boston Massacre.",
+    "key": true
+   },
+   {
+    "t": 1774,
+    "real": "The First Continental Congress meets with 12 colonies.",
+    "alt": "War begins at Lexington, and 15 colonies, Quebec and Nova Scotia included, declare independence.",
+    "key": true
+   },
+   {
+    "t": 1775,
+    "real": "The American invasion of Quebec fails at the walls of Quebec City.",
+    "alt": "Quebec is already on the American side."
+   },
+   {
+    "t": 1783,
+    "real": "The Treaty of Paris recognizes 13 states. Canada stays British.",
+    "alt": "The war drags on; Britain finally surrenders at Yorktown in 1784."
+   },
+   {
+    "t": 1784,
+    "real": "The young republic struggles under the Articles of Confederation.",
+    "alt": "The United States runs from Florida's border to Hudson Bay, and Washington signs the Proclamation of United Advance.",
+    "key": true
+   },
+   {
+    "t": 1786,
+    "real": "Shays' Rebellion.",
+    "alt": "Hamilton founds the American Trading Company and buys Accra from Britain."
+   },
+   {
+    "t": 1789,
+    "real": "Washington is inaugurated as the first president.",
+    "alt": "Washington, briefly named emperor in 1784, rules over a \"democratic empire.\""
+   },
+   {
+    "t": 1791,
+    "real": "The Bill of Rights is ratified.",
+    "alt": "The Treaty of Barcelona hands the US Cuba, Florida, Puerto Rico and the Canary Islands.",
+    "key": true
+   },
+   {
+    "t": 1803,
+    "real": "The Louisiana Purchase doubles the United States.",
+    "alt": "The American-French Purchase adds Louisiana, Haiti and French Guiana.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "Two posting decisions in 1763 snowball into an American empire on three continents.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1763,
+    "title": "Gage gets Quebec, Monckton gets New York",
+    "big": true
+   },
+   {
+    "id": "quebecanger",
+    "parent": "pod",
+    "year": 1764,
+    "title": "Gage alienates the French Catholics",
+    "text": "French civil law ends and Sunday church is barred."
+   },
+   {
+    "id": "fils",
+    "parent": "quebecanger",
+    "year": 1765,
+    "title": "Fils de la Liberté founded"
+   },
+   {
+    "id": "unite",
+    "parent": "fils",
+    "year": 1770,
+    "title": "Quebec joins the colonies",
+    "big": true
+   },
+   {
+    "id": "north",
+    "parent": "unite",
+    "year": 1784,
+    "title": "The US gets Canada at independence",
+    "big": true
+   },
+   {
+    "id": "ruperts",
+    "parent": "north",
+    "year": 1784,
+    "title": "The border reaches Hudson Bay"
+   },
+   {
+    "id": "troops",
+    "parent": "pod",
+    "year": 1765,
+    "title": "Monckton garrisons the big cities"
+   },
+   {
+    "id": "paxton",
+    "parent": "troops",
+    "year": 1764,
+    "title": "\"Remember Paxton!\""
+   },
+   {
+    "id": "early",
+    "parent": "troops",
+    "year": 1774,
+    "title": "Revolution starts two years early",
+    "big": true
+   },
+   {
+    "id": "longwar",
+    "parent": "early",
+    "year": 1784,
+    "title": "A ten-year war hardens the republic",
+    "text": "Washington is named emperor under a crisis provision."
+   },
+   {
+    "id": "atc",
+    "parent": "longwar",
+    "year": 1786,
+    "title": "The American Trading Company",
+    "text": "Hamilton's answer to the East India Company."
+   },
+   {
+    "id": "accra",
+    "parent": "atc",
+    "year": 1786,
+    "title": "An American port in West Africa"
+   },
+   {
+    "id": "navy",
+    "parent": "longwar",
+    "year": 1785,
+    "title": "A permanent navy of 200 warships"
+   },
+   {
+    "id": "barcelona",
+    "parent": "navy",
+    "year": 1791,
+    "title": "Cuba and the Canaries become American",
+    "big": true
+   },
+   {
+    "id": "purchase",
+    "parent": "barcelona",
+    "year": 1803,
+    "title": "Louisiana, Haiti and French Guiana bought"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1768,
+    "masthead": "The Maryland Gazette",
+    "city": "Annapolis",
+    "date": "August 1768",
+    "price": "Price Two Pence",
+    "headline": "The Republic of Old Banned",
+    "deck": "Parliament orders every copy seized. Readers face arrest and fines.",
+    "columns": [
+     {
+      "head": "The Order",
+      "text": "By order of the Crown, the little book praising the Roman Republic is declared seditious in all the colonies, Quebec included. Constables began searching print shops in Baltimore this week."
+     },
+     {
+      "head": "A Black Market",
+      "text": "Copies are said to be changing hands in taverns from Boston to Charleston at five times their old price. One printer told this paper he has sold more since the ban than before it."
+     }
+    ]
+   },
+   {
+    "t": 1774,
+    "masthead": "The Boston Gazette",
+    "city": "Boston",
+    "date": "March 1774",
+    "price": "Two Pence",
+    "headline": "Blood at Lexington",
+    "deck": "Seven hundred militia meet five hundred regulars. Fifty-one of our countrymen are dead.",
+    "columns": [
+     {
+      "head": "The Fight",
+      "text": "The King's troops marched at dawn to seize arms and leaders. The militia opened fire on the green. Thirty-five regulars fell there, and twenty-three more on the road back to Boston."
+     },
+     {
+      "head": "From Quebec",
+      "text": "Riders report that Quebec and Nova Scotia will stand with Massachusetts, as promised in February: an attack on one is an attack on all."
+     },
+     {
+      "head": "Notice",
+      "text": "The Liberty Commission asks every town to send its militia returns to Concord without delay."
+     }
+    ]
+   },
+   {
+    "t": 1791,
+    "masthead": "Gazette of the United States",
+    "city": "New York",
+    "date": "April 1791",
+    "price": "Six Cents",
+    "headline": "Cuba Is American",
+    "deck": "Spain signs at Barcelona. Florida, Cuba, Puerto Rico and the Canaries pass to the Union.",
+    "columns": [
+     {
+      "head": "The Treaty",
+      "text": "Spain also cedes Barcelona and Santo Domingo to our French allies. The Apalta Territory is organized along with Caribbean, Arkansas, Iowa and Louisiana Territories."
+     },
+     {
+      "head": "Trouble in Paris",
+      "text": "Ships from France bring word that returning soldiers have turned on the King. Merchants fear the Marseilles Alliance will not outlive him."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "United States",
+    "years": "1784, Declaration of Unity",
+    "blurb": "Thirteen stripes for the original colonies, fifteen stars once Quebec and Nova Scotia sign.",
+    "stripes": {
+     "n": 13,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#3c3b6e",
+     "stars": 15,
+     "w": 0.42,
+     "h": 0.54
+    }
+   },
+   {
+    "name": "Fils de la Liberté",
+    "years": "Quebec, 1765",
+    "blurb": "Quebec's Sons of Liberty, under a green, white and red tricolor.",
+    "bands": [
+     "#1c8a4b",
+     "#ffffff",
+     "#c8102e"
+    ],
+    "dir": "h"
+   },
+   {
+    "name": "American Trading Company",
+    "years": "1786",
+    "blurb": "Hamilton's company flag, modeled on the East India Company ensign.",
+    "stripes": {
+     "n": 13,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#1b2e5a",
+     "w": 0.42,
+     "h": 0.54,
+     "emblem": "ATC",
+     "emblemColor": "#d9ad55"
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "Leaders of the democratic empire",
+    "columns": [
+     "Office",
+     "Holder",
+     "Years"
+    ],
+    "rows": [
+     [
+      "Emperor",
+      "George Washington",
+      "1784–1795"
+     ],
+     [
+      "President",
+      "John Adams",
+      "1784–1795"
+     ],
+     [
+      "Vice President",
+      "Alexander Hamilton",
+      "1784–"
+     ],
+     [
+      "Emperor",
+      "John Adams",
+      "1795–1800"
+     ],
+     [
+      "Emperor",
+      "Office given up",
+      "1800"
+     ]
+    ],
+    "note": "From the older drafts, which disagree in places. Washington is \"briefly\" emperor in one and holds a post until 1795 in another."
+   },
+   {
+    "title": "American lands by 1803",
+    "columns": [
+     "Territory",
+     "Gained",
+     "How"
+    ],
+    "rows": [
+     [
+      "Quebec, Nova Scotia, Rupert's Land",
+      "1784",
+      "Treaty of Paris"
+     ],
+     [
+      "Florida panhandle",
+      "1785",
+      "Florida Treaty"
+     ],
+     [
+      "Accra",
+      "1786",
+      "Bought from Britain by the ATC"
+     ],
+     [
+      "Florida, Cuba, Puerto Rico, Canary Islands",
+      "1791",
+      "Treaty of Barcelona"
+     ],
+     [
+      "Louisiana, Haiti, French Guiana",
+      "1803",
+      "American-French Purchase"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "hook": "What if the American Revolution started two years early, Quebec joined it, and George Washington became an emperor?",
+  "outro": "An American empire on three continents, all because Britain sent the wrong general to Quebec. Which revolution should I rewrite next?"
+ }
+}

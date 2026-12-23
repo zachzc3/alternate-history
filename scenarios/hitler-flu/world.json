@@ -1,0 +1,1024 @@
+{
+ "map": {
+  "title": "The spread of the Hitler Flu, Oct 1942–Apr 1943",
+  "kind": "Pandemic",
+  "times": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "labels": {
+   "1": "Oct 1942",
+   "2": "Nov 1942",
+   "3": "Dec 1942",
+   "4": "Jan 1943",
+   "5": "Feb 1943",
+   "6": "Mar 1943",
+   "7": "Apr 30, 1943"
+  },
+  "view": {
+   "center": [
+    30,
+    60
+   ],
+   "zoom": 1.8
+  },
+  "baseStyle": "muted",
+  "labelBy": "region",
+  "speed": 1500,
+  "bases": [
+   {
+    "from": 0,
+    "file": "data/basemaps/world_1938.geojson",
+    "label": "real borders of 1938"
+   }
+  ],
+  "regions": "regions.geojson",
+  "colors": {
+   "Outbreak": "#ff5a3c",
+   "Spreading": "#d9ad55",
+   "Over 70% dead": "#5c0a0a",
+   "55–69% dead": "#922018",
+   "40–54% dead": "#c8463d",
+   "Under 40% dead": "#e08a6b"
+  },
+  "legend": [
+   "Outbreak",
+   "Spreading"
+  ],
+  "regionDefs": [
+   {
+    "id": "manchukuo",
+    "name": "Manchukuo",
+    "base": 1938,
+    "mask": [
+     [
+      115,
+      41.6
+     ],
+     [
+      119,
+      39.6
+     ],
+     [
+      121.6,
+      39
+     ],
+     [
+      124.3,
+      40
+     ],
+     [
+      126,
+      41.6
+     ],
+     [
+      130,
+      42.4
+     ],
+     [
+      131.2,
+      43
+     ],
+     [
+      135,
+      48
+     ],
+     [
+      127,
+      50
+     ],
+     [
+      123,
+      53.6
+     ],
+     [
+      120,
+      53
+     ],
+     [
+      116,
+      49.6
+     ],
+     [
+      115,
+      46
+     ],
+     [
+      111,
+      44
+     ],
+     [
+      115,
+      41.6
+     ]
+    ]
+   },
+   {
+    "id": "korea",
+    "name": "Korea",
+    "base": 1938,
+    "mask": [
+     [
+      124.2,
+      40.2
+     ],
+     [
+      126,
+      41.6
+     ],
+     [
+      130,
+      42.4
+     ],
+     [
+      130.8,
+      42.3
+     ],
+     [
+      129.6,
+      34.8
+     ],
+     [
+      126,
+      33.8
+     ],
+     [
+      124.2,
+      37
+     ],
+     [
+      124.2,
+      40.2
+     ]
+    ],
+    "minus": [
+     "manchukuo"
+    ]
+   },
+   {
+    "id": "japan",
+    "name": "Japan",
+    "base": 1938,
+    "mask": [
+     [
+      129,
+      31
+     ],
+     [
+      131,
+      30.2
+     ],
+     [
+      141,
+      35
+     ],
+     [
+      142.2,
+      38
+     ],
+     [
+      146,
+      43.5
+     ],
+     [
+      145.6,
+      45.7
+     ],
+     [
+      141,
+      45.7
+     ],
+     [
+      139,
+      41
+     ],
+     [
+      135,
+      35
+     ],
+     [
+      129,
+      34.6
+     ],
+     [
+      129,
+      31
+     ]
+    ]
+   },
+   {
+    "id": "formosa",
+    "name": "Formosa",
+    "base": 1938,
+    "mask": [
+     [
+      119.8,
+      21.8
+     ],
+     [
+      122.2,
+      21.8
+     ],
+     [
+      122.2,
+      25.4
+     ],
+     [
+      119.8,
+      25.4
+     ]
+    ]
+   },
+   {
+    "id": "china",
+    "name": "China",
+    "base": 1938,
+    "mask": [
+     [
+      97,
+      21
+     ],
+     [
+      108,
+      21.5
+     ],
+     [
+      110,
+      19.8
+     ],
+     [
+      117,
+      23
+     ],
+     [
+      122,
+      30
+     ],
+     [
+      122.6,
+      31.6
+     ],
+     [
+      121,
+      37
+     ],
+     [
+      119,
+      39.5
+     ],
+     [
+      115,
+      41.6
+     ],
+     [
+      111,
+      44
+     ],
+     [
+      105,
+      42
+     ],
+     [
+      100,
+      41.5
+     ],
+     [
+      97,
+      38.5
+     ],
+     [
+      90,
+      35
+     ],
+     [
+      92,
+      30
+     ],
+     [
+      98,
+      28.5
+     ],
+     [
+      97,
+      21
+     ]
+    ],
+    "minus": [
+     "manchukuo",
+     "korea",
+     "formosa"
+    ]
+   },
+   {
+    "id": "ussr",
+    "name": "Soviet Union",
+    "base": 1938,
+    "subjects": [
+     "USSR"
+    ]
+   },
+   {
+    "id": "burma",
+    "name": "Burma",
+    "base": 1938,
+    "names": [
+     "British Raj"
+    ],
+    "mask": [
+     [
+      92.2,
+      9
+     ],
+     [
+      101.6,
+      9
+     ],
+     [
+      101.6,
+      28.6
+     ],
+     [
+      96.2,
+      28.6
+     ],
+     [
+      94,
+      27
+     ],
+     [
+      92.2,
+      24
+     ],
+     [
+      92.2,
+      9
+     ]
+    ]
+   },
+   {
+    "id": "raj",
+    "name": "British Raj",
+    "base": 1938,
+    "names": [
+     "British Raj"
+    ],
+    "minus": [
+     "burma"
+    ]
+   },
+   {
+    "id": "malaya",
+    "name": "Malaya",
+    "base": 1938,
+    "names": [
+     "Malaysia"
+    ]
+   },
+   {
+    "id": "uk",
+    "name": "United Kingdom",
+    "base": 1938,
+    "subjects": [
+     "United Kingdom",
+     "United Kingdom of Great Britain and Ireland"
+    ],
+    "mask": [
+     [
+      -11,
+      49
+     ],
+     [
+      2.5,
+      49
+     ],
+     [
+      2.5,
+      61
+     ],
+     [
+      -11,
+      61
+     ]
+    ]
+   },
+   {
+    "id": "canada",
+    "name": "Canada",
+    "base": 1938,
+    "names": [
+     "Canada",
+     "Dominion of Newfoundland"
+    ]
+   },
+   {
+    "id": "australia",
+    "name": "Australia",
+    "base": 1938,
+    "names": [
+     "Australia"
+    ]
+   },
+   {
+    "id": "west-indies",
+    "name": "West Indies",
+    "base": 1938,
+    "mask": [
+     [
+      -80,
+      10
+     ],
+     [
+      -59,
+      10
+     ],
+     [
+      -59,
+      27
+     ],
+     [
+      -80,
+      27
+     ]
+    ],
+    "names": [
+     "Jamaica",
+     "Trinidad",
+     "Bahamas",
+     "Barbados"
+    ]
+   },
+   {
+    "id": "british-africa",
+    "name": "British Africa",
+    "base": 1938,
+    "subjects": [
+     "United Kingdom",
+     "United Kingdom of Great Britain and Ireland"
+    ],
+    "names": [
+     "Union of South Africa",
+     "Sudan",
+     "Egypt"
+    ],
+    "mask": [
+     [
+      -20,
+      -36
+     ],
+     [
+      52,
+      -36
+     ],
+     [
+      52,
+      32
+     ],
+     [
+      -20,
+      32
+     ]
+    ]
+   },
+   {
+    "id": "rest",
+    "name": "Rest of the British Empire",
+    "base": 1938,
+    "subjects": [
+     "United Kingdom",
+     "United Kingdom of Great Britain and Ireland"
+    ],
+    "minus": [
+     "uk",
+     "raj",
+     "burma",
+     "malaya",
+     "british-africa",
+     "west-indies",
+     "canada",
+     "australia"
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": 1,
+    "until": 7,
+    "regions": [
+     "china"
+    ],
+    "owner": "Outbreak"
+   },
+   {
+    "t": 2,
+    "until": 7,
+    "regions": [
+     "japan",
+     "manchukuo",
+     "korea",
+     "formosa"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 2,
+    "until": 7,
+    "regions": [
+     "china"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 3,
+    "until": 7,
+    "regions": [
+     "raj",
+     "burma",
+     "malaya"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 3,
+    "until": 7,
+    "regions": [
+     "china",
+     "japan",
+     "manchukuo",
+     "korea",
+     "formosa"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 4,
+    "until": 7,
+    "regions": [
+     "ussr",
+     "uk",
+     "british-africa",
+     "rest"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 4,
+    "until": 7,
+    "regions": [
+     "china",
+     "japan",
+     "manchukuo",
+     "korea",
+     "formosa",
+     "raj",
+     "burma",
+     "malaya"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 5,
+    "until": 7,
+    "regions": [
+     "canada",
+     "australia",
+     "west-indies"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 5,
+    "until": 7,
+    "regions": [
+     "china",
+     "japan",
+     "manchukuo",
+     "korea",
+     "formosa",
+     "raj",
+     "burma",
+     "malaya",
+     "ussr",
+     "uk",
+     "british-africa",
+     "rest"
+    ],
+    "owner": "Spreading"
+   },
+   {
+    "t": 7,
+    "region": "china",
+    "owner": "Over 70% dead"
+   },
+   {
+    "t": 7,
+    "region": "malaya",
+    "owner": "Over 70% dead"
+   },
+   {
+    "t": 7,
+    "region": "manchukuo",
+    "owner": "Over 70% dead"
+   },
+   {
+    "t": 7,
+    "region": "ussr",
+    "owner": "55–69% dead"
+   },
+   {
+    "t": 7,
+    "region": "formosa",
+    "owner": "55–69% dead"
+   },
+   {
+    "t": 7,
+    "region": "korea",
+    "owner": "55–69% dead"
+   },
+   {
+    "t": 7,
+    "region": "burma",
+    "owner": "55–69% dead"
+   },
+   {
+    "t": 7,
+    "region": "uk",
+    "owner": "40–54% dead"
+   },
+   {
+    "t": 7,
+    "region": "japan",
+    "owner": "40–54% dead"
+   },
+   {
+    "t": 7,
+    "region": "british-africa",
+    "owner": "40–54% dead"
+   },
+   {
+    "t": 7,
+    "region": "raj",
+    "owner": "Under 40% dead"
+   },
+   {
+    "t": 7,
+    "region": "rest",
+    "owner": "Under 40% dead"
+   },
+   {
+    "t": 7,
+    "region": "canada",
+    "owner": "Under 40% dead"
+   },
+   {
+    "t": 7,
+    "region": "australia",
+    "owner": "Under 40% dead"
+   },
+   {
+    "t": 7,
+    "region": "west-indies",
+    "owner": "Under 40% dead"
+   }
+  ],
+  "events": [
+   {
+    "t": 1,
+    "title": "A chicken in Anhui",
+    "text": "October 23: three Japanese soldiers take a chicken from a farmer. One falls ill. By October 27, 56 people are infected, including a Chinese doctor and his family.",
+    "at": [
+     31.86,
+     117.28
+    ]
+   },
+   {
+    "t": 2,
+    "title": "Into the Japanese Empire",
+    "text": "Troop rotations carry the disease to Japan, Korea, Formosa and Manchukuo.",
+    "at": [
+     35.68,
+     139.69
+    ]
+   },
+   {
+    "t": 3,
+    "title": "India and Southeast Asia",
+    "text": "The disease crosses the Burma front and reaches Calcutta and Singapore.",
+    "at": [
+     22.57,
+     88.36
+    ]
+   },
+   {
+    "t": 4,
+    "title": "A world pandemic",
+    "text": "January 4, 1943: 23.1 million infected and nearly 3 million dead. The Soviet Union, Britain and British Africa are hit.",
+    "at": [
+     55.75,
+     37.62
+    ]
+   },
+   {
+    "t": 5,
+    "title": "Across the oceans",
+    "text": "Canada, Australia and the West Indies report cases.",
+    "at": [
+     45.42,
+     -75.7
+    ]
+   },
+   {
+    "t": 6,
+    "title": "The war stalls",
+    "text": "With armies on every front losing men to the disease, fighting slows to a crawl. *(Suggested; the scenario data covers Oct 1942–Jan 1943 and April 30, 1943.)*",
+    "at": [
+     48.7,
+     44.5
+    ]
+   },
+   {
+    "t": 7,
+    "title": "756 million dead",
+    "text": "By April 30, 1943, the toll in the listed regions reaches 756.5 million, including 350 million in China (75%) and 117 million in the Soviet Union (69%).",
+    "at": [
+     31.67,
+     111.74
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1,
+    "title": "Stalingrad",
+    "text": "The Battle of Stalingrad grinds on; Allied landings in North Africa (Nov 8)."
+   },
+   {
+    "t": 4,
+    "title": "Casablanca Conference",
+    "text": "Roosevelt and Churchill demand unconditional surrender."
+   },
+   {
+    "t": 5,
+    "title": "German surrender at Stalingrad",
+    "text": "February 2, 1943."
+   },
+   {
+    "t": 7,
+    "title": "Spring 1943",
+    "text": "The Axis is about to lose North Africa. No pandemic."
+   }
+  ],
+  "note": "Which month each region is reached is a suggestion; the death tolls are from the scenario's April 30, 1943 map."
+ },
+ "compare": {
+  "pod": 1942,
+  "podLabel": "October 23, 1942",
+  "intro": "The same war, until a chicken in Anhui.",
+  "rows": [
+   {
+    "t": 1937,
+    "same": true,
+    "text": "Japan invades China."
+   },
+   {
+    "t": 1941,
+    "same": true,
+    "text": "Pearl Harbor. The US enters the war."
+   },
+   {
+    "t": 1942,
+    "label": "Oct 1942",
+    "real": "Stalingrad and El Alamein. Japan's army garrisons Anhui.",
+    "alt": "Japanese soldiers in Anhui catch a hyper-contagious, deadly disease from a farmer's chicken.",
+    "key": true
+   },
+   {
+    "t": 1942.5,
+    "label": "Nov–Dec 1942",
+    "real": "Allied landings in North Africa. The Soviets encircle the Germans at Stalingrad.",
+    "alt": "The disease spreads through the Japanese Empire and into India and Southeast Asia."
+   },
+   {
+    "t": 1943,
+    "label": "Jan 1943",
+    "real": "The Casablanca Conference.",
+    "alt": "23.1 million infected and nearly 3 million dead by January 4.",
+    "key": true
+   },
+   {
+    "t": 1943.3,
+    "label": "Apr 30, 1943",
+    "real": "The Axis is weeks from losing North Africa.",
+    "alt": "756.5 million dead, three-quarters of China and two-thirds of the Soviet Union.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "A disease that kills most of China, Japan and the Soviet Union, but mostly spares Germany.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1942,
+    "label": "Oct 1942",
+    "title": "Soldiers in Anhui catch a new disease",
+    "big": true
+   },
+   {
+    "id": "doctor",
+    "parent": "pod",
+    "year": 1942,
+    "label": "Oct 26",
+    "title": "A Chinese doctor can't diagnose it"
+   },
+   {
+    "id": "china",
+    "parent": "doctor",
+    "year": 1943,
+    "title": "75% of China dies",
+    "big": true
+   },
+   {
+    "id": "japan",
+    "parent": "pod",
+    "year": 1942,
+    "label": "Nov 1942",
+    "title": "It spreads through Japan's empire"
+   },
+   {
+    "id": "pacific",
+    "parent": "japan",
+    "year": 1943,
+    "title": "Japan's war machine collapses",
+    "text": "With 42% dead at home and 72% in Manchukuo. (Suggested.)"
+   },
+   {
+    "id": "raj",
+    "parent": "pod",
+    "year": 1942,
+    "label": "Dec 1942",
+    "title": "India and Burma are hit"
+   },
+   {
+    "id": "britain",
+    "parent": "raj",
+    "year": 1943,
+    "title": "Britain loses 46% at home",
+    "big": true
+   },
+   {
+    "id": "ussr",
+    "parent": "raj",
+    "year": 1943,
+    "label": "Jan 1943",
+    "title": "69% of the Soviet Union dies",
+    "big": true
+   },
+   {
+    "id": "eastfront",
+    "parent": "ussr",
+    "year": 1943,
+    "title": "The Eastern Front empties out",
+    "text": "Why the scenario is called the Hitler Flu. (Suggested.)"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 4,
+    "masthead": "The Times",
+    "city": "London",
+    "date": "January 5, 1943",
+    "price": "Twopence",
+    "headline": "Plague in the East",
+    "deck": "Twenty-three million stricken. Doctors cannot name the disease.",
+    "columns": [
+     {
+      "head": "From Calcutta",
+      "text": "Hospitals are full and burial grounds closed. The Viceroy has asked for every doctor that can be spared from the Middle East."
+     },
+     {
+      "head": "At Home",
+      "text": "Ministry of Health officials urge the public to avoid crowds and report any fever at once. Cinemas in several cities have closed."
+     }
+    ]
+   },
+   {
+    "t": 7,
+    "masthead": "Chicago Daily Tribune",
+    "city": "Chicago",
+    "date": "May 1, 1943",
+    "price": "Three Cents",
+    "headline": "756 Million Dead",
+    "deck": "The world's worst plague since the Black Death. China and Russia hardest hit.",
+    "columns": [
+     {
+      "head": "The Toll",
+      "text": "China: 350 million. The Soviet Union: 117 million. British India: 116 million. Japan: 30 million. Great Britain: 22 million."
+     },
+     {
+      "head": "Washington",
+      "text": "The President has ordered every port on the Pacific coast closed to arriving troopships until further notice."
+     }
+    ]
+   }
+  ],
+  "lists": [
+   {
+    "title": "Deaths by April 30, 1943",
+    "columns": [
+     "Region",
+     "Deaths",
+     "% of population"
+    ],
+    "rows": [
+     [
+      "China",
+      "350,000,000",
+      "75%"
+     ],
+     [
+      "Soviet Union",
+      "117,000,000",
+      "69%"
+     ],
+     [
+      "British Raj",
+      "116,000,000",
+      "31%"
+     ],
+     [
+      "Manchukuo",
+      "36,000,000",
+      "72%"
+     ],
+     [
+      "Japan",
+      "30,000,000",
+      "42%"
+     ],
+     [
+      "British Africa",
+      "29,800,000",
+      "40%"
+     ],
+     [
+      "United Kingdom",
+      "22,100,000",
+      "46%"
+     ],
+     [
+      "Rest of Britain",
+      "18,000,000",
+      "31%"
+     ],
+     [
+      "Korea",
+      "14,000,000",
+      "58%"
+     ],
+     [
+      "Burma",
+      "9,100,000",
+      "57%"
+     ],
+     [
+      "Malaya",
+      "4,000,000",
+      "74%"
+     ],
+     [
+      "Formosa",
+      "4,000,000",
+      "62%"
+     ],
+     [
+      "Canada",
+      "3,400,000",
+      "31%"
+     ],
+     [
+      "Australia",
+      "2,000,000",
+      "29%"
+     ],
+     [
+      "West Indies",
+      "1,100,000",
+      "29%"
+     ]
+    ],
+    "note": "From the scenario's April 30, 1943 map. Total: 756,500,000."
+   }
+  ]
+ },
+ "script": {
+  "hook": "In October 1942, three Japanese soldiers stole a chicken. Six months later, 756 million people were dead.",
+  "outro": "A pandemic in the middle of World War II, and it spares the one man everyone wanted dead. How do you think the war ends? Tell me in the comments."
+ }
+}

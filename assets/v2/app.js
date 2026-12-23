@@ -103,7 +103,7 @@ async function loadScenarios() {
   for (const row of (md + '\n' + extra).split('\n')) {
     if (!/^\|\s*\[/.test(row)) continue;
     const cells = row.split('|').slice(1, -1).map(c => c.trim());
-    const m = cells[0].match(/\[\*{0,2}(.+?)\*{0,2}\]\((scenarios\/([^/)]+)[^)]*)\)/);
+    const m = cells[0].match(/\[\*{0,2}(.+?)\*{0,2}\]\((?:\.\.\/)?(scenarios\/([^/)]+)[^)]*)\)/);
     if (m && !list.some(x => x.slug === m[3])) list.push({ title: m[1], slug: m[3], premise: cells[1] || '', era: cells[2] || '' });
   }
   await Promise.all(list.map(async s => {
@@ -112,7 +112,7 @@ async function loadScenarios() {
       Object.assign(s, info, { title: s.title || info.title });
     } catch (e) { s.files = []; }
     s.world = await loadWorld(s.slug);
-    s.podYear = (s.world && s.world.compare && s.world.compare.pod) ?? firstYear(s.pod) ?? firstYear(s.era) ?? 9999;
+    s.podYear = firstYear(s.pod) ?? (s.world && s.world.compare && s.world.compare.pod) ?? firstYear(s.era) ?? 9999;
   }));
   list.sort((a, b) => a.podYear - b.podYear);
   return (state.scenarios = list);

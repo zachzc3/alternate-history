@@ -1,0 +1,756 @@
+{
+ "map": {
+  "title": "The Anglosphere Divide, 1914–1921",
+  "kind": "Borders",
+  "start": 1914,
+  "end": 1921,
+  "step": 1,
+  "view": {
+   "center": [
+    48,
+    -35
+   ],
+   "zoom": 2.6
+  },
+  "bases": [
+   {
+    "from": 1914,
+    "file": "data/basemaps/world_1914.geojson",
+    "label": "real borders of 1914"
+   },
+   {
+    "from": 1920,
+    "file": "data/basemaps/world_1920.geojson",
+    "label": "real borders of 1920"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "United Kingdom of Great Britain and Ireland": "British Empire",
+   "United Kingdom": "British Empire",
+   "Canada": "British Empire",
+   "Dominion of Newfoundland": "British Empire",
+   "Australia": "British Empire"
+  },
+  "colors": {
+   "United States": "#5b8ee0",
+   "US-occupied Canada": "#8fb3ec",
+   "British Empire": "#c8463d",
+   "German Empire": "#6b6b6b",
+   "German-occupied": "#9a9a9a",
+   "League of Nations zone": "#b8a07a",
+   "France": "#7b5cc4",
+   "Irish Republic": "#3c9e5a",
+   "Irish Free State": "#3c9e5a",
+   "Austro-Hungarian Empire": "#d9b25a",
+   "Ottoman Empire": "#8fb573"
+  },
+  "regionDefs": [
+   {
+    "id": "canada-south",
+    "name": "Ontario and Quebec",
+    "base": 1914,
+    "names": [
+     "Canada"
+    ],
+    "mask": [
+     [
+      -90,
+      46
+     ],
+     [
+      -90,
+      49.5
+     ],
+     [
+      -79.5,
+      49.5
+     ],
+     [
+      -79.5,
+      53
+     ],
+     [
+      -64,
+      53
+     ],
+     [
+      -57.1,
+      51.4
+     ],
+     [
+      -64,
+      48.7
+     ],
+     [
+      -67.5,
+      48
+     ],
+     [
+      -69.2,
+      47.4
+     ],
+     [
+      -70.6,
+      45
+     ],
+     [
+      -74.4,
+      44.9
+     ],
+     [
+      -79,
+      43
+     ],
+     [
+      -83.5,
+      41.5
+     ],
+     [
+      -90,
+      46
+     ]
+    ]
+   },
+   {
+    "id": "maritimes",
+    "name": "The Maritimes",
+    "base": 1914,
+    "names": [
+     "Canada"
+    ],
+    "mask": [
+     [
+      -69.2,
+      47.4
+     ],
+     [
+      -67.5,
+      48
+     ],
+     [
+      -64,
+      48.7
+     ],
+     [
+      -61,
+      47.5
+     ],
+     [
+      -59.6,
+      46.2
+     ],
+     [
+      -60,
+      45
+     ],
+     [
+      -66,
+      43.3
+     ],
+     [
+      -67.2,
+      44.6
+     ],
+     [
+      -69.2,
+      47.4
+     ]
+    ]
+   },
+   {
+    "id": "belgium",
+    "name": "Belgium",
+    "base": 1914,
+    "names": [
+     "Belgium"
+    ]
+   },
+   {
+    "id": "nf-front",
+    "name": "Occupied northern France",
+    "base": 1914,
+    "names": [
+     "France"
+    ],
+    "mask": [
+     [
+      1.6,
+      51.1
+     ],
+     [
+      2.6,
+      51.1
+     ],
+     [
+      4.2,
+      50.1
+     ],
+     [
+      5.8,
+      49.5
+     ],
+     [
+      6.5,
+      49.4
+     ],
+     [
+      7.2,
+      48.6
+     ],
+     [
+      5,
+      48.9
+     ],
+     [
+      3.2,
+      49.3
+     ],
+     [
+      2.6,
+      49.6
+     ],
+     [
+      1.6,
+      51.1
+     ]
+    ]
+   },
+   {
+    "id": "nf-paris",
+    "name": "Paris and the north",
+    "base": 1914,
+    "names": [
+     "France"
+    ],
+    "mask": [
+     [
+      -1.9,
+      49.7
+     ],
+     [
+      1.6,
+      51.1
+     ],
+     [
+      2.6,
+      49.6
+     ],
+     [
+      3.2,
+      49.3
+     ],
+     [
+      5,
+      48.9
+     ],
+     [
+      7.2,
+      48.6
+     ],
+     [
+      7.6,
+      48.2
+     ],
+     [
+      2.5,
+      47.9
+     ],
+     [
+      -1.9,
+      48.4
+     ],
+     [
+      -1.9,
+      49.7
+     ]
+    ],
+    "minus": [
+     "nf-front"
+    ]
+   },
+   {
+    "id": "ireland",
+    "name": "Ireland",
+    "base": 1914,
+    "names": [
+     "United Kingdom of Great Britain and Ireland"
+    ],
+    "mask": [
+     [
+      -10.8,
+      51.2
+     ],
+     [
+      -5.8,
+      51.9
+     ],
+     [
+      -6.1,
+      54
+     ],
+     [
+      -7.3,
+      54.15
+     ],
+     [
+      -8.1,
+      54.5
+     ],
+     [
+      -8.3,
+      55.5
+     ],
+     [
+      -10.8,
+      55.5
+     ]
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": 1914,
+    "until": 1919,
+    "view": "both",
+    "regions": [
+     "belgium",
+     "nf-front"
+    ],
+    "owner": "German-occupied"
+   },
+   {
+    "t": 1916,
+    "region": "canada-south",
+    "owner": "US-occupied Canada"
+   },
+   {
+    "t": 1917,
+    "region": "maritimes",
+    "owner": "US-occupied Canada"
+   },
+   {
+    "t": 1918,
+    "region": "nf-paris",
+    "owner": "German-occupied"
+   },
+   {
+    "t": 1919,
+    "regions": [
+     "belgium",
+     "nf-front",
+     "nf-paris"
+    ],
+    "owner": "League of Nations zone"
+   },
+   {
+    "t": 1919,
+    "region": "ireland",
+    "owner": "Irish Republic"
+   },
+   {
+    "t": 1920,
+    "regions": [
+     "canada-south",
+     "maritimes"
+    ],
+    "owner": "United States"
+   },
+   {
+    "t": 1921,
+    "view": "real",
+    "region": "ireland",
+    "owner": "Irish Free State"
+   }
+  ],
+  "events": [
+   {
+    "t": 1914,
+    "title": "War in Europe, and America is not on Britain's side",
+    "text": "Decades of quarrels, from British warships sold to the Confederacy to the Venezuela Crisis of 1895, leave Americans cold to British propaganda.",
+    "at": [
+     50.85,
+     4.35
+    ]
+   },
+   {
+    "t": 1915,
+    "title": "Trouble on the Canadian border",
+    "text": "German communities sabotage Canadian infrastructure and Canada arrests several German-Americans. Theodore Roosevelt calls for war with Britain.",
+    "at": [
+     45.5,
+     -73.57
+    ]
+   },
+   {
+    "t": 1916,
+    "title": "America joins the Central Powers",
+    "text": "March 1916: a British plot to have Mexico attack the Southwest is exposed and British ships shell U-boats docked in Boston. Congress joins the Central Powers on March 29. In June, Pershing pushes into Canada; Montreal falls in July.",
+    "at": [
+     45.5,
+     -73.57
+    ]
+   },
+   {
+    "t": 1917,
+    "title": "The Maritimes fall",
+    "text": "With Britain fighting on two oceans, the Royal Navy pulls back its blockade of America. *(Suggested: the scenario notes stop at July 1916.)*",
+    "at": [
+     44.65,
+     -63.57
+    ]
+   },
+   {
+    "t": 1918,
+    "title": "Paris falls",
+    "text": "Fresh American troops and supplies let Germany break the Western Front. *(Suggested.)*",
+    "at": [
+     48.86,
+     2.35
+    ]
+   },
+   {
+    "t": 1919,
+    "title": "A League garrison in Paris",
+    "text": "A Central Powers peace puts northern France under a League of Nations garrison, commanded by General Ludendorff. James Thomas of Milwaukee is posted there. *(Suggested framing for the story's setting.)*",
+    "at": [
+     48.85,
+     2.3
+    ]
+   },
+   {
+    "t": 1920,
+    "title": "Canada is annexed",
+    "text": "*(Suggested.)*",
+    "at": [
+     45.42,
+     -75.7
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1914,
+    "title": "World War I begins",
+    "text": "Germany occupies Belgium and northern France."
+   },
+   {
+    "t": 1916,
+    "title": "The Easter Rising",
+    "text": "Dublin rises and is crushed. The US stays neutral; Pershing chases Pancho Villa in Mexico."
+   },
+   {
+    "t": 1917,
+    "title": "America joins the Allies",
+    "text": "After the Zimmermann Telegram, the US declares war on Germany."
+   },
+   {
+    "t": 1918,
+    "title": "Armistice",
+    "text": "Germany surrenders on November 11."
+   },
+   {
+    "t": 1919,
+    "title": "Treaty of Versailles",
+    "text": "France gets Alsace-Lorraine back. The League of Nations is founded in Geneva, without the US."
+   },
+   {
+    "t": 1921,
+    "title": "Irish Free State",
+    "text": ""
+   }
+  ],
+  "note": "The scenario notes stop in July 1916. Map steps after that are suggestions that bridge to the story's setting, and are marked as such."
+ },
+ "compare": {
+  "pod": 1861,
+  "podLabel": "The Anglosphere Divide begins",
+  "intro": "The divergence is slow: fifty years of US–UK grudges that never heal.",
+  "rows": [
+   {
+    "t": 1861,
+    "real": "Britain stays neutral in the Civil War, and relations recover by the 1870s.",
+    "alt": "British warship sales to the Confederacy start a lasting grudge.",
+    "key": true
+   },
+   {
+    "t": 1866,
+    "real": "Fenian raids into Canada fizzle.",
+    "alt": "A failed Irish invasion of Canada leaves nearly 300 Americans dead."
+   },
+   {
+    "t": 1895,
+    "real": "The Venezuela Crisis is settled by arbitration and starts a \"Great Rapprochement.\"",
+    "alt": "The Venezuela Crisis becomes a lasting flashpoint."
+   },
+   {
+    "t": 1914,
+    "real": "Americans lean toward Britain, helped by British propaganda about German atrocities.",
+    "alt": "Americans shrug off British propaganda, and German-American communities stay loud and proud."
+   },
+   {
+    "t": 1916,
+    "real": "The US stays neutral. Pershing chases Pancho Villa in Mexico. The Easter Rising is crushed.",
+    "alt": "A harsher Easter Rising, a British plot with Mexico and shells in Boston harbor bring America into the war on Germany's side on March 29. Montreal falls in July.",
+    "key": true
+   },
+   {
+    "t": 1917,
+    "real": "The Zimmermann Telegram brings the US into the war against Germany.",
+    "alt": "Britain fights America and Germany at once and eases its blockade of the US."
+   },
+   {
+    "t": 1918,
+    "real": "The Allies win. Ludendorff's spring offensive fails.",
+    "alt": "The Central Powers and America win.",
+    "key": true
+   },
+   {
+    "t": 1919,
+    "real": "The Paris Peace Conference. Ludendorff flees to Sweden in disguise.",
+    "alt": "Paris, blacked out and unstable, is held by a League of Nations garrison under General Ludendorff.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "The protagonist's whole life in Paris traces back to a 50-year grudge.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1861,
+    "title": "Britain arms the Confederacy",
+    "big": true
+   },
+   {
+    "id": "fenian",
+    "parent": "pod",
+    "year": 1866,
+    "title": "Failed Irish invasion of Canada kills 300 Americans"
+   },
+   {
+    "id": "venezuela",
+    "parent": "fenian",
+    "year": 1895,
+    "title": "Venezuela Crisis turns sour"
+   },
+   {
+    "id": "noprop",
+    "parent": "venezuela",
+    "year": 1914,
+    "title": "British propaganda falls flat in America"
+   },
+   {
+    "id": "german",
+    "parent": "noprop",
+    "year": 1914,
+    "title": "German-American culture survives the war",
+    "text": "In our timeline it was erased by wartime propaganda."
+   },
+   {
+    "id": "canada",
+    "parent": "venezuela",
+    "year": 1915,
+    "title": "Sabotage and arrests on the Canadian border"
+   },
+   {
+    "id": "mexico",
+    "parent": "canada",
+    "year": 1916,
+    "title": "A British plot with Mexico is exposed"
+   },
+   {
+    "id": "centrals",
+    "parent": "mexico",
+    "year": 1916,
+    "title": "America joins the Central Powers",
+    "big": true
+   },
+   {
+    "id": "montreal",
+    "parent": "centrals",
+    "year": 1916,
+    "title": "Montreal falls"
+   },
+   {
+    "id": "victory",
+    "parent": "centrals",
+    "year": 1918,
+    "title": "The Central Powers win"
+   },
+   {
+    "id": "league",
+    "parent": "victory",
+    "year": 1919,
+    "title": "A League garrison in Paris under Ludendorff",
+    "big": true
+   },
+   {
+    "id": "james",
+    "parent": "league",
+    "year": 1919,
+    "title": "James Thomas, pacifist from Milwaukee, is posted to Paris",
+    "big": true
+   },
+   {
+    "id": "irish",
+    "parent": "pod",
+    "year": 1916,
+    "title": "A bloodier Easter Rising",
+    "text": "Irish Americans turn even harder against Britain."
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1916,
+    "masthead": "The Milwaukee Sentinel",
+    "city": "Milwaukee",
+    "date": "March 30, 1916",
+    "price": "Two Cents",
+    "headline": "America Joins the Central Powers",
+    "deck": "Congress votes for war with Britain after the shelling of Boston harbor.",
+    "columns": [
+     {
+      "head": "The Vote",
+      "text": "The resolution passed both houses within hours. Members cited British shells in Boston, the plot to set Mexico against the Southwest and bandits paid in British gold."
+     },
+     {
+      "head": "In Our City",
+      "text": "Turner halls and German singing societies flew the Stars and Stripes beside the black, white and red. Recruiting offices on Third Street opened at dawn."
+     },
+     {
+      "head": "Colonel Roosevelt",
+      "text": "\"I told them a year ago,\" the Colonel said from Oyster Bay. \"Now let us finish it in Canada.\""
+     }
+    ]
+   },
+   {
+    "t": 1916,
+    "masthead": "New-York Tribune",
+    "city": "New York",
+    "date": "July 1916",
+    "price": "One Cent",
+    "headline": "Montreal Falls",
+    "deck": "Pershing's army enters the city. Britain pulls back its blockade to defend the Atlantic.",
+    "columns": [
+     {
+      "head": "From the Front",
+      "text": "American columns crossed the St. Lawrence after three days of shelling. Canadian militia withdrew toward Quebec City."
+     },
+     {
+      "head": "The Atlantic",
+      "text": "Shipping agents report that British cruisers have left their stations off New York, the first open sea lanes since spring."
+     }
+    ]
+   },
+   {
+    "t": 1919,
+    "masthead": "Le Temps",
+    "city": "Paris",
+    "date": "1919",
+    "price": "15 centimes",
+    "headline": "La Garnison de la Ligue",
+    "deck": "Le général Ludendorff prend le commandement de Paris.",
+    "columns": [
+     {
+      "head": "Couvre-feu",
+      "text": "Le couvre-feu commence à vingt heures. L'éclairage public reste éteint dans tous les arrondissements jusqu'à nouvel ordre."
+     },
+     {
+      "head": "Les Américains",
+      "text": "Des soldats américains, dont beaucoup parlent allemand, patrouillent les boulevards aux côtés des troupes impériales."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "League of Nations Garrison of Paris",
+    "years": "1919",
+    "blurb": "An imagined garrison flag in the Central Powers' colors.",
+    "bands": [
+     "#111111",
+     "#ffffff",
+     "#c8102e"
+    ],
+    "dir": "h",
+    "ring": {
+     "color": "#d9ad55",
+     "r": 0.26
+    }
+   },
+   {
+    "name": "United States",
+    "years": "1916 (48 stars)",
+    "blurb": "The same flag, on the other side of the trenches.",
+    "stripes": {
+     "n": 13,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#3c3b6e",
+     "stars": 48,
+     "w": 0.4,
+     "h": 0.54
+    }
+   },
+   {
+    "name": "Irish Republic",
+    "years": "1919",
+    "blurb": "Ireland breaks away from a beaten Britain. (Suggested.)",
+    "bands": [
+     "#169b62",
+     "#ffffff",
+     "#ff883e"
+    ],
+    "dir": "v"
+   }
+  ],
+  "lists": [
+   {
+    "title": "Who's who in 1916",
+    "columns": [
+     "Person",
+     "Real 1916",
+     "Alternate 1916"
+    ],
+    "rows": [
+     [
+      "Woodrow Wilson",
+      "Keeps the US neutral",
+      "Leads the US into war with Britain"
+     ],
+     [
+      "Theodore Roosevelt",
+      "Calls for war with Germany",
+      "Calls for war with Britain"
+     ],
+     [
+      "John J. Pershing",
+      "Chases Pancho Villa in Mexico",
+      "Invades Canada; takes Montreal"
+     ],
+     [
+      "Erich Ludendorff",
+      "Runs Germany's war effort",
+      "Later commands the League garrison of Paris"
+     ],
+     [
+      "James Thomas",
+      "—",
+      "24, pacifist, from Milwaukee"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "hook": "In 1916, the United States went to war. Not against Germany. Against Britain.",
+  "outro": "So that's how an American pacifist from Milwaukee ends up guarding a blacked-out Paris. Should I keep writing his story? Tell me in the comments."
+ }
+}

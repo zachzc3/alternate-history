@@ -1,0 +1,1793 @@
+{
+ "map": {
+  "title": "World Cup hosts and champions, 1980–2076",
+  "kind": "Tournaments",
+  "times": [
+   1980,
+   1984,
+   1986,
+   1990,
+   1994,
+   1998,
+   2002,
+   2006,
+   2010,
+   2014,
+   2018,
+   2022,
+   2026,
+   2030,
+   2034,
+   2038,
+   2042,
+   2048,
+   2052,
+   2056,
+   2060,
+   2064,
+   2068,
+   2072,
+   2076
+  ],
+  "labels": {
+   "1980": "1980 Olympics",
+   "1984": "1984 Olympics"
+  },
+  "view": {
+   "center": [
+    25,
+    -10
+   ],
+   "zoom": 1.6
+  },
+  "baseStyle": "muted",
+  "bases": [
+   {
+    "from": -9999,
+    "file": "data/basemaps/world_2010.geojson",
+    "label": "modern borders"
+   }
+  ],
+  "regions": "regions.geojson",
+  "colors": {
+   "Host": "#d9ad55",
+   "Champion": "#5b8ee0",
+   "Host and champion": "#5fbf8f",
+   "Olympic host": "#d0604a"
+  },
+  "legend": [
+   "Host",
+   "Champion",
+   "Host and champion"
+  ],
+  "speed": 1300,
+  "note": "Germany is drawn with today's borders even in years when West Germany played.",
+  "regionDefs": [
+   {
+    "id": "usa",
+    "name": "United States",
+    "base": 2010,
+    "names": [
+     "United States"
+    ]
+   },
+   {
+    "id": "mexico",
+    "name": "Mexico",
+    "base": 2010,
+    "names": [
+     "Mexico"
+    ]
+   },
+   {
+    "id": "italy",
+    "name": "Italy",
+    "base": 2010,
+    "names": [
+     "Italy"
+    ]
+   },
+   {
+    "id": "brazil",
+    "name": "Brazil",
+    "base": 2010,
+    "names": [
+     "Brazil"
+    ]
+   },
+   {
+    "id": "france",
+    "name": "France",
+    "base": 2010,
+    "names": [
+     "France"
+    ]
+   },
+   {
+    "id": "korea",
+    "name": "South Korea",
+    "base": 2010,
+    "names": [
+     "Korea, Republic of"
+    ]
+   },
+   {
+    "id": "japan",
+    "name": "Japan",
+    "base": 2010,
+    "names": [
+     "Japan"
+    ]
+   },
+   {
+    "id": "germany",
+    "name": "Germany",
+    "base": 2010,
+    "names": [
+     "Germany"
+    ]
+   },
+   {
+    "id": "uk",
+    "name": "England (UK)",
+    "base": 2010,
+    "names": [
+     "United Kingdom"
+    ]
+   },
+   {
+    "id": "south-africa",
+    "name": "South Africa",
+    "base": 2010,
+    "names": [
+     "South Africa"
+    ]
+   },
+   {
+    "id": "russia",
+    "name": "Russia",
+    "base": 2010,
+    "names": [
+     "Russia"
+    ]
+   },
+   {
+    "id": "australia",
+    "name": "Australia",
+    "base": 2010,
+    "names": [
+     "Australia"
+    ]
+   },
+   {
+    "id": "argentina",
+    "name": "Argentina",
+    "base": 2010,
+    "names": [
+     "Argentina"
+    ]
+   },
+   {
+    "id": "spain",
+    "name": "Spain",
+    "base": 2010,
+    "names": [
+     "Spain"
+    ]
+   },
+   {
+    "id": "qatar",
+    "name": "Qatar",
+    "base": 2010,
+    "names": [
+     "Qatar"
+    ]
+   },
+   {
+    "id": "canada",
+    "name": "Canada",
+    "base": 2010,
+    "names": [
+     "Canada"
+    ]
+   },
+   {
+    "id": "portugal",
+    "name": "Portugal",
+    "base": 2010,
+    "names": [
+     "Portugal"
+    ]
+   },
+   {
+    "id": "morocco",
+    "name": "Morocco",
+    "base": 2010,
+    "names": [
+     "Morocco"
+    ]
+   },
+   {
+    "id": "uruguay",
+    "name": "Uruguay",
+    "base": 2010,
+    "names": [
+     "Uruguay"
+    ]
+   },
+   {
+    "id": "paraguay",
+    "name": "Paraguay",
+    "base": 2010,
+    "names": [
+     "Paraguay"
+    ]
+   },
+   {
+    "id": "saudi",
+    "name": "Saudi Arabia",
+    "base": 2010,
+    "names": [
+     "Saudi Arabia"
+    ]
+   },
+   {
+    "id": "ireland",
+    "name": "Ireland",
+    "base": 2010,
+    "names": [
+     "Ireland"
+    ]
+   },
+   {
+    "id": "belgium",
+    "name": "Belgium",
+    "base": 2010,
+    "names": [
+     "Belgium"
+    ]
+   },
+   {
+    "id": "netherlands",
+    "name": "Netherlands",
+    "base": 2010,
+    "names": [
+     "Netherlands"
+    ]
+   },
+   {
+    "id": "luxembourg",
+    "name": "Luxembourg",
+    "base": 2010,
+    "names": [
+     "Luxembourg"
+    ]
+   },
+   {
+    "id": "colombia",
+    "name": "Colombia",
+    "base": 2010,
+    "names": [
+     "Colombia"
+    ]
+   },
+   {
+    "id": "venezuela",
+    "name": "Venezuela",
+    "base": 2010,
+    "names": [
+     "Venezuela"
+    ]
+   },
+   {
+    "id": "peru",
+    "name": "Peru",
+    "base": 2010,
+    "names": [
+     "Peru"
+    ]
+   },
+   {
+    "id": "egypt",
+    "name": "Egypt",
+    "base": 2010,
+    "names": [
+     "Egypt"
+    ]
+   },
+   {
+    "id": "algeria",
+    "name": "Algeria",
+    "base": 2010,
+    "names": [
+     "Algeria"
+    ]
+   },
+   {
+    "id": "tunisia",
+    "name": "Tunisia",
+    "base": 2010,
+    "names": [
+     "Tunisia"
+    ]
+   },
+   {
+    "id": "libya",
+    "name": "Libya",
+    "base": 2010,
+    "names": [
+     "Libya"
+    ]
+   },
+   {
+    "id": "china",
+    "name": "China",
+    "base": 2010,
+    "names": [
+     "China"
+    ]
+   },
+   {
+    "id": "turkey",
+    "name": "Turkey",
+    "base": 2010,
+    "names": [
+     "Turkey"
+    ]
+   },
+   {
+    "id": "greece",
+    "name": "Greece",
+    "base": 2010,
+    "names": [
+     "Greece"
+    ]
+   },
+   {
+    "id": "serbia",
+    "name": "Serbia",
+    "base": 2010,
+    "names": [
+     "Serbia"
+    ]
+   },
+   {
+    "id": "panama",
+    "name": "Panama",
+    "base": 2010,
+    "names": [
+     "Panama"
+    ]
+   },
+   {
+    "id": "cuba",
+    "name": "Cuba",
+    "base": 2010,
+    "names": [
+     "Cuba"
+    ]
+   },
+   {
+    "id": "indonesia",
+    "name": "Indonesia",
+    "base": 2010,
+    "names": [
+     "Indonesia"
+    ]
+   },
+   {
+    "id": "thailand",
+    "name": "Thailand",
+    "base": 2010,
+    "names": [
+     "Thailand"
+    ]
+   },
+   {
+    "id": "vietnam",
+    "name": "Vietnam",
+    "base": 2010,
+    "names": [
+     "Vietnam"
+    ]
+   },
+   {
+    "id": "austria",
+    "name": "Austria",
+    "base": 2010,
+    "names": [
+     "Austria"
+    ]
+   },
+   {
+    "id": "czechia",
+    "name": "Czechia",
+    "base": 2010,
+    "names": [
+     "Czech Republic"
+    ]
+   },
+   {
+    "id": "poland",
+    "name": "Poland",
+    "base": 2010,
+    "names": [
+     "Poland"
+    ]
+   },
+   {
+    "id": "sw-usa",
+    "name": "Southwest USA",
+    "base": 2010,
+    "names": [
+     "United States"
+    ],
+    "mask": [
+     [
+      -125,
+      31
+     ],
+     [
+      -125,
+      38
+     ],
+     [
+      -109,
+      38
+     ],
+     [
+      -103,
+      36.5
+     ],
+     [
+      -97,
+      30
+     ],
+     [
+      -97,
+      25.5
+     ],
+     [
+      -108,
+      31.3
+     ],
+     [
+      -114.8,
+      32.5
+     ],
+     [
+      -117.2,
+      32.5
+     ],
+     [
+      -125,
+      31
+     ]
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": 1980,
+    "until": 1984,
+    "region": "usa",
+    "owner": "Olympic host"
+   },
+   {
+    "t": 1984,
+    "until": 1986,
+    "region": "russia",
+    "owner": "Olympic host"
+   },
+   {
+    "t": 1980,
+    "until": 1984,
+    "view": "real",
+    "region": "russia",
+    "owner": "Olympic host"
+   },
+   {
+    "t": 1984,
+    "until": 1986,
+    "view": "real",
+    "region": "usa",
+    "owner": "Olympic host"
+   },
+   {
+    "t": 1986,
+    "until": 1990,
+    "view": "alt",
+    "region": "usa",
+    "owner": "Host"
+   },
+   {
+    "t": 1986,
+    "until": 1990,
+    "view": "alt",
+    "region": "argentina",
+    "owner": "Champion"
+   },
+   {
+    "t": 1990,
+    "until": 1994,
+    "view": "alt",
+    "region": "italy",
+    "owner": "Host"
+   },
+   {
+    "t": 1990,
+    "until": 1994,
+    "view": "alt",
+    "region": "germany",
+    "owner": "Champion"
+   },
+   {
+    "t": 1994,
+    "until": 1998,
+    "view": "alt",
+    "region": "brazil",
+    "owner": "Host and champion"
+   },
+   {
+    "t": 1998,
+    "until": 2002,
+    "view": "alt",
+    "region": "france",
+    "owner": "Host and champion"
+   },
+   {
+    "t": 2002,
+    "until": 2006,
+    "view": "alt",
+    "region": "korea",
+    "owner": "Host"
+   },
+   {
+    "t": 2002,
+    "until": 2006,
+    "view": "alt",
+    "region": "japan",
+    "owner": "Host"
+   },
+   {
+    "t": 2002,
+    "until": 2006,
+    "view": "alt",
+    "region": "argentina",
+    "owner": "Champion"
+   },
+   {
+    "t": 2006,
+    "until": 2010,
+    "view": "alt",
+    "region": "germany",
+    "owner": "Host"
+   },
+   {
+    "t": 2006,
+    "until": 2010,
+    "view": "alt",
+    "region": "uk",
+    "owner": "Champion"
+   },
+   {
+    "t": 2010,
+    "until": 2014,
+    "view": "alt",
+    "region": "south-africa",
+    "owner": "Host"
+   },
+   {
+    "t": 2010,
+    "until": 2014,
+    "view": "alt",
+    "region": "brazil",
+    "owner": "Champion"
+   },
+   {
+    "t": 2014,
+    "until": 2018,
+    "view": "alt",
+    "region": "mexico",
+    "owner": "Host"
+   },
+   {
+    "t": 2014,
+    "until": 2018,
+    "view": "alt",
+    "region": "argentina",
+    "owner": "Champion"
+   },
+   {
+    "t": 2018,
+    "until": 2022,
+    "view": "alt",
+    "region": "russia",
+    "owner": "Host"
+   },
+   {
+    "t": 2018,
+    "until": 2022,
+    "view": "alt",
+    "region": "france",
+    "owner": "Champion"
+   },
+   {
+    "t": 2022,
+    "until": 2026,
+    "view": "alt",
+    "region": "australia",
+    "owner": "Host"
+   },
+   {
+    "t": 2022,
+    "until": 2026,
+    "view": "alt",
+    "region": "argentina",
+    "owner": "Champion"
+   },
+   {
+    "t": 2026,
+    "until": 2030,
+    "view": "alt",
+    "region": "usa",
+    "owner": "Host and champion"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "alt",
+    "region": "portugal",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "alt",
+    "region": "spain",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "alt",
+    "region": "morocco",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "alt",
+    "region": "argentina",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "alt",
+    "region": "uruguay",
+    "owner": "Host"
+   },
+   {
+    "t": 2034,
+    "until": 2038,
+    "view": "alt",
+    "region": "saudi",
+    "owner": "Host"
+   },
+   {
+    "t": 2038,
+    "until": 2042,
+    "view": "alt",
+    "region": "usa",
+    "owner": "Host"
+   },
+   {
+    "t": 2038,
+    "until": 2042,
+    "view": "alt",
+    "region": "mexico",
+    "owner": "Host"
+   },
+   {
+    "t": 2038,
+    "until": 2042,
+    "view": "alt",
+    "region": "canada",
+    "owner": "Host"
+   },
+   {
+    "t": 2042,
+    "until": 2048,
+    "view": "alt",
+    "region": "france",
+    "owner": "Host"
+   },
+   {
+    "t": 2042,
+    "until": 2048,
+    "view": "alt",
+    "region": "uk",
+    "owner": "Host"
+   },
+   {
+    "t": 2042,
+    "until": 2048,
+    "view": "alt",
+    "region": "ireland",
+    "owner": "Host"
+   },
+   {
+    "t": 2042,
+    "until": 2048,
+    "view": "alt",
+    "region": "belgium",
+    "owner": "Host"
+   },
+   {
+    "t": 2042,
+    "until": 2048,
+    "view": "alt",
+    "region": "netherlands",
+    "owner": "Host"
+   },
+   {
+    "t": 2042,
+    "until": 2048,
+    "view": "alt",
+    "region": "luxembourg",
+    "owner": "Host"
+   },
+   {
+    "t": 2048,
+    "until": 2052,
+    "view": "alt",
+    "region": "brazil",
+    "owner": "Host"
+   },
+   {
+    "t": 2048,
+    "until": 2052,
+    "view": "alt",
+    "region": "colombia",
+    "owner": "Host"
+   },
+   {
+    "t": 2048,
+    "until": 2052,
+    "view": "alt",
+    "region": "venezuela",
+    "owner": "Host"
+   },
+   {
+    "t": 2048,
+    "until": 2052,
+    "view": "alt",
+    "region": "peru",
+    "owner": "Host"
+   },
+   {
+    "t": 2052,
+    "until": 2056,
+    "view": "alt",
+    "region": "egypt",
+    "owner": "Host"
+   },
+   {
+    "t": 2052,
+    "until": 2056,
+    "view": "alt",
+    "region": "algeria",
+    "owner": "Host"
+   },
+   {
+    "t": 2052,
+    "until": 2056,
+    "view": "alt",
+    "region": "tunisia",
+    "owner": "Host"
+   },
+   {
+    "t": 2052,
+    "until": 2056,
+    "view": "alt",
+    "region": "morocco",
+    "owner": "Host"
+   },
+   {
+    "t": 2052,
+    "until": 2056,
+    "view": "alt",
+    "region": "libya",
+    "owner": "Host"
+   },
+   {
+    "t": 2052,
+    "until": 2056,
+    "view": "alt",
+    "region": "italy",
+    "owner": "Host"
+   },
+   {
+    "t": 2056,
+    "until": 2060,
+    "view": "alt",
+    "region": "china",
+    "owner": "Host"
+   },
+   {
+    "t": 2060,
+    "until": 2064,
+    "view": "alt",
+    "region": "usa",
+    "owner": "Host"
+   },
+   {
+    "t": 2064,
+    "until": 2068,
+    "view": "alt",
+    "region": "turkey",
+    "owner": "Host"
+   },
+   {
+    "t": 2064,
+    "until": 2068,
+    "view": "alt",
+    "region": "greece",
+    "owner": "Host"
+   },
+   {
+    "t": 2064,
+    "until": 2068,
+    "view": "alt",
+    "region": "russia",
+    "owner": "Host"
+   },
+   {
+    "t": 2064,
+    "until": 2068,
+    "view": "alt",
+    "region": "serbia",
+    "owner": "Host"
+   },
+   {
+    "t": 2068,
+    "until": 2072,
+    "view": "alt",
+    "region": "mexico",
+    "owner": "Host"
+   },
+   {
+    "t": 2068,
+    "until": 2072,
+    "view": "alt",
+    "region": "panama",
+    "owner": "Host"
+   },
+   {
+    "t": 2068,
+    "until": 2072,
+    "view": "alt",
+    "region": "cuba",
+    "owner": "Host"
+   },
+   {
+    "t": 2068,
+    "until": 2072,
+    "view": "alt",
+    "region": "colombia",
+    "owner": "Host"
+   },
+   {
+    "t": 2068,
+    "until": 2072,
+    "view": "alt",
+    "region": "sw-usa",
+    "owner": "Host"
+   },
+   {
+    "t": 2072,
+    "until": 2076,
+    "view": "alt",
+    "region": "australia",
+    "owner": "Host"
+   },
+   {
+    "t": 2072,
+    "until": 2076,
+    "view": "alt",
+    "region": "indonesia",
+    "owner": "Host"
+   },
+   {
+    "t": 2072,
+    "until": 2076,
+    "view": "alt",
+    "region": "thailand",
+    "owner": "Host"
+   },
+   {
+    "t": 2072,
+    "until": 2076,
+    "view": "alt",
+    "region": "vietnam",
+    "owner": "Host"
+   },
+   {
+    "t": 2076,
+    "until": 2080,
+    "view": "alt",
+    "region": "germany",
+    "owner": "Host"
+   },
+   {
+    "t": 2076,
+    "until": 2080,
+    "view": "alt",
+    "region": "austria",
+    "owner": "Host"
+   },
+   {
+    "t": 2076,
+    "until": 2080,
+    "view": "alt",
+    "region": "czechia",
+    "owner": "Host"
+   },
+   {
+    "t": 2076,
+    "until": 2080,
+    "view": "alt",
+    "region": "poland",
+    "owner": "Host"
+   },
+   {
+    "t": 1986,
+    "until": 1990,
+    "view": "real",
+    "region": "mexico",
+    "owner": "Host"
+   },
+   {
+    "t": 1986,
+    "until": 1990,
+    "view": "real",
+    "region": "argentina",
+    "owner": "Champion"
+   },
+   {
+    "t": 1990,
+    "until": 1994,
+    "view": "real",
+    "region": "italy",
+    "owner": "Host"
+   },
+   {
+    "t": 1990,
+    "until": 1994,
+    "view": "real",
+    "region": "germany",
+    "owner": "Champion"
+   },
+   {
+    "t": 1994,
+    "until": 1998,
+    "view": "real",
+    "region": "usa",
+    "owner": "Host"
+   },
+   {
+    "t": 1994,
+    "until": 1998,
+    "view": "real",
+    "region": "brazil",
+    "owner": "Champion"
+   },
+   {
+    "t": 1998,
+    "until": 2002,
+    "view": "real",
+    "region": "france",
+    "owner": "Host and champion"
+   },
+   {
+    "t": 2002,
+    "until": 2006,
+    "view": "real",
+    "region": "korea",
+    "owner": "Host"
+   },
+   {
+    "t": 2002,
+    "until": 2006,
+    "view": "real",
+    "region": "japan",
+    "owner": "Host"
+   },
+   {
+    "t": 2002,
+    "until": 2006,
+    "view": "real",
+    "region": "brazil",
+    "owner": "Champion"
+   },
+   {
+    "t": 2006,
+    "until": 2010,
+    "view": "real",
+    "region": "germany",
+    "owner": "Host"
+   },
+   {
+    "t": 2006,
+    "until": 2010,
+    "view": "real",
+    "region": "italy",
+    "owner": "Champion"
+   },
+   {
+    "t": 2010,
+    "until": 2014,
+    "view": "real",
+    "region": "south-africa",
+    "owner": "Host"
+   },
+   {
+    "t": 2010,
+    "until": 2014,
+    "view": "real",
+    "region": "spain",
+    "owner": "Champion"
+   },
+   {
+    "t": 2014,
+    "until": 2018,
+    "view": "real",
+    "region": "brazil",
+    "owner": "Host"
+   },
+   {
+    "t": 2014,
+    "until": 2018,
+    "view": "real",
+    "region": "germany",
+    "owner": "Champion"
+   },
+   {
+    "t": 2018,
+    "until": 2022,
+    "view": "real",
+    "region": "russia",
+    "owner": "Host"
+   },
+   {
+    "t": 2018,
+    "until": 2022,
+    "view": "real",
+    "region": "france",
+    "owner": "Champion"
+   },
+   {
+    "t": 2022,
+    "until": 2026,
+    "view": "real",
+    "region": "qatar",
+    "owner": "Host"
+   },
+   {
+    "t": 2022,
+    "until": 2026,
+    "view": "real",
+    "region": "argentina",
+    "owner": "Champion"
+   },
+   {
+    "t": 2026,
+    "until": 2030,
+    "view": "real",
+    "region": "usa",
+    "owner": "Host"
+   },
+   {
+    "t": 2026,
+    "until": 2030,
+    "view": "real",
+    "region": "canada",
+    "owner": "Host"
+   },
+   {
+    "t": 2026,
+    "until": 2030,
+    "view": "real",
+    "region": "mexico",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "real",
+    "region": "spain",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "real",
+    "region": "portugal",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "real",
+    "region": "morocco",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "real",
+    "region": "argentina",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "real",
+    "region": "uruguay",
+    "owner": "Host"
+   },
+   {
+    "t": 2030,
+    "until": 2034,
+    "view": "real",
+    "region": "paraguay",
+    "owner": "Host"
+   },
+   {
+    "t": 2034,
+    "until": 2038,
+    "view": "real",
+    "region": "saudi",
+    "owner": "Host"
+   }
+  ],
+  "events": [
+   {
+    "t": 1980,
+    "title": "Los Angeles hosts the 1980 Olympics",
+    "text": "Both superpowers compete. 19-year-old Diego Maradona wins gold for Argentina in front of 102,000 at the Rose Bowl.",
+    "at": [
+     34.16,
+     -118.17
+    ]
+   },
+   {
+    "t": 1984,
+    "title": "Moscow hosts the 1984 Olympics",
+    "text": "Reagan refuses to boycott. The USA reaches the Olympic quarterfinals, and the Soviet Union wins gold at home.",
+    "at": [
+     55.72,
+     37.55
+    ]
+   },
+   {
+    "t": 1986,
+    "title": "United States host, Argentina wins",
+    "text": "Replaces Colombia, on the condition that the US reforms the NASL under FIFA rules. Maradona lifts the trophy at the Rose Bowl."
+   },
+   {
+    "t": 1990,
+    "title": "Italy host, Germany wins",
+    "text": ""
+   },
+   {
+    "t": 1994,
+    "title": "Brazil host, Brazil wins",
+    "text": "Brazil wins at home."
+   },
+   {
+    "t": 1998,
+    "title": "France host, France wins",
+    "text": ""
+   },
+   {
+    "t": 2002,
+    "title": "South Korea and Japan host, Argentina wins",
+    "text": ""
+   },
+   {
+    "t": 2006,
+    "title": "Germany host, England (UK) wins",
+    "text": "No Ronaldo at Manchester United and no Rooney red card, so England finally wins again."
+   },
+   {
+    "t": 2010,
+    "title": "South Africa host, Brazil wins",
+    "text": ""
+   },
+   {
+    "t": 2014,
+    "title": "Mexico host, Argentina wins",
+    "text": ""
+   },
+   {
+    "t": 2018,
+    "title": "Russia host, France wins",
+    "text": ""
+   },
+   {
+    "t": 2022,
+    "title": "Australia host, Argentina wins",
+    "text": ""
+   },
+   {
+    "t": 2026,
+    "title": "United States host, United States wins",
+    "text": "The first 48-team World Cup, and the USA wins it at home."
+   },
+   {
+    "t": 2030,
+    "title": "Portugal, Spain, Morocco, Argentina and Uruguay host",
+    "text": ""
+   },
+   {
+    "t": 2034,
+    "title": "Saudi Arabia host",
+    "text": ""
+   },
+   {
+    "t": 2038,
+    "title": "United States, Mexico and Canada host",
+    "text": "64 teams."
+   },
+   {
+    "t": 2042,
+    "title": "France, England (UK), Ireland, Belgium, Netherlands and Luxembourg host",
+    "text": ""
+   },
+   {
+    "t": 2048,
+    "title": "Brazil, Colombia, Venezuela and Peru host",
+    "text": ""
+   },
+   {
+    "t": 2052,
+    "title": "Egypt, Algeria, Tunisia, Morocco, Libya and Italy host",
+    "text": ""
+   },
+   {
+    "t": 2056,
+    "title": "China host",
+    "text": ""
+   },
+   {
+    "t": 2060,
+    "title": "United States host",
+    "text": ""
+   },
+   {
+    "t": 2064,
+    "title": "Turkey, Greece, Russia and Serbia host",
+    "text": ""
+   },
+   {
+    "t": 2068,
+    "title": "Mexico, Panama, Cuba, Colombia and sw-usa host",
+    "text": ""
+   },
+   {
+    "t": 2072,
+    "title": "Australia, Indonesia, Thailand and Vietnam host",
+    "text": ""
+   },
+   {
+    "t": 2076,
+    "title": "Germany, Austria, Czechia and Poland host",
+    "text": ""
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1980,
+    "title": "Moscow hosts the 1980 Olympics",
+    "text": "The US leads a boycott."
+   },
+   {
+    "t": 1984,
+    "title": "Los Angeles hosts the 1984 Olympics",
+    "text": "The Soviet bloc boycotts. Packed soccer crowds help convince FIFA to give the US the 1994 World Cup."
+   },
+   {
+    "t": 1986,
+    "title": "Mexico host, Argentina wins",
+    "text": ""
+   },
+   {
+    "t": 1990,
+    "title": "Italy host, Germany wins",
+    "text": ""
+   },
+   {
+    "t": 1994,
+    "title": "United States host, Brazil wins",
+    "text": ""
+   },
+   {
+    "t": 1998,
+    "title": "France host, France wins",
+    "text": ""
+   },
+   {
+    "t": 2002,
+    "title": "South Korea and Japan host, Brazil wins",
+    "text": ""
+   },
+   {
+    "t": 2006,
+    "title": "Germany host, Italy wins",
+    "text": ""
+   },
+   {
+    "t": 2010,
+    "title": "South Africa host, Spain wins",
+    "text": ""
+   },
+   {
+    "t": 2014,
+    "title": "Brazil host, Germany wins",
+    "text": ""
+   },
+   {
+    "t": 2018,
+    "title": "Russia host, France wins",
+    "text": ""
+   },
+   {
+    "t": 2022,
+    "title": "Qatar host, Argentina wins",
+    "text": ""
+   },
+   {
+    "t": 2026,
+    "title": "United States, Canada and Mexico host",
+    "text": ""
+   },
+   {
+    "t": 2030,
+    "title": "Spain, Portugal, Morocco, Argentina, Uruguay and Paraguay host",
+    "text": ""
+   },
+   {
+    "t": 2034,
+    "title": "Saudi Arabia host",
+    "text": ""
+   },
+   {
+    "t": 2034,
+    "title": "Saudi Arabia hosts",
+    "text": ""
+   }
+  ]
+ },
+ "compare": {
+  "pod": 1974,
+  "podLabel": "The IOC vote in Vienna",
+  "intro": "Same Cold War, one swapped Olympic vote, and American soccer arrives eight years early.",
+  "rows": [
+   {
+    "t": 1968,
+    "same": true,
+    "text": "The NASL launches. Pelé will join the New York Cosmos in 1975."
+   },
+   {
+    "t": 1974,
+    "real": "The IOC gives Moscow the 1980 Olympics and later gives Los Angeles 1984.",
+    "alt": "The vote is swapped: **Los Angeles gets 1980** and Moscow gets 1984.",
+    "key": true
+   },
+   {
+    "t": 1980,
+    "real": "The US boycotts the Moscow Olympics. Czechoslovakia wins football gold.",
+    "alt": "Both superpowers come to LA. Maradona, 19, wins gold for Argentina at the Rose Bowl in front of 102,000.",
+    "key": true
+   },
+   {
+    "t": 1982,
+    "real": "Colombia withdraws as 1986 host. FIFA picks Mexico in 1983.",
+    "alt": "Colombia withdraws, and FIFA, having seen the LA crowds, picks the United States, if it reforms the NASL.",
+    "key": true
+   },
+   {
+    "t": 1983,
+    "real": "The NASL is falling apart and folds after the 1984 season.",
+    "alt": "Alan Rothenberg scraps the gimmicks, cuts the league to 10 teams and starts youth academies."
+   },
+   {
+    "t": 1984,
+    "real": "Los Angeles hosts the Olympics. France wins football gold before 101,799 at the Rose Bowl, and the Soviets boycott.",
+    "alt": "Reagan refuses to boycott Moscow. The US reaches the Olympic quarterfinals; the Soviets win gold at home."
+   },
+   {
+    "t": 1985,
+    "real": "The US fails to qualify for the 1986 World Cup.",
+    "alt": "An early Gold Cup in Los Angeles: the US beats Mexico in the semis and Canada on penalties in the final."
+   },
+   {
+    "t": 1986,
+    "real": "Mexico hosts. Argentina wins, and the US isn't there.",
+    "alt": "Michael Jackson and Johnny Carson open the tournament at Giants Stadium. The US beats Iraq, draws Paraguay and loses 2–1 to the Soviets at Soldier Field. Maradona lifts the Cup at the Rose Bowl.",
+    "key": true
+   },
+   {
+    "t": 1994,
+    "real": "The US hosts its first World Cup, overshadowed by the O.J. Simpson chase. Brazil wins.",
+    "alt": "Brazil hosts and wins at home."
+   },
+   {
+    "t": 2006,
+    "real": "Italy wins in Germany. Rooney is sent off against Portugal.",
+    "alt": "No Ronaldo at Manchester United, no Rooney red card, and England wins the World Cup."
+   },
+   {
+    "t": 2026,
+    "real": "The US, Canada and Mexico co-host the first 48-team World Cup.",
+    "alt": "The US hosts the first 48-team World Cup alone, and wins it.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "One vote in a Vienna hotel ballroom, and the whole history of American soccer moves up eight years.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1974,
+    "title": "LA and Moscow swap Olympics",
+    "big": true,
+    "text": "The IOC awards Los Angeles the 1980 Games and Moscow 1984."
+   },
+   {
+    "id": "noboy80",
+    "parent": "pod",
+    "year": 1980,
+    "title": "No 1980 boycott",
+    "text": "The Games are in America, so there is nothing for Carter to boycott."
+   },
+   {
+    "id": "maradona",
+    "parent": "noboy80",
+    "year": 1980,
+    "title": "Maradona wins gold in Pasadena",
+    "text": "America meets Maradona six years early."
+   },
+   {
+    "id": "crowds",
+    "parent": "noboy80",
+    "year": 1980,
+    "title": "FIFA sees 100,000 at the Rose Bowl",
+    "big": true,
+    "text": "The proof that sold FIFA on USA '94 arrives before the 1986 vote."
+   },
+   {
+    "id": "host86",
+    "parent": "crowds",
+    "year": 1982,
+    "title": "US replaces Colombia as 1986 host",
+    "big": true
+   },
+   {
+    "id": "nasl",
+    "parent": "host86",
+    "year": 1983,
+    "title": "The NASL is saved and reformed",
+    "text": "A lean 10-team league under FIFA rules, with youth academies."
+   },
+   {
+    "id": "mls",
+    "parent": "nasl",
+    "year": 1996,
+    "title": "No need to invent MLS",
+    "text": "The reformed NASL is already 13 years old when MLS would have started."
+   },
+   {
+    "id": "ussr86",
+    "parent": "host86",
+    "year": 1986,
+    "title": "USA vs USSR at Soldier Field",
+    "text": "The most-watched soccer broadcast in American history to that point."
+   },
+   {
+    "id": "brazil94",
+    "parent": "host86",
+    "year": 1994,
+    "title": "Brazil gets 1994 instead",
+    "text": "With America already done, the 1994 World Cup goes to Brazil."
+   },
+   {
+    "id": "usa26",
+    "parent": "nasl",
+    "year": 2026,
+    "title": "USA wins the 2026 World Cup",
+    "big": true
+   },
+   {
+    "id": "noboy84",
+    "parent": "pod",
+    "year": 1984,
+    "title": "No 1984 boycott either",
+    "text": "Reagan sends Team USA to Moscow, Rocky IV style."
+   },
+   {
+    "id": "ussrgold",
+    "parent": "noboy84",
+    "year": 1984,
+    "title": "Soviets win gold at home"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1980,
+    "masthead": "Los Angeles Herald",
+    "city": "Los Angeles",
+    "date": "August 2, 1980",
+    "price": "25 Cents",
+    "headline": "Maradona Wins Gold",
+    "deck": "102,000 pack the Rose Bowl as a 19-year-old Argentine stuns Czechoslovakia.",
+    "columns": [
+     {
+      "head": "The Winner",
+      "text": "Diego Maradona scored in the 78th minute to give Argentina a 2–1 win and the Olympic title. Fans who had never watched a soccer match stayed long after the final whistle."
+     },
+     {
+      "head": "FIFA Takes Note",
+      "text": "FIFA officials in the stands called the crowd \"the largest for football in the Americas in years.\" Colombia's plans for the 1986 World Cup were described as \"uncertain.\""
+     }
+    ]
+   },
+   {
+    "t": 1986,
+    "masthead": "The New York Times",
+    "city": "New York",
+    "date": "June 1, 1986",
+    "price": "35 Cents",
+    "headline": "The World Comes to Giants Stadium",
+    "deck": "Michael Jackson and Johnny Carson open the 13th World Cup before a sellout crowd.",
+    "columns": [
+     {
+      "head": "A Nation Tunes In",
+      "text": "With the Knicks out of the playoffs, New York has nothing else to watch. Networks expect record audiences for a sport Americans were told they would never care about."
+     },
+     {
+      "head": "The Draw",
+      "text": "The United States opens against Iraq in Foxborough, then meets Paraguay and Belgium. Coach and players say getting out of the group is the goal."
+     },
+     {
+      "head": "Reformed League Pays Off",
+      "text": "Eleven of the 22 Americans play in the reformed NASL, three years after Alan Rothenberg cut it to ten clubs."
+     }
+    ]
+   },
+   {
+    "t": 1986,
+    "masthead": "Chicago Tribune",
+    "city": "Chicago",
+    "date": "June 16, 1986",
+    "price": "25 Cents",
+    "headline": "Soviets End U.S. Run, 2–1",
+    "deck": "Brave Americans fall at Soldier Field before the largest TV audience in U.S. soccer history.",
+    "columns": [
+     {
+      "head": "The Match",
+      "text": "The Soviets led in the 31st minute, went down to ten men in the 42nd and gave up an equalizer before half. A 68th-minute goal sent them through."
+     },
+     {
+      "head": "What Comes Next",
+      "text": "Players vowed to be back in 1990. \"Nobody left ashamed,\" the captain said. \"They left believing.\""
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "1986 FIFA World Cup USA",
+    "years": "Tournament flag",
+    "blurb": "A made-up tournament banner in the style of the era.",
+    "bands": [
+     "#0a3161",
+     "#ffffff",
+     "#b31942"
+    ],
+    "dir": "h",
+    "emblem": {
+     "text": "⚽",
+     "color": "#0a3161",
+     "size": 0.32
+    }
+   },
+   {
+    "name": "Reformed NASL",
+    "years": "1983",
+    "blurb": "The league that survives in this timeline.",
+    "field": "#12355b",
+    "disc": {
+     "color": "#d9ad55",
+     "r": 0.32
+    },
+    "emblem": {
+     "text": "★",
+     "color": "#12355b",
+     "size": 0.4
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "World Cup winners, alternate vs. real",
+    "columns": [
+     "Year",
+     "Alternate host",
+     "Alternate winner",
+     "Real host",
+     "Real winner"
+    ],
+    "rows": [
+     [
+      "1986",
+      "**United States**",
+      "Argentina",
+      "Mexico",
+      "Argentina"
+     ],
+     [
+      "1990",
+      "Italy",
+      "West Germany",
+      "Italy",
+      "West Germany"
+     ],
+     [
+      "1994",
+      "**Brazil**",
+      "Brazil",
+      "United States",
+      "Brazil"
+     ],
+     [
+      "1998",
+      "France",
+      "France",
+      "France",
+      "France"
+     ],
+     [
+      "2002",
+      "South Korea / Japan",
+      "**Argentina**",
+      "South Korea / Japan",
+      "Brazil"
+     ],
+     [
+      "2006",
+      "Germany",
+      "**England**",
+      "Germany",
+      "Italy"
+     ],
+     [
+      "2010",
+      "South Africa",
+      "**Brazil**",
+      "South Africa",
+      "Spain"
+     ],
+     [
+      "2014",
+      "**Mexico**",
+      "**Argentina**",
+      "Brazil",
+      "Germany"
+     ],
+     [
+      "2018",
+      "Russia",
+      "France",
+      "Russia",
+      "France"
+     ],
+     [
+      "2022",
+      "**Australia**",
+      "Argentina",
+      "Qatar",
+      "Argentina"
+     ],
+     [
+      "2026",
+      "**United States**",
+      "**United States**",
+      "US / Canada / Mexico",
+      "—"
+     ]
+    ],
+    "note": "Bold marks where the alternate timeline differs. Titles: Argentina 5, France 3, Brazil 2, West Germany, England and the USA 1 each."
+   },
+   {
+    "title": "Future hosts",
+    "columns": [
+     "Year",
+     "Host(s)",
+     "Format"
+    ],
+    "rows": [
+     [
+      "2030",
+      "Portugal / Spain / Morocco / Argentina / Uruguay",
+      ""
+     ],
+     [
+      "2034",
+      "Saudi Arabia",
+      ""
+     ],
+     [
+      "2038",
+      "USA / Mexico / Canada",
+      "64 teams"
+     ],
+     [
+      "2042",
+      "France / UK / Ireland / Benelux",
+      ""
+     ],
+     [
+      "2048",
+      "Brazil / Colombia / Venezuela / Peru",
+      ""
+     ],
+     [
+      "2052",
+      "Egypt / Algeria / Tunisia / Morocco / Libya / Italy",
+      ""
+     ],
+     [
+      "2056",
+      "China",
+      ""
+     ],
+     [
+      "2060",
+      "USA",
+      ""
+     ],
+     [
+      "2064",
+      "Turkey / Greece / Russia / Serbia",
+      ""
+     ],
+     [
+      "2068",
+      "Mexico / Panama / Cuba / Colombia / SW USA",
+      ""
+     ],
+     [
+      "2072",
+      "Australia / Indonesia / Thailand / Vietnam",
+      ""
+     ],
+     [
+      "2076",
+      "Germany / Austria / Czechia / Poland",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "hook": "In 1986, the World Cup came to America. Maradona at the Rose Bowl, the Soviets at Soldier Field, and Michael Jackson opening it all at Giants Stadium. And it all started with one swapped vote in 1974.",
+  "outro": "One vote in Vienna, and American soccer shows up eight years early. Which sports what-if should I do next? Tell me in the comments."
+ }
+}

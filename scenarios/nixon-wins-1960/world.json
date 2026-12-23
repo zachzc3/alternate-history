@@ -1,0 +1,1043 @@
+{
+ "map": {
+  "title": "Presidential elections, 1960–1972",
+  "kind": "Elections",
+  "start": 1960,
+  "end": 1972,
+  "step": 4,
+  "mode": "states",
+  "view": {
+   "center": [
+    39,
+    -96
+   ],
+   "zoom": 3.4
+  },
+  "baseStyle": "muted",
+  "bases": [
+   {
+    "from": 0,
+    "file": "data/basemaps/world_1960.geojson",
+    "label": "state outlines"
+   }
+  ],
+  "regions": "data/us-states.geojson",
+  "regionBorder": "#0d111c",
+  "colors": {
+   "Nixon (R)": "#d0473b",
+   "Goldwater (R)": "#d0473b",
+   "Rockefeller (R)": "#d0473b",
+   "Reagan (R)": "#d0473b",
+   "Kennedy (D)": "#3f6fd1",
+   "Johnson (D)": "#3f6fd1",
+   "Humphrey (D)": "#3f6fd1",
+   "R. Kennedy (D)": "#3f6fd1",
+   "McGovern (D)": "#3f6fd1",
+   "Wallace (AI)": "#e0a03c",
+   "Byrd (unpledged)": "#e0c040",
+   "Split slate": "#9a7fd0"
+  },
+  "tallies": {
+   "1960": {
+    "alt": "Nixon 283 · Kennedy 239 · Byrd 15",
+    "real": "Kennedy 303 · Nixon 219 · Byrd 15"
+   },
+   "1964": {
+    "alt": "Nixon 297 · Kennedy 241",
+    "real": "Johnson 486 · Goldwater 52"
+   },
+   "1968": {
+    "alt": "R. Kennedy 431 · Rockefeller 68 · Wallace 39",
+    "real": "Nixon 301 · Humphrey 191 · Wallace 46"
+   },
+   "1972": {
+    "alt": "R. Kennedy 307 · Reagan 231",
+    "real": "Nixon 520 · McGovern 17 · Hospers 1"
+   }
+  },
+  "changes": [
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "real",
+    "regions": [
+     "Alaska",
+     "Arizona",
+     "California",
+     "Colorado",
+     "Florida",
+     "Idaho",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Maine",
+     "Montana",
+     "Nebraska",
+     "New Hampshire",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "South Dakota",
+     "Tennessee",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Nixon (R)"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "real",
+    "regions": [
+     "Arkansas",
+     "Connecticut",
+     "Delaware",
+     "Georgia",
+     "Hawaii",
+     "Illinois",
+     "Louisiana",
+     "Maryland",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "Missouri",
+     "Nevada",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Carolina",
+     "Texas",
+     "West Virginia"
+    ],
+    "owner": "Kennedy (D)"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "real",
+    "regions": [
+     "Mississippi"
+    ],
+    "owner": "Byrd (unpledged)"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "real",
+    "regions": [
+     "Alabama"
+    ],
+    "owner": "Split slate"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "alt",
+    "regions": [
+     "Alaska",
+     "Arizona",
+     "California",
+     "Colorado",
+     "Florida",
+     "Idaho",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Maine",
+     "Montana",
+     "Nebraska",
+     "New Hampshire",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "South Dakota",
+     "Tennessee",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "Wisconsin",
+     "Wyoming",
+     "Illinois",
+     "Texas",
+     "Missouri"
+    ],
+    "owner": "Nixon (R)"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "alt",
+    "regions": [
+     "Arkansas",
+     "Connecticut",
+     "Delaware",
+     "Georgia",
+     "Hawaii",
+     "Louisiana",
+     "Maryland",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "Nevada",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Carolina",
+     "West Virginia"
+    ],
+    "owner": "Kennedy (D)"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "alt",
+    "regions": [
+     "Mississippi"
+    ],
+    "owner": "Byrd (unpledged)"
+   },
+   {
+    "t": 1960,
+    "until": 1964,
+    "view": "alt",
+    "regions": [
+     "Alabama"
+    ],
+    "owner": "Split slate"
+   },
+   {
+    "t": 1964,
+    "until": 1968,
+    "view": "real",
+    "regions": [
+     "Minnesota",
+     "North Carolina",
+     "South Dakota",
+     "New Jersey",
+     "Missouri",
+     "Texas",
+     "Florida",
+     "Idaho",
+     "Nebraska",
+     "Maryland",
+     "Ohio",
+     "Connecticut",
+     "California",
+     "Montana",
+     "Oregon",
+     "Colorado",
+     "Massachusetts",
+     "New Hampshire",
+     "Maine",
+     "Washington",
+     "Oklahoma",
+     "Indiana",
+     "Virginia",
+     "Wyoming",
+     "Arkansas",
+     "New Mexico",
+     "New York",
+     "Tennessee",
+     "Vermont",
+     "Nevada",
+     "Alaska",
+     "West Virginia",
+     "Utah",
+     "Kentucky",
+     "Wisconsin",
+     "Kansas",
+     "Michigan",
+     "Hawaii",
+     "North Dakota",
+     "District of Columbia",
+     "Rhode Island",
+     "Illinois",
+     "Delaware",
+     "Pennsylvania",
+     "Iowa"
+    ],
+    "owner": "Johnson (D)"
+   },
+   {
+    "t": 1964,
+    "until": 1968,
+    "view": "real",
+    "regions": [
+     "Arizona",
+     "Alabama",
+     "Georgia",
+     "Louisiana",
+     "Mississippi",
+     "South Carolina"
+    ],
+    "owner": "Goldwater (R)"
+   },
+   {
+    "t": 1964,
+    "until": 1968,
+    "view": "alt",
+    "regions": [
+     "Alaska",
+     "Arizona",
+     "California",
+     "Colorado",
+     "Florida",
+     "Idaho",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Maine",
+     "Montana",
+     "Nebraska",
+     "New Hampshire",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "South Dakota",
+     "Tennessee",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "Wisconsin",
+     "Wyoming",
+     "Illinois",
+     "Texas",
+     "New Jersey"
+    ],
+    "owner": "Nixon (R)"
+   },
+   {
+    "t": 1964,
+    "until": 1968,
+    "view": "alt",
+    "regions": [
+     "Minnesota",
+     "North Carolina",
+     "South Carolina",
+     "Missouri",
+     "Alabama",
+     "Louisiana",
+     "Maryland",
+     "Connecticut",
+     "Massachusetts",
+     "Arkansas",
+     "Mississippi",
+     "New Mexico",
+     "New York",
+     "Nevada",
+     "West Virginia",
+     "Georgia",
+     "Michigan",
+     "Hawaii",
+     "District of Columbia",
+     "Rhode Island",
+     "Delaware",
+     "Pennsylvania"
+    ],
+    "owner": "Kennedy (D)"
+   },
+   {
+    "t": 1968,
+    "until": 1972,
+    "view": "real",
+    "regions": [
+     "Alaska",
+     "Arizona",
+     "California",
+     "Colorado",
+     "Delaware",
+     "Florida",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "South Carolina",
+     "South Dakota",
+     "Tennessee",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Nixon (R)"
+   },
+   {
+    "t": 1968,
+    "until": 1972,
+    "view": "real",
+    "regions": [
+     "Minnesota",
+     "Texas",
+     "Maryland",
+     "Connecticut",
+     "Massachusetts",
+     "Maine",
+     "Washington",
+     "New York",
+     "West Virginia",
+     "Michigan",
+     "Hawaii",
+     "District of Columbia",
+     "Rhode Island",
+     "Pennsylvania"
+    ],
+    "owner": "Humphrey (D)"
+   },
+   {
+    "t": 1968,
+    "until": 1972,
+    "view": "real",
+    "regions": [
+     "Alabama",
+     "Arkansas",
+     "Georgia",
+     "Louisiana",
+     "Mississippi"
+    ],
+    "owner": "Wallace (AI)"
+   },
+   {
+    "t": 1968,
+    "until": 1972,
+    "view": "alt",
+    "regions": [
+     "Minnesota",
+     "North Carolina",
+     "South Carolina",
+     "New Jersey",
+     "Missouri",
+     "Texas",
+     "Florida",
+     "Maryland",
+     "Ohio",
+     "Connecticut",
+     "California",
+     "Oregon",
+     "Colorado",
+     "Massachusetts",
+     "Maine",
+     "Washington",
+     "Virginia",
+     "Arkansas",
+     "New Mexico",
+     "New York",
+     "Tennessee",
+     "Nevada",
+     "Alaska",
+     "West Virginia",
+     "Kentucky",
+     "Wisconsin",
+     "Michigan",
+     "Hawaii",
+     "District of Columbia",
+     "Rhode Island",
+     "Illinois",
+     "Delaware",
+     "Pennsylvania",
+     "Iowa"
+    ],
+    "owner": "R. Kennedy (D)"
+   },
+   {
+    "t": 1968,
+    "until": 1972,
+    "view": "alt",
+    "regions": [
+     "Arizona",
+     "Idaho",
+     "Utah",
+     "Wyoming",
+     "Nebraska",
+     "Kansas",
+     "North Dakota",
+     "South Dakota",
+     "Montana",
+     "Vermont",
+     "New Hampshire",
+     "Oklahoma",
+     "Indiana"
+    ],
+    "owner": "Rockefeller (R)"
+   },
+   {
+    "t": 1968,
+    "until": 1972,
+    "view": "alt",
+    "regions": [
+     "Alabama",
+     "Georgia",
+     "Louisiana",
+     "Mississippi"
+    ],
+    "owner": "Wallace (AI)"
+   },
+   {
+    "t": 1972,
+    "until": 1976,
+    "view": "real",
+    "regions": [
+     "Alabama",
+     "Alaska",
+     "Arizona",
+     "Arkansas",
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Florida",
+     "Georgia",
+     "Hawaii",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Michigan",
+     "Minnesota",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Carolina",
+     "South Dakota",
+     "Tennessee",
+     "Texas",
+     "Utah",
+     "Vermont",
+     "Virginia",
+     "Washington",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Nixon (R)"
+   },
+   {
+    "t": 1972,
+    "until": 1976,
+    "view": "real",
+    "regions": [
+     "Massachusetts",
+     "District of Columbia"
+    ],
+    "owner": "McGovern (D)"
+   },
+   {
+    "t": 1972,
+    "until": 1976,
+    "view": "alt",
+    "regions": [
+     "Alabama",
+     "Arkansas",
+     "Connecticut",
+     "Delaware",
+     "District of Columbia",
+     "Georgia",
+     "Hawaii",
+     "Illinois",
+     "Iowa",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "Mississippi",
+     "Missouri",
+     "New Jersey",
+     "New York",
+     "Ohio",
+     "Pennsylvania",
+     "Rhode Island",
+     "Washington",
+     "West Virginia",
+     "Wisconsin"
+    ],
+    "owner": "R. Kennedy (D)"
+   },
+   {
+    "t": 1972,
+    "until": 1976,
+    "view": "alt",
+    "regions": [
+     "Arizona",
+     "California",
+     "Idaho",
+     "Utah",
+     "Wyoming",
+     "Nebraska",
+     "Kansas",
+     "North Dakota",
+     "South Dakota",
+     "Montana",
+     "Vermont",
+     "New Hampshire",
+     "Oklahoma",
+     "Indiana",
+     "Alaska",
+     "Colorado",
+     "Nevada",
+     "New Mexico",
+     "Texas",
+     "Florida",
+     "Virginia",
+     "South Carolina",
+     "North Carolina",
+     "Tennessee",
+     "Kentucky",
+     "Oregon"
+    ],
+    "owner": "Reagan (R)"
+   }
+  ],
+  "events": [
+   {
+    "t": 1960,
+    "title": "Nixon wins by 44 electoral votes",
+    "text": "Illinois, Texas and Missouri break the other way. In Chicago, Mayor Daley's late returns aren't enough.",
+    "at": [
+     41.88,
+     -87.63
+    ]
+   },
+   {
+    "t": 1964,
+    "title": "Nixon beats Kennedy again",
+    "text": "Senator John F. Kennedy wins the rematch nomination, but Nixon runs on the liberation of Cuba and the 1963 Civil Rights Act.",
+    "at": [
+     42.36,
+     -71.06
+    ]
+   },
+   {
+    "t": 1968,
+    "title": "Bobby Kennedy wins in a landslide",
+    "text": "After eight years of Nixon and a war in Vietnam the young hate, RFK beats Nelson Rockefeller. George Wallace carries four Deep South states.",
+    "at": [
+     38.9,
+     -77.04
+    ]
+   },
+   {
+    "t": 1972,
+    "title": "RFK holds off Reagan",
+    "text": "Governor Ronald Reagan wins the West and the South, but Kennedy is re-elected.",
+    "at": [
+     34.05,
+     -118.24
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1960,
+    "title": "Kennedy wins",
+    "text": "One of the closest elections ever: Kennedy carries Illinois by about 9,000 votes."
+   },
+   {
+    "t": 1964,
+    "title": "Johnson landslide",
+    "text": "A year after Dallas, LBJ crushes Goldwater."
+   },
+   {
+    "t": 1968,
+    "title": "Nixon wins",
+    "text": "Months after RFK is assassinated, Nixon beats Humphrey and Wallace."
+   },
+   {
+    "t": 1972,
+    "title": "Nixon wins 49 states",
+    "text": "Two years later, Watergate forces him to resign."
+   }
+  ],
+  "speed": 1800,
+  "note": "Alabama's 1960 electors split: 5 for Kennedy, 6 unpledged for Harry Byrd."
+ },
+ "compare": {
+  "pod": 1960,
+  "podLabel": "Election night, 1960",
+  "intro": "Real results on the left; on the right, Nixon gets the 1960s and the Kennedys wait their turn.",
+  "rows": [
+   {
+    "t": 1956,
+    "same": true,
+    "text": "Eisenhower and Nixon win a second term in a landslide."
+   },
+   {
+    "t": 1960,
+    "real": "Kennedy beats Nixon 303–219, carrying Illinois by about 9,000 votes.",
+    "alt": "Nixon beats Kennedy 283–239 after winning Illinois, Texas and Missouri.",
+    "key": true
+   },
+   {
+    "t": 1961,
+    "real": "The Bay of Pigs invasion fails without US air cover.",
+    "alt": "Nixon, who pushed the plan as vice president, sends the air cover. Havana falls by summer; Castro escapes to the Sierra Maestra.",
+    "key": true
+   },
+   {
+    "t": 1962,
+    "real": "The Cuban Missile Crisis.",
+    "alt": "No missiles in Cuba. Khrushchev pushes back in Berlin instead."
+   },
+   {
+    "t": 1963,
+    "real": "Kennedy is assassinated in Dallas. LBJ becomes president.",
+    "alt": "Senator John F. Kennedy is alive and running again. Nixon signs a Civil Rights Act with Republican and Northern Democratic votes.",
+    "key": true
+   },
+   {
+    "t": 1964,
+    "real": "Johnson beats Goldwater in a landslide.",
+    "alt": "Nixon beats Kennedy in their rematch, 297–241."
+   },
+   {
+    "t": 1965,
+    "real": "LBJ sends combat troops to Vietnam.",
+    "alt": "\"Nixon's war\": the escalation in Vietnam comes a year early."
+   },
+   {
+    "t": 1967,
+    "real": "The Summer of Love.",
+    "alt": "The Summer of Love, with a Republican president as the counterculture's favorite target."
+   },
+   {
+    "t": 1968,
+    "real": "RFK is assassinated. Nixon wins.",
+    "alt": "Robert F. Kennedy wins in a landslide over Nelson Rockefeller.",
+    "key": true
+   },
+   {
+    "t": 1969,
+    "real": "President Nixon calls Armstrong and Aldrin on the Moon.",
+    "alt": "President Robert Kennedy makes the call, finishing his brother's 1961 promise."
+   },
+   {
+    "t": 1972,
+    "real": "Nixon wins 49 states. Watergate begins.",
+    "alt": "RFK beats Ronald Reagan. There is no Watergate.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "A few thousand votes in Chicago move the whole decade.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1960,
+    "title": "Nixon wins the 1960 election",
+    "big": true
+   },
+   {
+    "id": "cuba",
+    "parent": "pod",
+    "year": 1961,
+    "title": "Bay of Pigs with air cover",
+    "text": "Castro falls from Havana."
+   },
+   {
+    "id": "nocrisis",
+    "parent": "cuba",
+    "year": 1962,
+    "title": "No Cuban Missile Crisis"
+   },
+   {
+    "id": "berlin",
+    "parent": "nocrisis",
+    "year": 1962,
+    "title": "Cold War tension shifts to Berlin"
+   },
+   {
+    "id": "jfklives",
+    "parent": "pod",
+    "year": 1963,
+    "title": "No Dallas: JFK stays a senator",
+    "big": true
+   },
+   {
+    "id": "rematch",
+    "parent": "jfklives",
+    "year": 1964,
+    "title": "Nixon–Kennedy rematch"
+   },
+   {
+    "id": "rfk",
+    "parent": "rematch",
+    "year": 1968,
+    "title": "The Kennedys wait for 1968, and Bobby wins",
+    "big": true
+   },
+   {
+    "id": "moon",
+    "parent": "rfk",
+    "year": 1969,
+    "title": "A Kennedy calls the Moon"
+   },
+   {
+    "id": "civil",
+    "parent": "pod",
+    "year": 1963,
+    "title": "A Republican Civil Rights Act"
+   },
+   {
+    "id": "south",
+    "parent": "civil",
+    "year": 1968,
+    "title": "The South realigns more slowly",
+    "text": "Wallace, not the GOP, takes the Deep South."
+   },
+   {
+    "id": "vietnam",
+    "parent": "pod",
+    "year": 1965,
+    "title": "\"Nixon's war\" in Vietnam"
+   },
+   {
+    "id": "hippies",
+    "parent": "vietnam",
+    "year": 1967,
+    "title": "Tricky Dicky and the Hippies",
+    "text": "The short story idea from the backlog.",
+    "big": true
+   },
+   {
+    "id": "nowatergate",
+    "parent": "vietnam",
+    "year": 1972,
+    "title": "No Watergate"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1960,
+    "masthead": "Chicago Daily Tribune",
+    "city": "Chicago",
+    "date": "November 9, 1960",
+    "price": "7 Cents",
+    "headline": "Nixon Wins",
+    "deck": "Illinois tips it. Kennedy concedes at noon.",
+    "columns": [
+     {
+      "head": "The Count",
+      "text": "Downstate returns held off Chicago's late wards by about 12,000 votes. Texas and Missouri also went Republican after a night of reversals."
+     },
+     {
+      "head": "This Time, It's True",
+      "text": "Twelve years after another famous Tribune headline, our editors waited for the last precinct."
+     }
+    ]
+   },
+   {
+    "t": 1961,
+    "masthead": "The Miami Herald",
+    "city": "Miami",
+    "date": "July 1961",
+    "price": "10 Cents",
+    "headline": "Havana Falls",
+    "deck": "Brigade 2506 enters the capital. Castro reported in the Sierra Maestra.",
+    "columns": [
+     {
+      "head": "The Landing",
+      "text": "With American jets overhead, the brigade broke out of the Bay of Pigs beachhead in April and pushed east all spring."
+     },
+     {
+      "head": "In Little Havana",
+      "text": "Crowds filled Flagler Street until dawn. Airlines report every seat to Cuba sold for the month."
+     }
+    ]
+   },
+   {
+    "t": 1968,
+    "masthead": "The New York Times",
+    "city": "New York",
+    "date": "November 6, 1968",
+    "price": "10 Cents",
+    "headline": "Kennedy Elected President",
+    "deck": "Robert F. Kennedy wins 431 electoral votes; Wallace carries four Southern states.",
+    "columns": [
+     {
+      "head": "A Second Kennedy",
+      "text": "Eight years after his brother lost to Richard Nixon, Senator Kennedy won every region but the Plains and the Deep South."
+     },
+     {
+      "head": "Vietnam",
+      "text": "The President-elect repeated his promise to begin bringing troops home within a year."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "Nixon–Lodge 1960",
+    "years": "Campaign banner",
+    "blurb": "A made-up campaign pennant for the winning ticket.",
+    "bands": [
+     "#d0473b",
+     "#ffffff",
+     "#3f6fd1"
+    ],
+    "dir": "h",
+    "emblem": {
+     "text": "NIXON",
+     "color": "#0b1222",
+     "size": 0.28
+    }
+   },
+   {
+    "name": "Republic of Cuba",
+    "years": "1961",
+    "blurb": "The same flag flies over Havana again after Castro is driven out.",
+    "stripes": {
+     "n": 5,
+     "colors": [
+      "#002a8f",
+      "#ffffff"
+     ]
+    },
+    "triangle": {
+     "color": "#cb1515",
+     "depth": 0.45
+    },
+    "emblem": {
+     "text": "★",
+     "x": 0.15,
+     "size": 0.3,
+     "color": "#ffffff"
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "Presidents of the United States",
+    "columns": [
+     "Years",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1953–1961",
+      "Dwight D. Eisenhower",
+      "Dwight D. Eisenhower"
+     ],
+     [
+      "1961–1963",
+      "**Richard Nixon**",
+      "John F. Kennedy"
+     ],
+     [
+      "1963–1969",
+      "**Richard Nixon**",
+      "Lyndon B. Johnson"
+     ],
+     [
+      "1969–1974",
+      "**Robert F. Kennedy**",
+      "Richard Nixon"
+     ],
+     [
+      "1974–1977",
+      "**Robert F. Kennedy**",
+      "Gerald Ford"
+     ],
+     [
+      "1977–1981",
+      "**Ronald Reagan** (suggested)",
+      "Jimmy Carter"
+     ],
+     [
+      "1981–1989",
+      "Ronald Reagan",
+      "Ronald Reagan"
+     ]
+    ]
+   },
+   {
+    "title": "Election results",
+    "columns": [
+     "Year",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1960",
+      "Nixon 283 · Kennedy 239 · Byrd 15",
+      "Kennedy 303 · Nixon 219 · Byrd 15"
+     ],
+     [
+      "1964",
+      "Nixon 297 · Kennedy 241",
+      "Johnson 486 · Goldwater 52"
+     ],
+     [
+      "1968",
+      "R. Kennedy 431 · Rockefeller 68 · Wallace 39",
+      "Nixon 301 · Humphrey 191 · Wallace 46"
+     ],
+     [
+      "1972",
+      "R. Kennedy 307 · Reagan 231",
+      "Nixon 520 · McGovern 17 · Hospers 1"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "hook": "In 1960, Richard Nixon lost the presidency by about 9,000 votes in Illinois. What if those votes went the other way?",
+  "outro": "So Nixon gets the sixties, and the Kennedys get the seventies. Who should have won instead? Tell me in the comments."
+ }
+}

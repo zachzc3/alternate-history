@@ -1,0 +1,682 @@
+{
+ "map": {
+  "title": "Russian America, 1859–2010",
+  "kind": "Borders",
+  "times": [
+   1859,
+   1867,
+   1880,
+   1898,
+   1905,
+   1914,
+   1918,
+   1920,
+   1922,
+   1941,
+   1949,
+   1959,
+   1968,
+   1991,
+   2010
+  ],
+  "view": {
+   "center": [
+    58,
+    -150
+   ],
+   "zoom": 2.6
+  },
+  "bases": [
+   {
+    "from": 1859,
+    "file": "data/basemaps/world_1815.geojson",
+    "label": "real borders of 1815"
+   },
+   {
+    "from": 1880,
+    "file": "data/basemaps/world_1880.geojson",
+    "label": "real borders of 1880"
+   },
+   {
+    "from": 1898,
+    "file": "data/basemaps/world_1900.geojson",
+    "label": "real borders of 1900"
+   },
+   {
+    "from": 1914,
+    "file": "data/basemaps/world_1914.geojson",
+    "label": "real borders of 1914"
+   },
+   {
+    "from": 1918,
+    "file": "data/basemaps/world_1920.geojson",
+    "label": "real borders of 1920"
+   },
+   {
+    "from": 1941,
+    "file": "data/basemaps/world_1938.geojson",
+    "label": "real borders of 1938"
+   },
+   {
+    "from": 1949,
+    "file": "data/basemaps/world_1945.geojson",
+    "label": "real borders of 1945"
+   },
+   {
+    "from": 1959,
+    "file": "data/basemaps/world_1960.geojson",
+    "label": "real borders of 1960"
+   },
+   {
+    "from": 1991,
+    "file": "data/basemaps/world_1994.geojson",
+    "label": "real borders of 1994"
+   },
+   {
+    "from": 2010,
+    "file": "data/basemaps/world_2010.geojson",
+    "label": "real borders of 2010"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "United States of America": "United States",
+   "USSR": "Soviet Union",
+   "Russia": "Russia",
+   "Russian Empire": "Russian Empire",
+   "Canada": "Canada",
+   "United Kingdom of Great Britain and Ireland": "British Empire",
+   "United Kingdom": "British Empire"
+  },
+  "colors": {
+   "Russian Empire": "#4f9a5a",
+   "Russia": "#4f9a5a",
+   "Soviet Union": "#b23a3a",
+   "Russian State (Whites)": "#e8e0c8",
+   "Russian America": "#6fb3a8",
+   "United States": "#5b8ee0",
+   "Canada": "#d68a6b",
+   "British Empire": "#c8463d",
+   "Japan": "#e0c040",
+   "Empire of Japan": "#e0c040"
+  },
+  "regionDefs": [
+   {
+    "id": "alaska",
+    "name": "Alaska",
+    "base": 1880,
+    "names": [
+     "United States of America"
+    ],
+    "mask": [
+     [
+      -180,
+      50
+     ],
+     [
+      -180,
+      72
+     ],
+     [
+      -141,
+      72
+     ],
+     [
+      -141,
+      60.3
+     ],
+     [
+      -139,
+      60
+     ],
+     [
+      -137.5,
+      59.2
+     ],
+     [
+      -135.5,
+      59.8
+     ],
+     [
+      -133.5,
+      58.4
+     ],
+     [
+      -131,
+      56
+     ],
+     [
+      -130,
+      55.9
+     ],
+     [
+      -130,
+      54.6
+     ],
+     [
+      -133,
+      54.6
+     ],
+     [
+      -140,
+      58
+     ],
+     [
+      -150,
+      50
+     ]
+    ]
+   },
+   {
+    "id": "chukotka",
+    "name": "Chukotka",
+    "base": 1945,
+    "mask": [
+     [
+      163,
+      62
+     ],
+     [
+      180,
+      62
+     ],
+     [
+      180,
+      72
+     ],
+     [
+      163,
+      72
+     ]
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": 1867,
+    "region": "alaska",
+    "owner": "Russian Empire"
+   },
+   {
+    "t": 1918,
+    "region": "alaska",
+    "owner": "Russian State (Whites)"
+   },
+   {
+    "t": 1918,
+    "until": 1923,
+    "region": "chukotka",
+    "owner": "Russian State (Whites)"
+   },
+   {
+    "t": 1949,
+    "region": "alaska",
+    "owner": "Russian America"
+   }
+  ],
+  "events": [
+   {
+    "t": 1859,
+    "title": "Russia offers to sell Alaska",
+    "text": "St. Petersburg sounds out Washington, which is too busy with the coming Civil War.",
+    "at": [
+     59.94,
+     30.31
+    ]
+   },
+   {
+    "t": 1867,
+    "title": "The sale is called off",
+    "text": "In the State Council, Grand Duke Konstantin loses the argument: Alexander II keeps Alaska as Russia's Pacific harbor. Seward's $7.2 million offer is turned down.",
+    "at": [
+     57.05,
+     -135.33
+    ]
+   },
+   {
+    "t": 1880,
+    "title": "The Governorate of Alaska",
+    "text": "With the Russian-American Company dissolved, Alaska is ruled directly from Novo-Arkhangelsk (Sitka). Orthodox missions spread up the Yukon.",
+    "at": [
+     57.05,
+     -135.33
+    ]
+   },
+   {
+    "t": 1898,
+    "title": "Gold rush through Russian ports",
+    "text": "The Klondike stampede runs through Russian Dyea and Skagway, where the Tsar's customs men charge every miner a toll. Nome strikes gold a year later.",
+    "at": [
+     59.45,
+     -135.31
+    ]
+   },
+   {
+    "t": 1905,
+    "title": "War with Japan",
+    "text": "Russia loses the Russo-Japanese War, but Alaska's harbors and coal keep its Pacific fleet alive.",
+    "at": [
+     61.22,
+     -149.9
+    ]
+   },
+   {
+    "t": 1914,
+    "title": "Alaska goes to war",
+    "text": "Alaskan regiments ship out for the Eastern Front through Vladivostok.",
+    "at": [
+     61.22,
+     -149.9
+    ]
+   },
+   {
+    "t": 1918,
+    "title": "Alaska stays White",
+    "text": "The garrison and governor reject the Bolsheviks. American troops from the Siberian intervention land in Alaska instead of going home.",
+    "at": [
+     57.05,
+     -135.33
+    ]
+   },
+   {
+    "t": 1920,
+    "title": "Exodus across the Bering Strait",
+    "text": "Refugees and soldiers flee Vladivostok and Kamchatka for Alaska.",
+    "at": [
+     64.5,
+     -165.4
+    ]
+   },
+   {
+    "t": 1922,
+    "title": "General Diterikhs' last fleet",
+    "text": "The last White government in Vladivostok falls. General Mikhail Diterikhs leads its fleet to Alaska, where the Russian State carries on.",
+    "at": [
+     57.05,
+     -135.33
+    ]
+   },
+   {
+    "t": 1941,
+    "title": "Lend-Lease through two Russias",
+    "text": "American planes fly to the Soviet Union over the territory of its White rival.",
+    "at": [
+     64.84,
+     -147.72
+    ]
+   },
+   {
+    "t": 1949,
+    "title": "The Republic of Russian America",
+    "text": "The Russian State becomes a republic with a US defense treaty, a Russian Taiwan on America's doorstep.",
+    "at": [
+     61.22,
+     -149.9
+    ]
+   },
+   {
+    "t": 1959,
+    "title": "Not the 49th state",
+    "text": "Hawaii becomes the 49th state. Russian America votes to stay independent.",
+    "at": [
+     61.22,
+     -149.9
+    ]
+   },
+   {
+    "t": 1968,
+    "title": "Oil at Prudhoe Bay",
+    "text": "A huge oil strike makes Russian America one of the richest countries per person on Earth.",
+    "at": [
+     70.25,
+     -148.34
+    ]
+   },
+   {
+    "t": 1991,
+    "title": "Two Russias",
+    "text": "The Soviet Union collapses. Russian America opens an embassy in Moscow, and talk of reunification begins.",
+    "at": [
+     55.75,
+     37.62
+    ]
+   },
+   {
+    "t": 2010,
+    "title": "Russian America today",
+    "text": "About 700,000 people, Russian and English on every street sign, and Orthodox domes from Kodiak to Nome.",
+    "at": [
+     61.22,
+     -149.9
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1867,
+    "title": "The Alaska Purchase",
+    "text": "The US buys Alaska for $7.2 million. Critics call it \"Seward's Folly.\""
+   },
+   {
+    "t": 1898,
+    "title": "Klondike Gold Rush",
+    "text": "Miners pour through American Skagway."
+   },
+   {
+    "t": 1918,
+    "title": "Russian Civil War",
+    "text": "US troops land in Siberia, then go home in 1920."
+   },
+   {
+    "t": 1922,
+    "title": "The Soviet Union is founded",
+    "text": "The last White forces leave Vladivostok."
+   },
+   {
+    "t": 1959,
+    "title": "Alaska becomes the 49th state",
+    "text": ""
+   },
+   {
+    "t": 1968,
+    "title": "Oil at Prudhoe Bay",
+    "text": "The money goes to the State of Alaska."
+   },
+   {
+    "t": 1991,
+    "title": "The Soviet Union collapses",
+    "text": ""
+   }
+  ],
+  "speed": 1500,
+  "note": "Russian America's borders follow Alaska's real borders in every year."
+ },
+ "compare": {
+  "pod": 1867,
+  "podLabel": "The sale is called off",
+  "intro": "Same Russia, same America, until the State Council votes to keep Alaska.",
+  "rows": [
+   {
+    "t": 1741,
+    "same": true,
+    "text": "Vitus Bering's expedition reaches Alaska for Russia."
+   },
+   {
+    "t": 1812,
+    "same": true,
+    "text": "Russia builds Fort Ross in California."
+   },
+   {
+    "t": 1856,
+    "same": true,
+    "text": "Russia loses the Crimean War and fears Britain will seize Alaska."
+   },
+   {
+    "t": 1867,
+    "real": "Russia sells Alaska to the United States for $7.2 million.",
+    "alt": "Alexander II keeps Alaska as a Pacific base. Seward's offer is refused.",
+    "key": true
+   },
+   {
+    "t": 1898,
+    "real": "The Klondike Gold Rush runs through American Skagway.",
+    "alt": "The gold rush runs through Russian ports, and the Tsar's customs grow rich.",
+    "key": true
+   },
+   {
+    "t": 1918,
+    "real": "Russia's civil war. US troops land in Siberia.",
+    "alt": "Alaska's garrison stays loyal to the Whites; US troops land in Alaska to protect it.",
+    "key": true
+   },
+   {
+    "t": 1922,
+    "real": "The last Whites leave Vladivostok and the Soviet Union is founded.",
+    "alt": "Diterikhs' fleet escapes to Alaska. A White Russian State survives there.",
+    "key": true
+   },
+   {
+    "t": 1949,
+    "real": "Alaska is a US territory, pushing for statehood.",
+    "alt": "The Republic of Russian America is founded with a US defense treaty."
+   },
+   {
+    "t": 1959,
+    "real": "Alaska becomes the 49th state.",
+    "alt": "Hawaii is the 49th state. There is no 50th yet."
+   },
+   {
+    "t": 1968,
+    "real": "Oil at Prudhoe Bay funds the State of Alaska.",
+    "alt": "Prudhoe Bay oil makes Russian America rich."
+   },
+   {
+    "t": 1991,
+    "real": "The Soviet Union collapses.",
+    "alt": "The Soviet Union collapses, and two Russias talk about reunifying.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "Keeping one cold territory gives Russia a second life in America.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1867,
+    "title": "Russia keeps Alaska",
+    "big": true
+   },
+   {
+    "id": "gold",
+    "parent": "pod",
+    "year": 1898,
+    "title": "Russian-taxed gold rushes",
+    "text": "Klondike traffic through Dyea and Skagway, then Nome."
+   },
+   {
+    "id": "migr",
+    "parent": "gold",
+    "year": 1900,
+    "title": "Tens of thousands of Americans move to Russian Alaska"
+   },
+   {
+    "id": "bilingual",
+    "parent": "migr",
+    "year": 2010,
+    "title": "A bilingual country"
+   },
+   {
+    "id": "whites",
+    "parent": "pod",
+    "year": 1918,
+    "title": "Alaska stays White in the civil war",
+    "big": true
+   },
+   {
+    "id": "refuge",
+    "parent": "whites",
+    "year": 1922,
+    "title": "A Russian Taiwan in North America",
+    "big": true
+   },
+   {
+    "id": "coldwar",
+    "parent": "refuge",
+    "year": 1949,
+    "title": "The Cold War has two Russias"
+   },
+   {
+    "id": "no50",
+    "parent": "refuge",
+    "year": 1959,
+    "title": "The US stops at 49 states (for now)"
+   },
+   {
+    "id": "oil",
+    "parent": "refuge",
+    "year": 1968,
+    "title": "Prudhoe Bay oil goes to Russian America"
+   },
+   {
+    "id": "reunify",
+    "parent": "coldwar",
+    "year": 1991,
+    "title": "The reunification question"
+   },
+   {
+    "id": "seward",
+    "parent": "pod",
+    "year": 1867,
+    "title": "No \"Seward's Folly\"",
+    "text": "Seward's legacy is the purchase he couldn't make."
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1898,
+    "masthead": "Novo-Arkhangelsk Herald",
+    "city": "Novo-Arkhangelsk",
+    "date": "1898",
+    "price": "5 kopecks / 5 cents",
+    "headline": "Gold! Customs Post at Dyea Overrun",
+    "deck": "Ten thousand Americans land in a month. His Excellency the Governor raises the toll.",
+    "columns": [
+     {
+      "head": "The Rush",
+      "text": "Steamers from Seattle arrive daily, every berth full. Miners must pay the Imperial customs fee before starting up the Chilkoot Pass to the Klondike."
+     },
+     {
+      "head": "English Spoken Here",
+      "text": "Shopkeepers along Lincoln Street have begun posting signs in English. The Governor reminds visitors that the law of the Empire applies in every camp."
+     }
+    ]
+   },
+   {
+    "t": 1922,
+    "masthead": "The Seattle Times",
+    "city": "Seattle",
+    "date": "November 1922",
+    "price": "Two Cents",
+    "headline": "Last White Fleet Reaches Alaska",
+    "deck": "General Diterikhs lands 9,000 soldiers and refugees at Sitka. Washington pledges protection.",
+    "columns": [
+     {
+      "head": "From Vladivostok",
+      "text": "The ships left as Red troops entered the city. Officers say they will carry on the Russian State from Alaska until Russia is free."
+     },
+     {
+      "head": "In Congress",
+      "text": "Senators debated whether America can protect a foreign country on its own continent. Most agreed it cannot afford not to."
+     }
+    ]
+   },
+   {
+    "t": 1991,
+    "masthead": "Anchorage Daily News",
+    "city": "Anchorage, Russian America",
+    "date": "December 26, 1991",
+    "price": "50 Cents",
+    "headline": "Two Russias",
+    "deck": "The Soviet flag comes down in Moscow. Our President offers to fly to the Kremlin.",
+    "columns": [
+     {
+      "head": "Reunify?",
+      "text": "Polls show a narrow majority against joining the new Russia. Many say they would rather keep their oil fund, their American dollars and their own government."
+     },
+     {
+      "head": "Embassy",
+      "text": "Russian America will open an embassy in Moscow in the new year, the first since 1922."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "Russian Empire (Alaska)",
+    "years": "1867–1918",
+    "blurb": "The white, blue and red flag over Novo-Arkhangelsk.",
+    "bands": [
+     "#ffffff",
+     "#1c3f94",
+     "#d52b1e"
+    ],
+    "dir": "h"
+   },
+   {
+    "name": "Russian State (Whites)",
+    "years": "1918–1949",
+    "blurb": "The White movement's tricolor, with an Orthodox cross for the State in exile.",
+    "bands": [
+     "#ffffff",
+     "#1c3f94",
+     "#d52b1e"
+    ],
+    "dir": "h",
+    "canton": {
+     "color": "#d9ad55",
+     "w": 0.28,
+     "h": 0.34,
+     "emblem": "☦",
+     "emblemColor": "#1c3f94"
+    }
+   },
+   {
+    "name": "Republic of Russian America",
+    "years": "1949–",
+    "blurb": "The tricolor with Alaska's North Star.",
+    "bands": [
+     "#ffffff",
+     "#1c3f94",
+     "#d52b1e"
+    ],
+    "dir": "h",
+    "emblem": {
+     "text": "★",
+     "color": "#d9ad55",
+     "size": 0.4,
+     "y": 0.5
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "Who governed Alaska",
+    "columns": [
+     "Years",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1864–1867",
+      "Prince Dmitry Maksutov",
+      "Prince Dmitry Maksutov"
+     ],
+     [
+      "1867–1918",
+      "Imperial governors in Novo-Arkhangelsk",
+      "US Army, Navy, then district governors"
+     ],
+     [
+      "1922–1937",
+      "General Mikhail Diterikhs (Ruler of the Russian State)",
+      "Territorial governors"
+     ],
+     [
+      "1949–",
+      "Presidents of Russian America",
+      "Territorial, then state governors (from 1959)"
+     ]
+    ],
+    "note": "Maksutov and Diterikhs are real; later leaders are left for the writer."
+   }
+  ]
+ },
+ "script": {
+  "hook": "In 1867, Russia sold Alaska to America for two cents an acre. What if the Tsar said no?",
+  "outro": "A Russian Taiwan in North America, sitting on Prudhoe Bay. Would Russian America reunify with Russia today? Tell me in the comments."
+ }
+}

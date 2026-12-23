@@ -53,6 +53,18 @@ function ringCentroid(r) {
   if (!a) return r[0];
   return [x / (3 * a), y / (3 * a)];
 }
+function inRing(pt, r) {
+  let c = false;
+  for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+    if (((r[i][1] > pt[1]) !== (r[j][1] > pt[1])) && (pt[0] < (r[j][0] - r[i][0]) * (pt[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0])) c = !c;
+  }
+  return c;
+}
+function inFeature(pt, f) {
+  const g = f.geometry; if (!g || !pt) return false;
+  const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+  return polys.some(p => inRing(pt, p[0]) && !p.slice(1).some(h => inRing(pt, h)));
+}
 function featureShape(f) {
   const g = f.geometry; if (!g) return { area: 0 };
   const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
@@ -151,7 +163,10 @@ async function renderWorldMap(el, slug, w) {
       inst.regions.eachLayer(l => { l.feature._shape = featureShape(l.feature); });
     }
     const own = regionOwners(t, view);
-    const shapes = muted ? [] : inst.baseShapes.slice();
+    // Base pieces hidden under a recolored region don't get a label
+    const covered = [];
+    if (inst.regions) inst.regions.eachLayer(l => { if (own[l.feature.properties.id]) covered.push(l.feature); });
+    const shapes = muted ? [] : inst.baseShapes.filter(s => !covered.some(f => inFeature(s.center, f)));
     if (inst.regions) {
       inst.regions.eachLayer(l => {
         const o = own[l.feature.properties.id];
@@ -159,7 +174,7 @@ async function renderWorldMap(el, slug, w) {
         if (o) {
           l.setStyle({ fillColor: colorOf(o), fillOpacity: 0.95, color: m.regionBorder || '#121826', opacity: 1, weight: m.mode === 'states' ? 0.8 : 1.2 });
           l.bindTooltip(`<b>${esc(l.feature.properties.name)}</b><br>${esc(o)}`, { sticky: true, className: 'wm-tip' });
-          shapes.push({ owner: o, ...l.feature._shape, region: true });
+          shapes.push({ owner: m.labelBy === 'region' ? l.feature.properties.name : o, ...l.feature._shape, region: true });
         } else l.setStyle({ fillOpacity: 0, opacity: 0 });
       });
     }
@@ -173,7 +188,7 @@ async function renderWorldMap(el, slug, w) {
         if (!cur || s.bigA > cur.bigA) best[s.owner] = { ...s, total: (cur ? cur.total : 0) + s.area };
         else cur.total += s.area;
       }
-      const min = m.labelMin ?? 18;
+      const min = m.labelMin ?? 24;
       for (const [o, s] of Object.entries(best)) {
         if (!(s.region ? s.bigA > 1.5 : s.bigA >= min)) continue;
         const size = Math.max(10, Math.min(19, 7 + Math.sqrt(s.total) / 2.2));

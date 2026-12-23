@@ -1,0 +1,748 @@
+{
+ "map": {
+  "title": "Caesar's wars, 44 BC – AD 100",
+  "kind": "Borders",
+  "times": [
+   -44,
+   -43,
+   -42,
+   -40,
+   -38,
+   -36,
+   -34,
+   -31,
+   -30,
+   -27,
+   9,
+   14,
+   100
+  ],
+  "labels": {
+   "100": "AD 100"
+  },
+  "view": {
+   "center": [
+    45,
+    25
+   ],
+   "zoom": 3.2
+  },
+  "bases": [
+   {
+    "from": -44,
+    "file": "data/basemaps/world_bc1.geojson",
+    "label": "real borders of 1 BC"
+   },
+   {
+    "from": 100,
+    "file": "data/basemaps/world_100.geojson",
+    "label": "real borders of AD 100"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {},
+  "colors": {
+   "Roman Republic": "#a8323e",
+   "Roman Empire": "#a8323e",
+   "Parthian Empire": "#d9b25a",
+   "Dacia": "#8fb573",
+   "Armenia": "#c48a4a",
+   "Ptolemaic Egypt": "#6fb3a8",
+   "Egypt (Roman client)": "#c96a74",
+   "Nabatean Kingdom": "#b58fc2",
+   "Britons": "#8ab0a0"
+  },
+  "regionDefs": [
+   {
+    "id": "dacia",
+    "name": "Dacia",
+    "base": -1,
+    "names": [
+     "Dacia"
+    ]
+   },
+   {
+    "id": "armenia",
+    "name": "Armenia",
+    "base": -1,
+    "names": [
+     "Armenia"
+    ]
+   },
+   {
+    "id": "mesopotamia",
+    "name": "Mesopotamia",
+    "base": -1,
+    "names": [
+     "Parthian Empire"
+    ],
+    "mask": [
+     [
+      38,
+      37.6
+     ],
+     [
+      44.6,
+      37.6
+     ],
+     [
+      46.2,
+      33.5
+     ],
+     [
+      48.7,
+      31
+     ],
+     [
+      48.7,
+      29.3
+     ],
+     [
+      47.5,
+      29
+     ],
+     [
+      42,
+      31
+     ],
+     [
+      39,
+      33
+     ],
+     [
+      38,
+      37.6
+     ]
+    ]
+   },
+   {
+    "id": "germania",
+    "name": "Germania (to the Elbe)",
+    "base": -1,
+    "mask": [
+     [
+      6.3,
+      51.8
+     ],
+     [
+      4.9,
+      53.3
+     ],
+     [
+      8.6,
+      54.1
+     ],
+     [
+      10.9,
+      53.8
+     ],
+     [
+      11.9,
+      53
+     ],
+     [
+      12.4,
+      51.4
+     ],
+     [
+      11.2,
+      50.3
+     ],
+     [
+      8.6,
+      50
+     ],
+     [
+      7.1,
+      50.6
+     ],
+     [
+      6.3,
+      51.8
+     ]
+    ]
+   },
+   {
+    "id": "egypt",
+    "name": "Egypt",
+    "base": -1,
+    "names": [
+     "Roman Empire"
+    ],
+    "mask": [
+     [
+      24.8,
+      31.8
+     ],
+     [
+      34.6,
+      31.8
+     ],
+     [
+      34.6,
+      22
+     ],
+     [
+      24.8,
+      22
+     ]
+    ]
+   },
+   {
+    "id": "britannia",
+    "name": "Southern Britain",
+    "base": -1,
+    "mask": [
+     [
+      -5.8,
+      49.9
+     ],
+     [
+      1.8,
+      50.9
+     ],
+     [
+      1.8,
+      52.9
+     ],
+     [
+      -3,
+      53.4
+     ],
+     [
+      -4.8,
+      51.6
+     ],
+     [
+      -5.8,
+      49.9
+     ]
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "t": -44,
+    "until": -30,
+    "view": "both",
+    "region": "egypt",
+    "owner": "Ptolemaic Egypt"
+   },
+   {
+    "t": -30,
+    "until": 14,
+    "view": "alt",
+    "region": "egypt",
+    "owner": "Egypt (Roman client)"
+   },
+   {
+    "t": -43,
+    "region": "dacia",
+    "owner": "Roman Republic"
+   },
+   {
+    "t": -40,
+    "regions": [
+     "armenia",
+     "mesopotamia"
+    ],
+    "owner": "Roman Republic"
+   },
+   {
+    "t": -34,
+    "region": "germania",
+    "owner": "Roman Republic"
+   },
+   {
+    "t": -27,
+    "regions": [
+     "dacia",
+     "armenia",
+     "mesopotamia",
+     "germania"
+    ],
+    "owner": "Roman Empire"
+   },
+   {
+    "t": 14,
+    "region": "egypt",
+    "owner": "Roman Empire"
+   },
+   {
+    "t": 100,
+    "region": "britannia",
+    "owner": "Britons"
+   }
+  ],
+  "events": [
+   {
+    "t": -44,
+    "title": "Caesar stays home",
+    "text": "On the Ides of March, Caesar listens to Calpurnia's nightmare and skips the Senate. That afternoon he reads Artemidorus's warning; Casca is arrested, and Brutus and Cassius flee east.",
+    "at": [
+     41.89,
+     12.48
+    ]
+   },
+   {
+    "t": -43,
+    "title": "The Dacian War",
+    "text": "Caesar leaves Rome with sixteen legions, as he planned to before the Ides. Burebista's kingdom has split apart since his death, and Dacia falls in a season. *(Our timeline: Trajan conquers Dacia in AD 106.)*",
+    "at": [
+     45.6,
+     23.2
+    ]
+   },
+   {
+    "t": -42,
+    "title": "Brutus and Cassius are caught",
+    "text": "Hunted down in Syria and sent home in chains. Caesar pardons Brutus once more.",
+    "at": [
+     36.2,
+     36.16
+    ]
+   },
+   {
+    "t": -40,
+    "title": "Crassus avenged",
+    "text": "Caesar marches through Armenia and takes Ctesiphon. The eagles lost at Carrhae in 53 BC come home, and Mesopotamia becomes a province.",
+    "at": [
+     33.09,
+     44.58
+    ]
+   },
+   {
+    "t": -38,
+    "title": "Around the Black Sea",
+    "text": "Caesar follows the route Plutarch says he planned: north through the Caucasus and along the Scythian steppe. *(Suggested.)*",
+    "at": [
+     45.04,
+     38.98
+    ]
+   },
+   {
+    "t": -36,
+    "title": "Into Germania from the east",
+    "text": "Caesar enters Germania from the Vistula while Agrippa crosses the Rhine. *(Suggested.)*",
+    "at": [
+     52.5,
+     13.4
+    ]
+   },
+   {
+    "t": -34,
+    "title": "The Elbe frontier",
+    "text": "Germania between the Rhine and the Elbe becomes a province. Caesar holds a quadruple triumph in Rome.",
+    "at": [
+     53.55,
+     9.99
+    ]
+   },
+   {
+    "t": -31,
+    "title": "Building Rome",
+    "text": "Caesar's planned projects get done: Varro's public library, a canal through the Isthmus of Corinth, the Pontine Marshes drained and a new harbor at Ostia.",
+    "at": [
+     37.93,
+     22.99
+    ]
+   },
+   {
+    "t": -30,
+    "title": "Caesar dies at 70",
+    "text": "He dies in his bed. His adopted heir Octavian takes his place, with Mark Antony governing the East and Caesarion ruling Egypt as a client king.",
+    "at": [
+     41.89,
+     12.48
+    ]
+   },
+   {
+    "t": -27,
+    "title": "The Republic becomes an Empire",
+    "text": "Octavian is named Augustus, ruling a much larger empire than in our timeline.",
+    "at": [
+     41.89,
+     12.48
+    ]
+   },
+   {
+    "t": 9,
+    "title": "No Teutoburg",
+    "text": "Germania has been a province for 43 years. There is no ambush and no lost legions.",
+    "at": [
+     52.4,
+     8.13
+    ]
+   },
+   {
+    "t": 14,
+    "title": "Augustus dies; Egypt annexed",
+    "text": "Tiberius succeeds him, and Egypt becomes a province on Caesarion's death. *(Suggested.)*",
+    "at": [
+     30.04,
+     31.24
+    ]
+   },
+   {
+    "t": 100,
+    "title": "Rome in AD 100",
+    "text": "The Empire runs from the Elbe to the Persian Gulf, but in this version Britain was never invaded.",
+    "at": [
+     41.89,
+     12.48
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": -44,
+    "title": "Caesar is assassinated",
+    "text": "Stabbed 23 times at the Theatre of Pompey on March 15."
+   },
+   {
+    "t": -42,
+    "title": "Philippi",
+    "text": "Antony and Octavian defeat Brutus and Cassius."
+   },
+   {
+    "t": -31,
+    "title": "Actium",
+    "text": "Octavian defeats Antony and Cleopatra."
+   },
+   {
+    "t": -30,
+    "title": "Egypt becomes a province",
+    "text": "Cleopatra and Caesarion die."
+   },
+   {
+    "t": -27,
+    "title": "Augustus",
+    "text": "The Roman Empire begins."
+   },
+   {
+    "t": 9,
+    "title": "Teutoburg Forest",
+    "text": "Three legions are destroyed; Rome never conquers Germania."
+   },
+   {
+    "t": 100,
+    "title": "Rome in AD 100",
+    "text": "Britain is Roman; Dacia (106) and Mesopotamia (116) are still to come, and Mesopotamia is given up in 117."
+   }
+  ],
+  "speed": 1500,
+  "note": "The base map shows Rome as it was in 1 BC for every year from 44 BC, so it already includes lands Rome took after Caesar's death."
+ },
+ "compare": {
+  "pod": -44,
+  "podLabel": "The Ides of March",
+  "intro": "In one timeline the Republic dies with Caesar. In the other, it dies of old age with him in 30 BC.",
+  "rows": [
+   {
+    "t": -49,
+    "same": true,
+    "text": "Caesar crosses the Rubicon and wins the civil war."
+   },
+   {
+    "t": -46,
+    "same": true,
+    "text": "Caesar reforms the calendar."
+   },
+   {
+    "t": -44,
+    "real": "Caesar is stabbed to death in the Senate on March 15.",
+    "alt": "Caesar stays home, reads Artemidorus's warning, and the conspiracy is exposed.",
+    "key": true
+   },
+   {
+    "t": -43,
+    "real": "Octavian, Antony and Lepidus form the Second Triumvirate.",
+    "alt": "Caesar leaves for the Dacian War with sixteen legions.",
+    "key": true
+   },
+   {
+    "t": -42,
+    "real": "Brutus and Cassius are defeated at Philippi.",
+    "alt": "Brutus and Cassius are captured in Syria; Dacia is conquered."
+   },
+   {
+    "t": -40,
+    "real": "Parthia invades Syria and Judea.",
+    "alt": "Caesar takes Ctesiphon and recovers Crassus' eagles.",
+    "key": true
+   },
+   {
+    "t": -34,
+    "real": "Antony's Donations of Alexandria.",
+    "alt": "Germania to the Elbe becomes a province.",
+    "key": true
+   },
+   {
+    "t": -31,
+    "real": "Octavian beats Antony and Cleopatra at Actium.",
+    "alt": "No civil war. Caesar finishes his library, harbor and Corinth canal."
+   },
+   {
+    "t": -30,
+    "real": "Cleopatra and Caesarion die; Egypt is annexed.",
+    "alt": "Caesar dies of old age. Octavian succeeds him; Caesarion rules Egypt as a client king.",
+    "key": true
+   },
+   {
+    "t": 9,
+    "real": "Three legions are destroyed in the Teutoburg Forest.",
+    "alt": "Germania is a settled province."
+   },
+   {
+    "t": 117,
+    "real": "Hadrian gives up Mesopotamia and Armenia.",
+    "alt": "Rome has held Mesopotamia for 157 years.",
+    "key": true
+   }
+  ]
+ },
+ "butterfly": {
+  "intro": "Skipping one Senate meeting rewires Europe's borders for centuries.",
+  "nodes": [
+   {
+    "id": "pod",
+    "year": -44,
+    "title": "Caesar skips the Senate on the Ides",
+    "big": true
+   },
+   {
+    "id": "nociv",
+    "parent": "pod",
+    "year": -43,
+    "title": "No Second Triumvirate, no civil war"
+   },
+   {
+    "id": "noactium",
+    "parent": "nociv",
+    "year": -31,
+    "title": "No Actium; Antony stays loyal"
+   },
+   {
+    "id": "caesarion",
+    "parent": "noactium",
+    "year": -30,
+    "title": "Caesarion lives and rules Egypt"
+   },
+   {
+    "id": "dacia",
+    "parent": "pod",
+    "year": -43,
+    "title": "Dacia conquered 150 years early"
+   },
+   {
+    "id": "romania",
+    "parent": "dacia",
+    "year": 100,
+    "title": "A Latin language on the Danube even earlier"
+   },
+   {
+    "id": "parthia",
+    "parent": "pod",
+    "year": -40,
+    "title": "Parthia loses Mesopotamia",
+    "big": true
+   },
+   {
+    "id": "gulf",
+    "parent": "parthia",
+    "year": -40,
+    "title": "Rome trades on the Persian Gulf",
+    "text": "A direct sea route to India."
+   },
+   {
+    "id": "germania",
+    "parent": "pod",
+    "year": -34,
+    "title": "Germania to the Elbe",
+    "big": true
+   },
+   {
+    "id": "noteuto",
+    "parent": "germania",
+    "year": 9,
+    "title": "No Teutoburg disaster"
+   },
+   {
+    "id": "latin",
+    "parent": "noteuto",
+    "year": 500,
+    "label": "AD 500",
+    "title": "German becomes a Romance language?",
+    "text": "(Suggested.) The Rhine–Elbe lands are as Roman as Gaul."
+   },
+   {
+    "id": "nobritain",
+    "parent": "germania",
+    "year": 43,
+    "label": "AD 43",
+    "title": "Britain is left alone",
+    "text": "With legions on the Elbe and the Tigris, there's no Claudian invasion. (Suggested.)"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": -44,
+    "masthead": "Acta Diurna",
+    "city": "Roma",
+    "date": "Idibus Martiis, DCCX a.u.c. (March 15, 44 BC)",
+    "price": "Posted in the Forum",
+    "headline": "Caesar Lives",
+    "deck": "The Dictator stays home on his wife's warning. A plot of sixty senators is exposed.",
+    "columns": [
+     {
+      "head": "The Warning",
+      "text": "Artemidorus of Knidos pressed a scroll naming the plotters into Caesar's hand. It was read at his house before the ninth hour."
+     },
+     {
+      "head": "The Conspirators",
+      "text": "Servilius Casca is held by the lictors. Marcus Brutus and Gaius Cassius left the city before dusk and are believed to be riding for Brundisium."
+     },
+     {
+      "head": "The Expedition",
+      "text": "The Dictator's departure for Dacia is set for the eighteenth day of the month as planned."
+     }
+    ]
+   },
+   {
+    "t": -40,
+    "masthead": "Acta Diurna",
+    "city": "Roma",
+    "date": "DCCXIV a.u.c. (40 BC)",
+    "price": "Posted in the Forum",
+    "headline": "The Eagles Come Home",
+    "deck": "Ctesiphon falls. The standards lost by Crassus at Carrhae are recovered.",
+    "columns": [
+     {
+      "head": "From the East",
+      "text": "The Parthian king has fled into the mountains of Media. Mesopotamia is declared a province of the Roman people."
+     },
+     {
+      "head": "Thanksgiving",
+      "text": "The Senate votes fifty days of public thanksgiving, the longest ever decreed."
+     }
+    ]
+   },
+   {
+    "t": -34,
+    "masthead": "Acta Diurna",
+    "city": "Roma",
+    "date": "DCCXX a.u.c. (34 BC)",
+    "price": "Posted in the Forum",
+    "headline": "Rome Reaches the Elbe",
+    "deck": "Germania is a province. Caesar announces four triumphs.",
+    "columns": [
+     {
+      "head": "The March",
+      "text": "After two years in the north, the legions have built forts from the Rhine to the Albis. Chieftains of the Cherusci have sent hostages."
+     },
+     {
+      "head": "In the City",
+      "text": "Work begins on the public library entrusted to Marcus Terentius Varro."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "SPQR vexillum",
+    "years": "Legionary standard",
+    "blurb": "The red banner carried by Caesar's legions.",
+    "field": "#8e1b1b",
+    "emblem": {
+     "text": "SPQR",
+     "color": "#d9ad55",
+     "size": 0.3
+    }
+   },
+   {
+    "name": "Legio X Equestris",
+    "years": "Caesar's favorite legion",
+    "blurb": "Which marches to the Elbe in this timeline.",
+    "field": "#5e1220",
+    "emblem": {
+     "text": "X",
+     "color": "#f0cd85",
+     "size": 0.6
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "Who ruled Rome",
+    "columns": [
+     "Years",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "49–44 BC",
+      "Julius Caesar",
+      "Julius Caesar"
+     ],
+     [
+      "44–30 BC",
+      "**Julius Caesar**",
+      "Second Triumvirate, then Octavian"
+     ],
+     [
+      "30 BC–AD 14",
+      "Octavian (Augustus)",
+      "Octavian (Augustus)"
+     ],
+     [
+      "AD 14–37",
+      "Tiberius",
+      "Tiberius"
+     ]
+    ]
+   },
+   {
+    "title": "New provinces",
+    "columns": [
+     "Province",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "Dacia",
+      "43–42 BC",
+      "AD 106"
+     ],
+     [
+      "Armenia",
+      "40 BC",
+      "AD 114–117"
+     ],
+     [
+      "Mesopotamia",
+      "40 BC",
+      "AD 116–117"
+     ],
+     [
+      "Germania (to the Elbe)",
+      "34 BC",
+      "Never"
+     ],
+     [
+      "Britannia",
+      "Never (suggested)",
+      "AD 43"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "hook": "On the Ides of March, 44 BC, Julius Caesar was supposed to die. What if he just stayed home?",
+  "outro": "Rome on the Elbe and the Tigris, and maybe a Europe that speaks Latin from Lisbon to Berlin. Should Caesar have lived? Tell me in the comments."
+ }
+}
