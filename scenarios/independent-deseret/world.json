@@ -1,0 +1,500 @@
+{
+ "map": {
+  "title": "Deseret, 1849–1920",
+  "kind": "Borders",
+  "times": [
+   1849,
+   1850,
+   1857,
+   1858,
+   1861,
+   1864,
+   1869,
+   1890,
+   1896,
+   1917,
+   1920
+  ],
+  "view": {
+   "center": [
+    38.5,
+    -112
+   ],
+   "zoom": 4.4
+  },
+  "bases": [
+   {
+    "from": 1849,
+    "file": "data/basemaps/world_1880.geojson",
+    "label": "real borders of 1880"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "United States of America": "United States",
+   "Canada": "British Empire"
+  },
+  "colors": {
+   "United States": "#7ea0dc",
+   "State of Deseret (provisional)": "#e0b75a",
+   "Deseret (in revolt)": "#e6a04a",
+   "Republic of Deseret": "#d9a441",
+   "Mexico": "#4fa36a",
+   "British Empire": "#c8463d"
+  },
+  "changes": [
+   {
+    "t": 1849,
+    "until": 1850,
+    "view": "both",
+    "regions": [
+     "utah",
+     "nevada-east",
+     "nevada-west",
+     "colorado-west",
+     "wyoming-sw",
+     "arizona",
+     "socal",
+     "idaho-south"
+    ],
+    "owner": "State of Deseret (provisional)"
+   },
+   {
+    "t": 1857,
+    "regions": [
+     "utah",
+     "nevada-east",
+     "nevada-west",
+     "colorado-west",
+     "wyoming-sw"
+    ],
+    "owner": "Deseret (in revolt)"
+   },
+   {
+    "t": 1858,
+    "regions": [
+     "utah",
+     "nevada-east",
+     "nevada-west",
+     "colorado-west",
+     "wyoming-sw"
+    ],
+    "owner": "Republic of Deseret"
+   },
+   {
+    "t": 1864,
+    "region": "nevada-west",
+    "owner": "United States"
+   }
+  ],
+  "events": [
+   {
+    "t": 1849,
+    "title": "The Mormons propose the State of Deseret",
+    "text": "It really was this big: from the Rockies to the Sierra Nevada, with a corridor to the sea at San Diego. Congress makes it the smaller Utah Territory in 1850.",
+    "at": [
+     40.76,
+     -111.89
+    ]
+   },
+   {
+    "t": 1857,
+    "title": "The Utah War",
+    "text": "President Buchanan sends 2,500 soldiers to replace Brigham Young as governor. Mormon raiders burn their supply wagons, and the army winters, starving, at Fort Bridger.",
+    "at": [
+     41.32,
+     -110.39
+    ]
+   },
+   {
+    "t": 1858,
+    "title": "Deseret declares independence",
+    "text": "Instead of accepting a pardon, Young declares a republic. Buchanan, broke from the Panic of 1857 and facing Bleeding Kansas, signs the Treaty of Fort Bridger. (Suggested)",
+    "at": [
+     40.76,
+     -111.89
+    ]
+   },
+   {
+    "t": 1861,
+    "title": "Deseret stays out of the Civil War",
+    "text": "The Pony Express and the telegraph cross it by treaty.",
+    "at": [
+     40.76,
+     -111.89
+    ]
+   },
+   {
+    "t": 1864,
+    "title": "Deseret sells the Comstock to the United States",
+    "text": "American silver miners outnumber the settlers around Virginia City, so Salt Lake City sells them, and their troubles, to Washington. (Suggested)",
+    "at": [
+     39.31,
+     -119.65
+    ]
+   },
+   {
+    "t": 1869,
+    "title": "The railroads meet at Promontory, Deseret",
+    "text": "The golden spike is driven in a foreign country, with Deseret's president watching.",
+    "at": [
+     41.62,
+     -112.55
+    ]
+   },
+   {
+    "t": 1890,
+    "title": "Deseret goes its own way",
+    "text": "In our timeline the church gave up plural marriage in 1890 to win statehood. Here there is no statehood to win.",
+    "at": [
+     40.76,
+     -111.89
+    ]
+   },
+   {
+    "t": 1917,
+    "title": "Neutral Deseret",
+    "text": "It sits out the First World War, like Switzerland.",
+    "at": [
+     40.76,
+     -111.89
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1849,
+    "title": "The provisional State of Deseret",
+    "text": "The Mormons set up their own government and ask to join the Union."
+   },
+   {
+    "t": 1857,
+    "title": "The Utah War"
+   },
+   {
+    "t": 1858,
+    "title": "Peace and a pardon",
+    "text": "Thomas Kane mediates; Young steps down as governor, and the army marches through an empty Salt Lake City."
+   },
+   {
+    "t": 1864,
+    "title": "Nevada becomes a state"
+   },
+   {
+    "t": 1869,
+    "title": "The golden spike at Promontory, Utah Territory"
+   },
+   {
+    "t": 1896,
+    "title": "Utah becomes the 45th state"
+   }
+  ],
+  "speed": 1400,
+  "note": "Regions follow modern state lines, so the borders are approximate."
+ },
+ "compare": {
+  "pod": 1858,
+  "podLabel": "Brigham Young declares independence",
+  "rows": [
+   {
+    "t": 1847,
+    "same": true,
+    "text": "Brigham Young leads the Mormons to the Salt Lake Valley, then part of Mexico."
+   },
+   {
+    "t": 1849,
+    "same": true,
+    "text": "The Mormons propose a huge State of Deseret. Congress creates the smaller Utah Territory in 1850."
+   },
+   {
+    "t": 1857,
+    "same": true,
+    "text": "The Utah War: Buchanan sends an army to replace Young as governor, and Mormon raiders burn its supply trains."
+   },
+   {
+    "t": 1858,
+    "real": "Thomas Kane mediates a peace. Young accepts a pardon and steps down as governor.",
+    "alt": "Young declares an independent Republic of Deseret, and Buchanan, broke and facing Bleeding Kansas, accepts it.",
+    "key": true
+   },
+   {
+    "t": 1861,
+    "real": "Utah stays loyal to the Union, with an army camp outside Salt Lake City.",
+    "alt": "Deseret is neutral. The telegraph crosses it by treaty."
+   },
+   {
+    "t": 1864,
+    "real": "Nevada becomes a state.",
+    "alt": "Deseret sells the silver country around Virginia City to the US. (Suggested)"
+   },
+   {
+    "t": 1869,
+    "real": "The transcontinental railroad is finished at Promontory, Utah Territory.",
+    "alt": "The railroad is finished at Promontory, Deseret, a foreign country.",
+    "key": true
+   },
+   {
+    "t": 1896,
+    "real": "Utah becomes the 45th state, after the church gives up plural marriage.",
+    "alt": "Deseret stays independent.",
+    "key": true
+   },
+   {
+    "t": 2026,
+    "real": "Utah is a US state of about 3.5 million people.",
+    "alt": "The Republic of Deseret is a country of about 5 million, with Salt Lake City as its capital and Las Vegas as its second city. (Suggested)"
+   }
+  ]
+ },
+ "butterfly": {
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1858,
+    "title": "Deseret wins the Utah War",
+    "big": true
+   },
+   {
+    "id": "weak",
+    "parent": "pod",
+    "year": 1858,
+    "title": "Buchanan looks even weaker",
+    "text": "The South takes note that a territory can leave and Washington won't fight."
+   },
+   {
+    "id": "cw",
+    "parent": "weak",
+    "year": 1860,
+    "title": "Secessionists point to Deseret"
+   },
+   {
+    "id": "rail",
+    "parent": "pod",
+    "year": 1869,
+    "title": "The transcontinental railroad crosses a foreign country"
+   },
+   {
+    "id": "comstock",
+    "parent": "pod",
+    "year": 1864,
+    "title": "Deseret sells the Comstock silver country"
+   },
+   {
+    "id": "nostate",
+    "parent": "pod",
+    "year": 1896,
+    "title": "No Utah statehood"
+   },
+   {
+    "id": "church",
+    "parent": "nostate",
+    "year": 1890,
+    "title": "The church never has to bargain with Congress"
+   },
+   {
+    "id": "neutral",
+    "parent": "nostate",
+    "year": 1917,
+    "title": "A neutral country in the middle of the American West"
+   },
+   {
+    "id": "vegas",
+    "parent": "neutral",
+    "year": 1931,
+    "title": "Las Vegas grows up as a Deseret city",
+    "text": "No casinos. (Suggested)"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1858,
+    "masthead": "The Deseret News",
+    "city": "Great Salt Lake City",
+    "date": "1858",
+    "price": "15 Cents",
+    "headline": "Deseret Is Free",
+    "deck": "President Buchanan's commissioners sign the Treaty of Fort Bridger; the army will march home by the Oregon road",
+    "columns": [
+     {
+      "head": "The treaty",
+      "text": "The United States recognizes the Republic of Deseret within the bounds of the late Utah Territory, and both sides promise free passage for mail and emigrants. (Suggested)"
+     },
+     {
+      "head": "From the President's office",
+      "text": "President Young has asked the people to plant their fields as usual this spring."
+     }
+    ]
+   },
+   {
+    "t": 1869,
+    "masthead": "The Deseret News",
+    "city": "Great Salt Lake City",
+    "date": "May 1869",
+    "price": "10 Cents",
+    "headline": "The Rails Meet at Promontory",
+    "deck": "The Union Pacific and Central Pacific join on Deseret soil; a golden spike for two nations",
+    "columns": [
+     {
+      "head": "At the summit",
+      "text": "Leland Stanford swung the silver hammer before a crowd of railroad men, soldiers and our own citizens, with the flags of both republics flying side by side."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "Republic of Deseret",
+    "years": "1858–",
+    "blurb": "A beehive, Deseret's symbol for industry, on a field of blue. (Suggested)",
+    "field": "#2d4f8f",
+    "emblem": "🐝"
+   }
+  ],
+  "lists": [
+   {
+    "title": "Deseret's leaders (Suggested)",
+    "columns": [
+     "Years",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1858–1877",
+      "**Brigham Young**, President of Deseret",
+      "Church president; governor until 1858"
+     ],
+     [
+      "1877–1887",
+      "**John Taylor**",
+      "Church president, in hiding from 1885"
+     ],
+     [
+      "1887–1898",
+      "**Wilford Woodruff**",
+      "Church president; issues the 1890 Manifesto"
+     ],
+     [
+      "1896",
+      "Deseret stays independent",
+      "Utah becomes the 45th state"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "title": "What if Deseret Became Its Own Country?",
+  "hook": "In 1857 the United States sent an army to Utah, and the Mormons burned its supply wagons and left it starving in the snow. In our timeline, it ended with a pardon. What if it ended with a new country instead?",
+  "outro": "So the golden spike gets driven in a foreign country, and Salt Lake City becomes a capital. Which thread next: a Greater Deseret with a port at San Diego, or a Deseret that joins the Union after all?"
+ },
+ "threads": {
+  "main": {
+   "title": "Republic of Deseret",
+   "summary": "The Utah War ends with independence. Deseret keeps the old Utah Territory but sells the Comstock silver country in 1864.",
+   "outcome": "A small, neutral Republic of Deseret in the middle of the American West, to this day."
+  },
+  "list": [
+   {
+    "id": "greater-deseret",
+    "from": "main",
+    "year": 1858,
+    "title": "Greater Deseret",
+    "question": "What if Deseret got the borders it asked for in 1849?",
+    "summary": "Buchanan, desperate to end the war, accepts Deseret's own map: Arizona, southern Idaho, and the Mormon colony at San Bernardino with a road to the sea at San Diego.",
+    "beats": [
+     {
+      "t": 1858,
+      "title": "The big treaty",
+      "text": "Deseret gets its 1849 borders."
+     },
+     {
+      "t": 1861,
+      "title": "A Pacific port",
+      "text": "Deseret's San Diego becomes the emigrant port for converts from Europe."
+     }
+    ],
+    "outcome": "A Deseret twice the size, with Phoenix, Las Vegas and San Diego, cutting the US off from the southern Pacific coast.",
+    "changes": [
+     {
+      "t": 1858,
+      "regions": [
+       "utah",
+       "nevada-east",
+       "nevada-west",
+       "colorado-west",
+       "wyoming-sw",
+       "arizona",
+       "socal",
+       "idaho-south"
+      ],
+      "owner": "Republic of Deseret"
+     }
+    ],
+    "events": [
+     {
+      "t": 1858,
+      "title": "Deseret gets its 1849 borders",
+      "at": [
+       40.76,
+       -111.89
+      ]
+     },
+     {
+      "t": 1861,
+      "title": "Converts land at San Diego, Deseret",
+      "at": [
+       32.72,
+       -117.16
+      ]
+     }
+    ]
+   },
+   {
+    "id": "state-of-deseret",
+    "from": "main",
+    "year": 1890,
+    "title": "The State of Deseret",
+    "question": "What if Deseret joined the Union after all?",
+    "summary": "Squeezed by the railroads and American mining money, Deseret's leaders do what Utah's did in our timeline: give up plural marriage and ask to join.",
+    "beats": [
+     {
+      "t": 1890,
+      "title": "The Manifesto",
+      "text": "Wilford Woodruff ends plural marriage, as in our timeline."
+     },
+     {
+      "t": 1896,
+      "title": "Deseret becomes the 45th state",
+      "text": "Same date as Utah in our timeline: January 4."
+     }
+    ],
+    "outcome": "The same as our timeline, except the 45th state is called Deseret and keeps eastern Nevada and western Colorado.",
+    "changes": [
+     {
+      "t": 1896,
+      "regions": [
+       "utah",
+       "nevada-east",
+       "colorado-west",
+       "wyoming-sw"
+      ],
+      "owner": "United States"
+     }
+    ],
+    "events": [
+     {
+      "t": 1896,
+      "title": "Deseret becomes the 45th state",
+      "at": [
+       40.76,
+       -111.89
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

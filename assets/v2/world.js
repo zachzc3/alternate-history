@@ -76,9 +76,68 @@ function featureShape(f) {
   return { area, bigA: bestA, center: best ? ringCentroid(best) : null };
 }
 
+/* ---------- Threads: branches off the alternate timeline ---------- */
+// world.json "threads": { "main": {title, summary, outcome}, "list": [{ id, from ("main" or another thread's id), year,
+//   title, question, summary, beats: [{t, title, text}], outcome, changes, events, tallies, colors, keepParent }] }
+// A thread keeps everything its parent did before `year`, then follows its own changes and events.
+function threadById(w, id) { return ((w.threads && w.threads.list) || []).find(t => t.id === id) || null; }
+function threadMap(w, id) {
+  const th = id ? threadById(w, id) : null;
+  if (!th) return w.map;
+  const parent = threadMap(w, th.from && th.from !== 'main' ? th.from : null);
+  const m = { ...parent };
+  const isAlt = c => (c.view || 'alt') === 'alt';
+  // keepParent: the thread adds to its parent's story instead of replacing everything after the split
+  const keep = t => th.keepParent || t < th.year;
+  m.changes = [...(parent.changes || []).filter(c => !isAlt(c) || keep(c.t)), ...(th.changes || [])];
+  m.events = [...(parent.events || []).filter(e => keep(e.t)), ...(th.events || [])];
+  if (parent.tallies || th.tallies) {
+    m.tallies = {};
+    for (const [t, v] of Object.entries(parent.tallies || {})) m.tallies[t] = keep(+t) ? v : { real: v.real };
+    for (const [t, v] of Object.entries(th.tallies || {})) m.tallies[t] = { ...(m.tallies[t] || {}), alt: v };
+  }
+  if (th.colors) m.colors = { ...parent.colors, ...th.colors };
+  return m;
+}
+function renderThreads(el, slug, w, s) {
+  const T = w.threads, list = T.list || [], main = T.main || {};
+  const pick = (location.hash.split('/@threads/')[1] || '').split('/')[0];
+  const node = (t, depth) => {
+    const parent = t.from && t.from !== 'main' ? threadById(w, t.from) : null;
+    return `<div class="th-node" id="th-${esc(t.id)}" style="--d:${depth}">
+      <div class="th-fork"><span class="th-dot"></span><span class="th-when">${esc(yearLabel(t.year))}</span><span class="th-from">splits from ${esc(parent ? parent.title : main.title || 'the main thread')}</span></div>
+      <div class="th-card ${pick === t.id ? 'picked' : ''}">
+        <h3>${esc(t.title)}</h3>
+        ${t.question ? `<p class="th-q">${inline(t.question)}</p>` : ''}
+        ${t.summary ? `<p>${inline(t.summary)}</p>` : ''}
+        ${(t.beats || []).length ? `<ol class="th-beats">${t.beats.map(b => `<li><b>${esc(yearLabel(b.t))}</b><span><strong>${esc(b.title)}</strong>${b.text ? ` ${inline(b.text)}` : ''}</span></li>`).join('')}</ol>` : ''}
+        ${t.outcome ? `<div class="th-out"><span class="eyebrow">Where this thread ends up</span>${inline(t.outcome)}</div>` : ''}
+        ${w.map ? `<a class="btn ghost small" href="#/s/${slug}/@map/${t.id}">🗺 Watch this thread on the map</a>` : ''}
+      </div></div>${list.filter(k => k.from === t.id).map(k => node(k, depth + 1)).join('')}`;
+  };
+  const mainEv = ((w.map && w.map.events) || []).slice(0, 6);
+  el.innerHTML = `<div class="th-wrap">
+    <p class="th-intro">Every alternate timeline can split again. The main thread is the story on the other tabs. Each thread below changes one more thing and follows where it leads, with its own map.</p>
+    <div class="th-tree">
+      <div class="th-node main" id="th-main" style="--d:0">
+        <div class="th-fork"><span class="th-dot"></span><span class="th-when">${esc(yearLabel(s.podYear))}</span><span class="th-from">splits from our history</span></div>
+        <div class="th-card main ${pick ? '' : 'picked'}">
+          <span class="eyebrow">Main thread</span>
+          <h3>${esc(main.title || s.title)}</h3>
+          ${main.summary ? `<p>${inline(main.summary)}</p>` : ''}
+          ${mainEv.length ? `<ol class="th-beats">${mainEv.map(e => `<li><b>${esc(tLabel(w.map, e.t))}</b><span><strong>${esc(e.title)}</strong></span></li>`).join('')}</ol>` : ''}
+          ${main.outcome ? `<div class="th-out"><span class="eyebrow">Where this thread ends up</span>${inline(main.outcome)}</div>` : ''}
+          ${w.map ? `<a class="btn ghost small" href="#/s/${slug}/@map">🗺 Watch the main thread</a>` : ''}
+        </div></div>
+      ${list.filter(t => !t.from || t.from === 'main').map(t => node(t, 1)).join('')}
+    </div></div>`;
+  if (pick) { const n = el.querySelector('#th-' + CSS.escape(pick)); if (n) setTimeout(() => n.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }
+}
+
 /* ---------- Year slider map ---------- */
-async function renderWorldMap(el, slug, w) {
-  const m = w.map;
+async function renderWorldMap(el, slug, w, threadId) {
+  const th = threadId ? threadById(w, threadId) : null;
+  const m = th ? threadMap(w, th.id) : w.map;
   const times = timesOf(m);
   const changes = (m.changes || []).slice().sort((a, b) => a.t - b.t);
   const regionsPath = m.regions ? scenPath(slug, m.regions) : null;
@@ -92,6 +151,10 @@ async function renderWorldMap(el, slug, w) {
         <div><div class="eyebrow">${esc(m.title || 'The map')}</div><div class="wm-year" id="wmYear"></div></div>
         <div class="seg" id="wmView"><button data-v="alt" class="active">Alternate</button><button data-v="real">Real history</button><button data-v="split">Split</button></div>
       </div>
+      ${window.SITE_BETA && w.threads && (w.threads.list || []).length ? `<div class="wm-threads"><span class="eyebrow">Thread</span>
+        <a href="#/s/${slug}/@map" class="${th ? '' : 'active'}">Main</a>${w.threads.list.map(t => `<a href="#/s/${slug}/@map/${t.id}" class="${th && th.id === t.id ? 'active' : ''}">${esc(t.title)}</a>`).join('')}
+        <a class="wm-threads-all" href="#/s/${slug}/@threads">About threads</a></div>
+        ${th ? `<div class="wm-thread-note">Following <b>${esc(th.title)}</b>: the timeline splits again in ${esc(yearLabel(th.year))}. ${inline(th.question || '')}</div>` : ''}` : ''}
       <div class="wm-maps" id="wmMaps">
         <div class="wm-pane" data-v="alt"><span class="wm-tag alt">Alternate timeline</span><div class="wm-map" id="wmA"></div><div class="wm-loading" id="wmLoading">Loading the map…</div></div>
         <div class="wm-pane" data-v="real" hidden><span class="wm-tag real">Our timeline</span><div class="wm-map" id="wmB"></div></div>
@@ -560,6 +623,12 @@ async function renderScript(el, s, w, readme) {
       const chain = id => { const out = []; let n = byId[id]; while (n) { out.unshift(n.title); n = byId[n.parent]; } return out; };
       L.push(`So one change ${pod != null ? `in ${yearLabel(pod)} ` : ''}set off a chain reaction:`);
       leaves.slice(0, 4).forEach(l => L.push(`- ${chain(l.id).join(' → ')}`));
+    }
+    const thl = (window.SITE_BETA && w && w.threads && w.threads.list) || [];
+    if (thl.length) {
+      L.push(`## Other ways it could have gone`);
+      L.push(`And this is just one thread. Change one more thing and the timeline splits again:`);
+      thl.forEach(t => L.push(`- **${yearLabel(t.year)}, ${t.title}.** ${t.question ? t.question + ' ' : ''}${t.outcome || ''}`));
     }
     L.push(`## Outro`);
     L.push(sc.outro || `So that's ${title}: one small change, and a very different world. Which point of divergence should I map next? Let me know in the comments.`);

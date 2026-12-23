@@ -1,0 +1,615 @@
+{
+ "map": {
+  "title": "Louisiana, 1800–1880",
+  "kind": "Borders",
+  "times": [
+   1800,
+   1801,
+   1803,
+   1806,
+   1812,
+   1815,
+   1830,
+   1848,
+   1859,
+   1861,
+   1880
+  ],
+  "view": {
+   "center": [
+    39,
+    -95
+   ],
+   "zoom": 3.5
+  },
+  "bases": [
+   {
+    "from": 1800,
+    "file": "data/basemaps/world_1800.geojson",
+    "label": "real borders of 1800"
+   },
+   {
+    "from": 1815,
+    "file": "data/basemaps/world_1815.geojson",
+    "label": "real borders of 1815"
+   },
+   {
+    "from": 1880,
+    "file": "data/basemaps/world_1880.geojson",
+    "label": "real borders of 1880"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "United States of America": "United States",
+   "Luisiana": "Spain",
+   "Viceroyalty of New Spain": "Spain",
+   "Florida (Spain)": "Spain",
+   "France": "British Empire",
+   "Quebec": "British Empire",
+   "UK": "British Empire",
+   "United Kingdom": "British Empire",
+   "Rupert's Land": "British Empire",
+   "Canada": "British Empire"
+  },
+  "colors": {
+   "United States": "#7ea0dc",
+   "French Louisiana": "#3b54b8",
+   "France": "#3b54b8",
+   "Spain": "#d9a441",
+   "Mexico": "#5fa86a",
+   "British Empire": "#c8463d"
+  },
+  "changes": [
+   {
+    "t": 1801,
+    "until": 1803,
+    "view": "real",
+    "regions": [
+     "orleans",
+     "arkansas",
+     "missouri",
+     "plains"
+    ],
+    "owner": "France"
+   },
+   {
+    "t": 1803,
+    "view": "real",
+    "regions": [
+     "orleans",
+     "arkansas",
+     "missouri",
+     "plains"
+    ],
+    "owner": "United States"
+   },
+   {
+    "t": 1801,
+    "regions": [
+     "orleans",
+     "arkansas",
+     "missouri",
+     "plains"
+    ],
+    "owner": "French Louisiana"
+   },
+   {
+    "t": 1859,
+    "regions": [
+     "missouri",
+     "plains"
+    ],
+    "owner": "United States"
+   }
+  ],
+  "events": [
+   {
+    "t": 1801,
+    "title": "Spain hands Louisiana back to France",
+    "text": "The secret Treaty of San Ildefonso (1800) takes effect.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   },
+   {
+    "t": 1803,
+    "title": "General Victor's army lands at New Orleans",
+    "text": "In our timeline his fleet was frozen in a Dutch harbor. Here it sails in February, and Napoleon tells the Americans Louisiana is not for sale.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   },
+   {
+    "t": 1806,
+    "title": "The Americans turn to Britain",
+    "text": "Jefferson, who said France at New Orleans would force America to 'marry ourselves to the British fleet,' signs a defense pact with London.",
+    "at": [
+     38.9,
+     -77.04
+    ]
+   },
+   {
+    "t": 1812,
+    "title": "A cold war on the Mississippi",
+    "text": "The US and France glare across the river, but neither wants a land war. American trade still floats down to New Orleans for a fee.",
+    "at": [
+     38.63,
+     -90.2
+    ]
+   },
+   {
+    "t": 1815,
+    "title": "Bourbon France keeps Louisiane",
+    "text": "After Waterloo, the peace treaty returns France's colonies, Louisiana included.",
+    "at": [
+     48.86,
+     2.35
+    ]
+   },
+   {
+    "t": 1830,
+    "title": "Americans flood Upper Louisiana",
+    "text": "St. Louis is a French city with an English-speaking majority.",
+    "at": [
+     38.63,
+     -90.2
+    ]
+   },
+   {
+    "t": 1848,
+    "title": "France abolishes slavery in its colonies",
+    "text": "Louisiane's sugar planters lose their slaves overnight, 15 years before the United States does.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   },
+   {
+    "t": 1859,
+    "title": "Napoleon III sells Upper Louisiana",
+    "text": "Short of money for his war in Italy, he sells everything north of Arkansas to the United States for $50 million. (Suggested)",
+    "at": [
+     38.63,
+     -90.2
+    ]
+   },
+   {
+    "t": 1861,
+    "title": "The Confederacy can't use the Mississippi",
+    "text": "With New Orleans French and neutral, the South has no great port on the river.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1801,
+    "title": "Spain returns Louisiana to France"
+   },
+   {
+    "t": 1803,
+    "title": "The Louisiana Purchase",
+    "text": "Napoleon, whose army in Haiti was dying of yellow fever, sells Louisiana for $15 million."
+   },
+   {
+    "t": 1806,
+    "title": "Lewis and Clark return from the Pacific"
+   },
+   {
+    "t": 1812,
+    "title": "Louisiana becomes a state"
+   },
+   {
+    "t": 1815,
+    "title": "The Battle of New Orleans",
+    "text": "Andrew Jackson beats the British two weeks after peace was signed."
+   },
+   {
+    "t": 1861,
+    "title": "Louisiana secedes",
+    "text": "Union forces take New Orleans in April 1862."
+   }
+  ],
+  "speed": 1300,
+  "note": "Louisiana is drawn on modern state lines, so its edges are approximate."
+ },
+ "compare": {
+  "pod": 1803,
+  "podLabel": "Napoleon refuses to sell Louisiana",
+  "rows": [
+   {
+    "t": 1800,
+    "same": true,
+    "text": "Spain secretly agrees to give Louisiana back to France."
+   },
+   {
+    "t": 1802,
+    "same": true,
+    "text": "Napoleon's army in Saint-Domingue (Haiti) is dying of yellow fever. Jefferson sends envoys to buy New Orleans."
+   },
+   {
+    "t": 1803,
+    "real": "Victor's army is frozen in a Dutch harbor, war with Britain is coming, and Napoleon sells all of Louisiana for $15 million.",
+    "alt": "Victor's fleet sails in February and lands 10,000 men at New Orleans. Napoleon says Louisiana is not for sale.",
+    "key": true
+   },
+   {
+    "t": 1804,
+    "real": "Lewis and Clark set out from St. Louis.",
+    "alt": "French troops in St. Louis turn Lewis and Clark back. They go west through British Canada instead. (Suggested)"
+   },
+   {
+    "t": 1806,
+    "real": "The US stays neutral between Britain and France.",
+    "alt": "The US signs a defense pact with Britain against Napoleon's Louisiana.",
+    "key": true
+   },
+   {
+    "t": 1812,
+    "real": "War with Britain; Louisiana becomes the 18th state.",
+    "alt": "No war with Britain. The US and France glare across the Mississippi."
+   },
+   {
+    "t": 1815,
+    "real": "Jackson wins the Battle of New Orleans.",
+    "alt": "Bourbon France keeps Louisiane in the peace after Waterloo."
+   },
+   {
+    "t": 1848,
+    "real": "The Mexican War gives the US the Southwest.",
+    "alt": "France abolishes slavery in Louisiane, 15 years before Emancipation."
+   },
+   {
+    "t": 1859,
+    "real": "Kansas and Nebraska are fighting over slavery.",
+    "alt": "Napoleon III sells Upper Louisiana to the US for $50 million. (Suggested)",
+    "key": true
+   },
+   {
+    "t": 1861,
+    "real": "Louisiana secedes and joins the Confederacy.",
+    "alt": "French New Orleans stays neutral, and the Confederacy has no great port on the Mississippi."
+   },
+   {
+    "t": 2026,
+    "real": "Louisiana is a US state, with French place names and Cajun culture.",
+    "alt": "Louisiane is a French overseas region of about 6 million people, with New Orleans as its capital and the euro as its money."
+   }
+  ]
+ },
+ "butterfly": {
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1803,
+    "title": "Napoleon keeps Louisiana",
+    "big": true
+   },
+   {
+    "id": "brit",
+    "parent": "pod",
+    "year": 1806,
+    "title": "The US allies with Britain"
+   },
+   {
+    "id": "no1812",
+    "parent": "brit",
+    "year": 1812,
+    "title": "No War of 1812 against Britain"
+   },
+   {
+    "id": "canada",
+    "parent": "no1812",
+    "year": 1815,
+    "title": "Canada and the US settle their border early and peacefully"
+   },
+   {
+    "id": "lc",
+    "parent": "pod",
+    "year": 1804,
+    "title": "Lewis and Clark go west through Canada",
+    "text": "Oregon is settled by Americans and Britons together. (Suggested)"
+   },
+   {
+    "id": "west",
+    "parent": "pod",
+    "year": 1830,
+    "title": "Americans move west anyway, into French lands"
+   },
+   {
+    "id": "sale",
+    "parent": "west",
+    "year": 1859,
+    "title": "Napoleon III sells Upper Louisiana"
+   },
+   {
+    "id": "slave",
+    "parent": "pod",
+    "year": 1848,
+    "title": "France frees Louisiane's slaves in 1848"
+   },
+   {
+    "id": "cw",
+    "parent": "slave",
+    "year": 1861,
+    "title": "The Confederacy is cut off from the Mississippi's mouth",
+    "text": "The Civil War is shorter. (Suggested)"
+   },
+   {
+    "id": "today",
+    "parent": "cw",
+    "year": 2026,
+    "title": "New Orleans is a French city on the euro"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1803,
+    "masthead": "Le Moniteur de la Louisiane",
+    "city": "La Nouvelle-Orléans",
+    "date": "Mars 1803",
+    "price": "Un escalin",
+    "headline": "L'Armée du Général Victor Est Arrivée",
+    "deck": "Ten thousand soldiers of the Republic come ashore; the First Consul declares Louisiana is not for sale",
+    "columns": [
+     {
+      "head": "Les Américains inquiets",
+      "text": "The American envoys in Paris, Mr. Livingston and Mr. Monroe, have been told that France will keep the colony and guarantee the free passage of the river for a fee."
+     }
+    ]
+   },
+   {
+    "t": 1859,
+    "masthead": "The New York Herald",
+    "city": "New York",
+    "date": "1859",
+    "price": "Two Cents",
+    "headline": "Upper Louisiana Bought for Fifty Millions",
+    "deck": "Napoleon III sells the Plains to pay for his Italian war; New Orleans stays French",
+    "columns": [
+     {
+      "head": "From Paris",
+      "text": "The Emperor's treasury needs gold for the campaign against Austria, and the Senate is expected to approve the treaty within the month."
+     },
+     {
+      "head": "In St. Louis",
+      "text": "Bells rang through the night in the largest English-speaking city still under the French flag."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "French Louisiana",
+    "years": "1803–",
+    "blurb": "The French tricolor, flown over New Orleans for another two centuries.",
+    "bands": {
+     "dir": "v",
+     "colors": [
+      "#002395",
+      "#ffffff",
+      "#ed2939"
+     ]
+    }
+   },
+   {
+    "name": "Louisiane today",
+    "years": "2026",
+    "blurb": "A regional flag with the pelican of New Orleans on the tricolor. (Suggested)",
+    "bands": {
+     "dir": "v",
+     "colors": [
+      "#002395",
+      "#ffffff",
+      "#ed2939"
+     ]
+    },
+    "emblem": "🕊"
+   }
+  ],
+  "lists": [
+   {
+    "title": "Louisiana in two timelines",
+    "columns": [
+     "",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1803",
+      "Napoleon keeps it",
+      "Sold for $15 million"
+     ],
+     [
+      "Slavery ends",
+      "**1848**, by French law",
+      "1865, after the Civil War"
+     ],
+     [
+      "The Plains",
+      "Bought from France in 1859 for $50 million (Suggested)",
+      "Part of the 1803 purchase"
+     ],
+     [
+      "New Orleans today",
+      "Capital of French Louisiane",
+      "Largest city in the State of Louisiana"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "title": "What if Napoleon Never Sold Louisiana?",
+  "hook": "In 1803 the United States doubled in size for about three cents an acre. But in the winter of 1802, a French army was waiting to sail for New Orleans, and only the ice in a Dutch harbor stopped it.",
+  "outro": "So the Louisiana Purchase becomes the Louisiana Purchases, plural, and New Orleans ends up on the euro. Which thread should I follow next: Napoleon himself escaping to New Orleans, or an American war to take the river?"
+ },
+ "threads": {
+  "main": {
+   "title": "French Louisiane",
+   "summary": "Victor's army holds New Orleans, the US allies with Britain, and France keeps Louisiana until Napoleon III sells the north in 1859.",
+   "outcome": "The US gets the Plains 56 years late, and Lower Louisiana and Arkansas stay French to this day."
+  },
+  "list": [
+   {
+    "id": "napoleon-in-new-orleans",
+    "from": "main",
+    "year": 1815,
+    "title": "Napoleon in New Orleans",
+    "question": "What if Napoleon escaped to Louisiana after Waterloo?",
+    "summary": "In July 1815 Napoleon really did consider fleeing to America from Rochefort. Here he slips past the British blockade on an American ship and sails to New Orleans, where the garrison and the Creoles declare for him.",
+    "beats": [
+     {
+      "t": 1815,
+      "title": "Napoleon lands at New Orleans",
+      "text": "Bonapartist generals who really went into exile in America join him."
+     },
+     {
+      "t": 1816,
+      "title": "The Empire of the Mississippi",
+      "text": "France disowns him, Britain blockades the river, and the US watches nervously."
+     },
+     {
+      "t": 1821,
+      "title": "Napoleon dies, and a republic follows"
+     },
+     {
+      "t": 1845,
+      "title": "The Republic of Louisiana joins the Union",
+      "text": "The same year as Texas."
+     }
+    ],
+    "outcome": "Napoleon's last empire lasts six years on the Mississippi, and Louisiana joins the US as a state in 1845.",
+    "changes": [
+     {
+      "t": 1815,
+      "regions": [
+       "orleans",
+       "arkansas",
+       "missouri",
+       "plains"
+      ],
+      "owner": "Napoleon's Louisiana"
+     },
+     {
+      "t": 1830,
+      "regions": [
+       "orleans",
+       "arkansas",
+       "missouri",
+       "plains"
+      ],
+      "owner": "Republic of Louisiana"
+     },
+     {
+      "t": 1848,
+      "regions": [
+       "orleans",
+       "arkansas",
+       "missouri",
+       "plains"
+      ],
+      "owner": "United States"
+     }
+    ],
+    "events": [
+     {
+      "t": 1815,
+      "title": "Napoleon lands at New Orleans",
+      "text": "He arrives in August on the brig that was meant to carry him to Philadelphia.",
+      "at": [
+       29.95,
+       -90.07
+      ]
+     },
+     {
+      "t": 1830,
+      "title": "The Republic of Louisiana",
+      "text": "After Napoleon's death in 1821, his generals set up a republic.",
+      "at": [
+       29.95,
+       -90.07
+      ]
+     },
+     {
+      "t": 1848,
+      "title": "Louisiana has been a US state for three years",
+      "at": [
+       29.95,
+       -90.07
+      ]
+     }
+    ],
+    "colors": {
+     "Napoleon's Louisiana": "#2b3f8f",
+     "Republic of Louisiana": "#6a7fd8"
+    }
+   },
+   {
+    "id": "mississippi-war",
+    "from": "main",
+    "year": 1812,
+    "title": "The Mississippi War",
+    "question": "What if the War of 1812 was fought against France instead?",
+    "summary": "Allied with Britain, the US invades French Louisiana while Napoleon is retreating from Moscow. Andrew Jackson takes New Orleans, the opposite of our Battle of New Orleans.",
+    "beats": [
+     {
+      "t": 1812,
+      "title": "The US declares war on France",
+      "text": "American armies cross the Mississippi at St. Louis."
+     },
+     {
+      "t": 1815,
+      "title": "Jackson takes New Orleans",
+      "text": "The French garrison surrenders in January."
+     }
+    ],
+    "outcome": "The same borders as our timeline by 1815, but with the US and Britain as allies instead of enemies.",
+    "changes": [
+     {
+      "t": 1812,
+      "regions": [
+       "missouri",
+       "plains"
+      ],
+      "owner": "United States"
+     },
+     {
+      "t": 1815,
+      "regions": [
+       "orleans",
+       "arkansas"
+      ],
+      "owner": "United States"
+     }
+    ],
+    "events": [
+     {
+      "t": 1812,
+      "title": "American armies cross the Mississippi",
+      "at": [
+       38.63,
+       -90.2
+      ]
+     },
+     {
+      "t": 1815,
+      "title": "Jackson takes New Orleans from the French",
+      "at": [
+       29.95,
+       -90.07
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

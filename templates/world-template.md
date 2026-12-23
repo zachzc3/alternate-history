@@ -9,6 +9,7 @@ Each scenario can have a `world.json` file next to its `README.md`. It adds thes
 | Butterfly effect | `butterfly` | A tree of knock-on effects from the point of divergence |
 | Artifacts | `artifacts` | Newspaper front pages, flags and lists (leaders, winners…) |
 | 🎬 Script | `script` + everything above | A narrated YouTube script with map cues, a 60-second Short, a teleprompter |
+| 🧵 Threads | `threads` | Branches off the alternate timeline, each with its own map (test page only for now) |
 
 Every part is optional. The Script tab works even without `world.json`: it builds a script from the scenario's timeline files.
 Look at `scenarios/us-victory-war-of-1812/world.json` for a complete example.
@@ -86,3 +87,28 @@ Flags are drawn from a description: `bands` (with `dir` `"h"` or `"v"`), `stripe
 ```
 
 The rest of the script is written for you from the other sections, with `[MAP]` and `[ON SCREEN]` cues.
+
+## threads
+
+Each thread changes one more thing and follows where it leads. On the Map tab you can switch between threads.
+
+```json
+"threads": {
+  "main": { "title": "The Fourteenth State", "summary": "What the other tabs show", "outcome": "Where it ends up" },
+  "list": [
+    { "id": "republic-of-quebec", "from": "main", "year": 1794, "title": "Republic of Quebec",
+      "question": "What if Canada left the Union during the French Revolution?",
+      "summary": "…", "outcome": "…",
+      "beats":   [ { "t": 1794, "title": "Quebec leaves the Union", "text": "…" } ],
+      "changes": [ { "t": 1794, "region": "quebec", "owner": "Republic of Quebec" } ],
+      "events":  [ { "t": 1794, "title": "Quebec leaves the Union", "at": [46.81, -71.21] } ],
+      "colors":  { "Republic of Quebec": "#5fb7a8" } }
+  ]
+}
+```
+
+- A thread keeps its parent's map changes and events from before `year`, then uses its own. Set `"keepParent": true` to keep the parent's later ones too.
+- `from` can be another thread's `id`, so threads can split again.
+- Election maps can give a thread its own `tallies`, like `{ "1916": "Wilson 266 · Hughes 210" }`.
+- To list a scenario on the American Threads page, add its folder name to `forks` in `data/american-threads.json`.
+

@@ -1,0 +1,860 @@
+{
+ "map": {
+  "title": "Who governs the South, 1868–1900",
+  "kind": "Statehouses",
+  "times": [
+   1868,
+   1870,
+   1872,
+   1874,
+   1876,
+   1878,
+   1880,
+   1884,
+   1888,
+   1892,
+   1896,
+   1900
+  ],
+  "mode": "states",
+  "view": {
+   "center": [
+    33.5,
+    -87
+   ],
+   "zoom": 4.6
+  },
+  "baseStyle": "muted",
+  "bases": [
+   {
+    "from": 0,
+    "file": "data/basemaps/world_1880.geojson",
+    "label": "state outlines"
+   }
+  ],
+  "regions": "data/us-states.geojson",
+  "regionBorder": "#0d111c",
+  "colors": {
+   "Reconstruction Republicans": "#5b8ee0",
+   "Redeemer Democrats": "#8d93a3",
+   "Readjusters and Fusion": "#5fbf8f",
+   "Under military rule": "#c9b27a"
+  },
+  "legend": [
+   "Reconstruction Republicans",
+   "Redeemer Democrats",
+   "Readjusters and Fusion"
+  ],
+  "tallies": {
+   "1868": {
+    "alt": "Republican 8 · Military rule 3",
+    "real": "Republican 8 · Military rule 3"
+   },
+   "1870": {
+    "alt": "Republican 8 · Democratic 3",
+    "real": "Republican 8 · Democratic 3"
+   },
+   "1872": {
+    "alt": "Republican 7 · Democratic 4",
+    "real": "Republican 7 · Democratic 4"
+   },
+   "1874": {
+    "alt": "Democratic 7 · Republican 4",
+    "real": "Democratic 7 · Republican 4"
+   },
+   "1876": {
+    "alt": "Democratic 7 · Republican 4",
+    "real": "Democratic 8 · Republican 3"
+   },
+   "1878": {
+    "alt": "Democratic 7 · Republican 4",
+    "real": "Democratic 11"
+   },
+   "1880": {
+    "alt": "Democratic 6 · Republican 4 · Fusion 1",
+    "real": "Democratic 10 · Fusion 1"
+   },
+   "1884": {
+    "alt": "Democratic 6 · Republican 4 · Fusion 1",
+    "real": "Democratic 11"
+   },
+   "1888": {
+    "alt": "Democratic 7 · Republican 4",
+    "real": "Democratic 11"
+   },
+   "1892": {
+    "alt": "Democratic 5 · Republican 4 · Fusion 2",
+    "real": "Democratic 11"
+   },
+   "1896": {
+    "alt": "Democratic 4 · Republican 4 · Fusion 3",
+    "real": "Democratic 10 · Fusion 1"
+   },
+   "1900": {
+    "alt": "Democratic 4 · Republican 4 · Fusion 3",
+    "real": "Democratic 11"
+   }
+  },
+  "changes": [
+   {
+    "t": 1868,
+    "view": "alt",
+    "regions": [
+     "Virginia",
+     "Mississippi",
+     "Texas"
+    ],
+    "owner": "Under military rule"
+   },
+   {
+    "t": 1868,
+    "view": "alt",
+    "regions": [
+     "North Carolina",
+     "South Carolina",
+     "Georgia",
+     "Florida",
+     "Alabama",
+     "Louisiana",
+     "Arkansas",
+     "Tennessee"
+    ],
+    "owner": "Reconstruction Republicans"
+   },
+   {
+    "t": 1870,
+    "view": "alt",
+    "regions": [
+     "Virginia",
+     "North Carolina",
+     "Tennessee"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1870,
+    "view": "alt",
+    "regions": [
+     "Mississippi",
+     "Texas"
+    ],
+    "owner": "Reconstruction Republicans"
+   },
+   {
+    "t": 1872,
+    "view": "alt",
+    "regions": [
+     "Georgia"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1874,
+    "view": "alt",
+    "regions": [
+     "Alabama",
+     "Texas",
+     "Arkansas"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1880,
+    "view": "alt",
+    "regions": [
+     "Virginia"
+    ],
+    "owner": "Readjusters and Fusion"
+   },
+   {
+    "t": 1888,
+    "view": "alt",
+    "regions": [
+     "Virginia"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1892,
+    "view": "alt",
+    "regions": [
+     "North Carolina",
+     "Alabama"
+    ],
+    "owner": "Readjusters and Fusion"
+   },
+   {
+    "t": 1896,
+    "view": "alt",
+    "regions": [
+     "Georgia"
+    ],
+    "owner": "Readjusters and Fusion"
+   },
+   {
+    "t": 1868,
+    "view": "real",
+    "regions": [
+     "Virginia",
+     "Mississippi",
+     "Texas"
+    ],
+    "owner": "Under military rule"
+   },
+   {
+    "t": 1868,
+    "view": "real",
+    "regions": [
+     "North Carolina",
+     "South Carolina",
+     "Georgia",
+     "Florida",
+     "Alabama",
+     "Louisiana",
+     "Arkansas",
+     "Tennessee"
+    ],
+    "owner": "Reconstruction Republicans"
+   },
+   {
+    "t": 1870,
+    "view": "real",
+    "regions": [
+     "Virginia",
+     "North Carolina",
+     "Tennessee"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1870,
+    "view": "real",
+    "regions": [
+     "Mississippi",
+     "Texas"
+    ],
+    "owner": "Reconstruction Republicans"
+   },
+   {
+    "t": 1872,
+    "view": "real",
+    "regions": [
+     "Georgia"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1874,
+    "view": "real",
+    "regions": [
+     "Alabama",
+     "Texas",
+     "Arkansas"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1876,
+    "view": "real",
+    "regions": [
+     "Mississippi"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1878,
+    "view": "real",
+    "regions": [
+     "South Carolina",
+     "Florida",
+     "Louisiana"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1880,
+    "view": "real",
+    "regions": [
+     "Virginia"
+    ],
+    "owner": "Readjusters and Fusion"
+   },
+   {
+    "t": 1884,
+    "view": "real",
+    "regions": [
+     "Virginia"
+    ],
+    "owner": "Redeemer Democrats"
+   },
+   {
+    "t": 1896,
+    "view": "real",
+    "regions": [
+     "North Carolina"
+    ],
+    "owner": "Readjusters and Fusion"
+   },
+   {
+    "t": 1900,
+    "view": "real",
+    "regions": [
+     "North Carolina"
+    ],
+    "owner": "Redeemer Democrats"
+   }
+  ],
+  "events": [
+   {
+    "t": 1868,
+    "title": "Reconstruction governments across the South",
+    "text": "Black men vote for the first time, and Republicans win most Southern statehouses.",
+    "at": [
+     34.0,
+     -81.03
+    ]
+   },
+   {
+    "t": 1874,
+    "title": "Redeemers take back Texas, Arkansas and Alabama",
+    "text": "As in our timeline, violence and fraud put Democrats back in power in half the South.",
+    "at": [
+     32.37,
+     -86.3
+    ]
+   },
+   {
+    "t": 1876,
+    "title": "Grant sends troops to Mississippi",
+    "text": "In September 1875, Governor Adelbert Ames asks for federal troops to stop the Red Shirts' campaign of terror. Here Grant sends them, and Republicans hold Mississippi.",
+    "at": [
+     32.3,
+     -90.18
+    ]
+   },
+   {
+    "t": 1878,
+    "title": "No deal in 1877, and the troops stay",
+    "text": "Hayes wins without a bargain, so soldiers stay in South Carolina, Louisiana and Florida.",
+    "at": [
+     29.95,
+     -90.07
+    ]
+   },
+   {
+    "t": 1880,
+    "title": "Virginia's Readjusters, as in our timeline",
+    "text": "A party of Black and white Virginians takes power, promising schools and lower debt payments.",
+    "at": [
+     37.54,
+     -77.43
+    ]
+   },
+   {
+    "t": 1884,
+    "title": "Blaine wins, thanks to the South",
+    "text": "With South Carolina, Louisiana, Mississippi and Florida voting Republican, James G. Blaine beats Grover Cleveland 212 to 189.",
+    "at": [
+     38.9,
+     -77.04
+    ]
+   },
+   {
+    "t": 1892,
+    "title": "The Federal Elections Act brings Fusion governments",
+    "text": "Passed in 1890 with federal election supervisors, it lets Populists and Republicans win Alabama and North Carolina together.",
+    "at": [
+     35.78,
+     -78.64
+    ]
+   },
+   {
+    "t": 1896,
+    "title": "Tom Watson's Georgia",
+    "text": "Populist-Republican Fusion takes Georgia. (Suggested)",
+    "at": [
+     33.75,
+     -84.39
+    ]
+   },
+   {
+    "t": 1900,
+    "title": "Four states still governed by the party of Reconstruction",
+    "text": "South Carolina, Mississippi, Louisiana and Florida have never been 'redeemed.' There is no Jim Crow there. (Suggested)",
+    "at": [
+     34.0,
+     -81.03
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1870,
+    "title": "Tennessee, Virginia and North Carolina are 'redeemed'"
+   },
+   {
+    "t": 1876,
+    "title": "The Mississippi Plan",
+    "text": "Grant refuses Ames's request for troops: 'The whole public are tired out with these annual autumnal outbreaks.' Democrats take Mississippi by terror."
+   },
+   {
+    "t": 1878,
+    "title": "The Compromise of 1877",
+    "text": "Hayes gets the presidency, and the last federal troops leave the South."
+   },
+   {
+    "t": 1880,
+    "title": "Virginia's Readjusters take power"
+   },
+   {
+    "t": 1896,
+    "title": "North Carolina's Fusion government",
+    "text": "It ends in 1898 with the Wilmington coup."
+   },
+   {
+    "t": 1900,
+    "title": "Jim Crow across the South",
+    "text": "New state constitutions strip Black men of the vote."
+   }
+  ],
+  "speed": 1500,
+  "note": "Shows which party controlled each former Confederate state's government. Some states were split between governor and legislature; this shows who held power."
+ },
+ "compare": {
+  "pod": 1875,
+  "podLabel": "Grant sends troops to Mississippi",
+  "rows": [
+   {
+    "t": 1868,
+    "same": true,
+    "text": "Under Reconstruction, Black men vote and Republicans govern most of the South."
+   },
+   {
+    "t": 1874,
+    "same": true,
+    "text": "The White League and other armed groups help Democrats take back Texas, Arkansas and Alabama."
+   },
+   {
+    "t": 1875,
+    "real": "Grant refuses Mississippi Governor Adelbert Ames's request for troops. The Red Shirts terrorize Black voters, and Democrats win.",
+    "alt": "Grant sends troops to Mississippi. The election is held under federal protection, and Republicans hold the state.",
+    "key": true
+   },
+   {
+    "t": 1877,
+    "real": "The Compromise of 1877 makes Hayes president, and the last troops leave the South.",
+    "alt": "Hayes wins without a deal, and the troops stay in South Carolina, Louisiana and Florida.",
+    "key": true
+   },
+   {
+    "t": 1884,
+    "real": "Grover Cleveland wins, 219–182.",
+    "alt": "With four Southern states voting Republican, James G. Blaine wins, 212–189."
+   },
+   {
+    "t": 1890,
+    "real": "The Lodge Federal Elections Bill passes the House and dies in a Senate filibuster. Mississippi writes a constitution to disenfranchise Black voters.",
+    "alt": "The Federal Elections Act passes. Federal supervisors watch Southern elections.",
+    "key": true
+   },
+   {
+    "t": 1898,
+    "real": "White supremacists overthrow Wilmington, North Carolina's elected government.",
+    "alt": "North Carolina's Fusion government is re-elected. (Suggested)"
+   },
+   {
+    "t": 1900,
+    "real": "Jim Crow laws and new constitutions take the vote from almost all Black Southerners.",
+    "alt": "South Carolina, Mississippi, Louisiana and Florida have never been redeemed, and Black Southerners still vote."
+   },
+   {
+    "t": 2026,
+    "real": "The civil rights movement wins the vote back in 1965, 75 years later.",
+    "alt": "The South never fully goes 'solid.' Its politics are biracial and competitive from the 1870s on. (Suggested)"
+   }
+  ]
+ },
+ "butterfly": {
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1875,
+    "title": "Troops protect Mississippi's election",
+    "big": true
+   },
+   {
+    "id": "nodeal",
+    "parent": "pod",
+    "year": 1877,
+    "title": "No Compromise of 1877"
+   },
+   {
+    "id": "troops",
+    "parent": "nodeal",
+    "year": 1878,
+    "title": "Federal troops stay in the Deep South"
+   },
+   {
+    "id": "blaine",
+    "parent": "troops",
+    "year": 1884,
+    "title": "Southern votes elect Blaine"
+   },
+   {
+    "id": "force",
+    "parent": "blaine",
+    "year": 1890,
+    "title": "The Federal Elections Act passes"
+   },
+   {
+    "id": "fusion",
+    "parent": "force",
+    "year": 1892,
+    "title": "Populists and Republicans govern together"
+   },
+   {
+    "id": "nojc",
+    "parent": "force",
+    "year": 1900,
+    "title": "No Jim Crow constitutions in four states"
+   },
+   {
+    "id": "migr",
+    "parent": "nojc",
+    "year": 1916,
+    "title": "A smaller Great Migration",
+    "text": "Fewer Black Southerners leave for Chicago and Detroit. (Suggested)"
+   },
+   {
+    "id": "solid",
+    "parent": "nojc",
+    "year": 1932,
+    "title": "No 'Solid South' for the Democrats",
+    "text": "FDR's New Deal coalition looks very different. (Suggested)"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1875,
+    "masthead": "The Weekly Mississippi Pilot",
+    "city": "Jackson, Mississippi",
+    "date": "September 1875",
+    "price": "Five Cents",
+    "headline": "The Troops Are Coming",
+    "deck": "President Grant answers Governor Ames; federal soldiers will guard the polls in every disturbed county",
+    "columns": [
+     {
+      "head": "From Washington",
+      "text": "The President has telegraphed the Governor that the Constitution and the laws will be enforced, and that the Army will see to it that every lawful voter may cast his ballot."
+     }
+    ]
+   },
+   {
+    "t": 1890,
+    "masthead": "The New-York Tribune",
+    "city": "New York",
+    "date": "1890",
+    "price": "Three Cents",
+    "headline": "Federal Elections Bill Passes the Senate",
+    "deck": "The filibuster breaks after weeks of debate; President Harrison will sign today",
+    "columns": [
+     {
+      "head": "What the law does",
+      "text": "Federal supervisors may be called to watch the registration and voting in any congressional district where a hundred citizens petition for them."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "The 38-star flag",
+    "years": "1877–1890",
+    "blurb": "The flag that flew over federal posts in Columbia, New Orleans and Tallahassee long after 1877.",
+    "stripes": {
+     "n": 13,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#3c3b6e",
+     "stars": 38
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "Presidents",
+    "columns": [
+     "Years",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1877–1881",
+      "Rutherford B. Hayes",
+      "Rutherford B. Hayes"
+     ],
+     [
+      "1881–1885",
+      "James Garfield / Chester Arthur",
+      "James Garfield / Chester Arthur"
+     ],
+     [
+      "1885–1889",
+      "**James G. Blaine**",
+      "Grover Cleveland"
+     ],
+     [
+      "1889–1893",
+      "Benjamin Harrison",
+      "Benjamin Harrison"
+     ],
+     [
+      "1893–1897",
+      "Grover Cleveland (225–197)",
+      "Grover Cleveland (277–145)"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "title": "What if Reconstruction Didn't End in 1877?",
+  "hook": "In September 1875, the governor of Mississippi begged President Grant for troops to protect Black voters. Grant said no, and Reconstruction began to collapse. What if he'd said yes?",
+  "outro": "So in this thread, four Southern states are never 'redeemed', and Jim Crow never comes to half the Deep South. Which thread next: Grant winning a third term in 1880, or the Force Bill failing after all?"
+ },
+ "threads": {
+  "main": {
+   "title": "Troops in Mississippi",
+   "summary": "Grant protects Mississippi's 1875 election, there is no Compromise of 1877, and the Federal Elections Act passes in 1890.",
+   "outcome": "Four Deep South states stay Republican through 1900, and Fusion governments win in Alabama, North Carolina and Georgia."
+  },
+  "list": [
+   {
+    "id": "grant-third-term",
+    "from": "main",
+    "year": 1880,
+    "title": "Grant's third term",
+    "question": "What if Grant won the 1880 nomination?",
+    "summary": "Grant really did lead for 35 ballots at the 1880 convention before Garfield won. Here his supporters, the 306 'Stalwarts', hold, and he wins the White House again.",
+    "beats": [
+     {
+      "t": 1880,
+      "title": "Grant is nominated on the 36th ballot",
+      "text": "In our timeline, that was Garfield."
+     },
+     {
+      "t": 1881,
+      "title": "President Grant again",
+      "text": "He sends troops to Alabama and Arkansas and a federal marshal to every Southern county seat."
+     },
+     {
+      "t": 1884,
+      "title": "Republicans win back Alabama, Arkansas and North Carolina"
+     }
+    ],
+    "outcome": "By 1888 Republicans govern seven of the eleven former Confederate states. (Suggested)",
+    "changes": [
+     {
+      "t": 1880,
+      "view": "alt",
+      "regions": [
+       "Virginia"
+      ],
+      "owner": "Readjusters and Fusion"
+     },
+     {
+      "t": 1880,
+      "view": "alt",
+      "regions": [
+       "North Carolina",
+       "Georgia",
+       "Alabama",
+       "Texas",
+       "Arkansas",
+       "Tennessee"
+      ],
+      "owner": "Redeemer Democrats"
+     },
+     {
+      "t": 1880,
+      "view": "alt",
+      "regions": [
+       "South Carolina",
+       "Florida",
+       "Mississippi",
+       "Louisiana"
+      ],
+      "owner": "Reconstruction Republicans"
+     },
+     {
+      "t": 1884,
+      "view": "alt",
+      "regions": [
+       "North Carolina",
+       "Alabama",
+       "Arkansas"
+      ],
+      "owner": "Reconstruction Republicans"
+     },
+     {
+      "t": 1888,
+      "view": "alt",
+      "regions": [
+       "Virginia"
+      ],
+      "owner": "Redeemer Democrats"
+     },
+     {
+      "t": 1888,
+      "view": "alt",
+      "regions": [
+       "Georgia"
+      ],
+      "owner": "Reconstruction Republicans"
+     }
+    ],
+    "tallies": {
+     "1880": "Democratic 6 · Republican 4 · Fusion 1",
+     "1884": "Republican 7 · Democratic 3 · Fusion 1",
+     "1888": "Republican 8 · Democratic 3",
+     "1892": "Republican 8 · Democratic 3",
+     "1896": "Republican 8 · Democratic 3",
+     "1900": "Republican 8 · Democratic 3"
+    },
+    "events": [
+     {
+      "t": 1880,
+      "title": "Grant wins a third term",
+      "at": [
+       41.88,
+       -87.63
+      ]
+     },
+     {
+      "t": 1884,
+      "title": "Federal marshals at every polling place",
+      "at": [
+       32.37,
+       -86.3
+      ]
+     },
+     {
+      "t": 1888,
+      "title": "Republicans take back Georgia",
+      "at": [
+       33.75,
+       -84.39
+      ]
+     }
+    ]
+   },
+   {
+    "id": "force-bill-fails",
+    "from": "main",
+    "year": 1890,
+    "title": "The Force Bill fails",
+    "question": "What if the Federal Elections Bill still died in the Senate?",
+    "summary": "Everything goes as in the main thread until 1890, when a Senate filibuster kills the bill, as it did in our timeline. Mississippi writes a new constitution to take away Black men's votes.",
+    "beats": [
+     {
+      "t": 1890,
+      "title": "The filibuster wins",
+      "text": "Southern Democrats and silver Republicans trade votes."
+     },
+     {
+      "t": 1892,
+      "title": "Mississippi falls to the Redeemers"
+     },
+     {
+      "t": 1896,
+      "title": "South Carolina and Louisiana follow"
+     }
+    ],
+    "outcome": "Reconstruction lasts twenty years longer than in our timeline, then ends the same way.",
+    "changes": [
+     {
+      "t": 1892,
+      "view": "alt",
+      "regions": [
+       "Virginia",
+       "Georgia",
+       "Mississippi",
+       "Texas",
+       "Arkansas",
+       "Tennessee"
+      ],
+      "owner": "Redeemer Democrats"
+     },
+     {
+      "t": 1892,
+      "view": "alt",
+      "regions": [
+       "North Carolina",
+       "Alabama"
+      ],
+      "owner": "Readjusters and Fusion"
+     },
+     {
+      "t": 1892,
+      "view": "alt",
+      "regions": [
+       "South Carolina",
+       "Florida",
+       "Louisiana"
+      ],
+      "owner": "Reconstruction Republicans"
+     },
+     {
+      "t": 1896,
+      "view": "alt",
+      "regions": [
+       "South Carolina",
+       "Alabama",
+       "Louisiana"
+      ],
+      "owner": "Redeemer Democrats"
+     },
+     {
+      "t": 1900,
+      "view": "alt",
+      "regions": [
+       "North Carolina",
+       "Florida"
+      ],
+      "owner": "Redeemer Democrats"
+     }
+    ],
+    "tallies": {
+     "1892": "Democratic 6 · Republican 3 · Fusion 2",
+     "1896": "Democratic 9 · Fusion 1 · Republican 1",
+     "1900": "Democratic 11"
+    },
+    "events": [
+     {
+      "t": 1892,
+      "title": "Mississippi's new constitution",
+      "text": "A poll tax and literacy test strip most Black men of the vote, as in our 1890.",
+      "at": [
+       32.3,
+       -90.18
+      ]
+     },
+     {
+      "t": 1900,
+      "title": "Florida, the last Reconstruction state, falls",
+      "at": [
+       30.44,
+       -84.28
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1078 @@
+{
+ "map": {
+  "title": "Presidential elections, 1912–1920",
+  "kind": "Elections",
+  "start": 1912,
+  "end": 1920,
+  "step": 4,
+  "mode": "states",
+  "view": {
+   "center": [
+    39,
+    -96
+   ],
+   "zoom": 3.4
+  },
+  "baseStyle": "muted",
+  "bases": [
+   {
+    "from": 0,
+    "file": "data/basemaps/world_1914.geojson",
+    "label": "state outlines"
+   }
+  ],
+  "regions": "data/us-states.geojson",
+  "regionBorder": "#0d111c",
+  "colors": {
+   "Roosevelt (Progressive)": "#4fae6f",
+   "Johnson (Progressive)": "#4fae6f",
+   "Wilson (D)": "#3f6fd1",
+   "Clark (D)": "#3f6fd1",
+   "Cox (D)": "#3f6fd1",
+   "McAdoo (D)": "#3f6fd1",
+   "Taft (R)": "#d0473b",
+   "Hughes (R)": "#d0473b",
+   "Harding (R)": "#d0473b",
+   "Root (R)": "#d0473b"
+  },
+  "tallies": {
+   "1912": {
+    "alt": "Roosevelt 281 · Wilson 238 · Taft 12",
+    "real": "Wilson 435 · Roosevelt 88 · Taft 8"
+   },
+   "1916": {
+    "alt": "Roosevelt 348 · Clark 175 · Root 8",
+    "real": "Wilson 277 · Hughes 254"
+   },
+   "1920": {
+    "alt": "Johnson 279 · McAdoo 252",
+    "real": "Harding 404 · Cox 127"
+   }
+  },
+  "changes": [
+   {
+    "t": 1912,
+    "view": "alt",
+    "regions": [
+     "California",
+     "Colorado",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Michigan",
+     "Minnesota",
+     "Nebraska",
+     "New Jersey",
+     "New York",
+     "North Dakota",
+     "Ohio",
+     "Oregon",
+     "Pennsylvania",
+     "South Dakota",
+     "Washington",
+     "Wisconsin"
+    ],
+    "owner": "Roosevelt (Progressive)"
+   },
+   {
+    "t": 1912,
+    "view": "alt",
+    "regions": [
+     "New Hampshire",
+     "Utah",
+     "Vermont"
+    ],
+    "owner": "Taft (R)"
+   },
+   {
+    "t": 1912,
+    "view": "alt",
+    "regions": [
+     "Alabama",
+     "Arizona",
+     "Arkansas",
+     "Connecticut",
+     "Delaware",
+     "Florida",
+     "Georgia",
+     "Kentucky",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Massachusetts",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nevada",
+     "New Mexico",
+     "North Carolina",
+     "Oklahoma",
+     "Rhode Island",
+     "South Carolina",
+     "Tennessee",
+     "Texas",
+     "Virginia",
+     "West Virginia",
+     "Wyoming"
+    ],
+    "owner": "Wilson (D)"
+   },
+   {
+    "t": 1916,
+    "view": "alt",
+    "regions": [
+     "Alabama",
+     "Arkansas",
+     "Florida",
+     "Georgia",
+     "Kentucky",
+     "Louisiana",
+     "Maryland",
+     "Mississippi",
+     "Missouri",
+     "North Carolina",
+     "Oklahoma",
+     "South Carolina",
+     "Tennessee",
+     "Texas",
+     "Virginia"
+    ],
+    "owner": "Clark (D)"
+   },
+   {
+    "t": 1916,
+    "view": "alt",
+    "regions": [
+     "Utah",
+     "Vermont"
+    ],
+    "owner": "Root (R)"
+   },
+   {
+    "t": 1916,
+    "view": "alt",
+    "regions": [
+     "Arizona",
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Maine",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Dakota",
+     "Ohio",
+     "Oregon",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Dakota",
+     "Washington",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Roosevelt (Progressive)"
+   },
+   {
+    "t": 1920,
+    "view": "alt",
+    "regions": [
+     "Alabama",
+     "Arizona",
+     "Arkansas",
+     "Florida",
+     "Georgia",
+     "Kentucky",
+     "Louisiana",
+     "Maryland",
+     "Massachusetts",
+     "Mississippi",
+     "Missouri",
+     "Nevada",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "Oklahoma",
+     "Rhode Island",
+     "South Carolina",
+     "Tennessee",
+     "Texas",
+     "Virginia"
+    ],
+    "owner": "McAdoo (D)"
+   },
+   {
+    "t": 1920,
+    "view": "alt",
+    "regions": [
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Maine",
+     "Michigan",
+     "Minnesota",
+     "Montana",
+     "Nebraska",
+     "New Hampshire",
+     "New Jersey",
+     "North Dakota",
+     "Ohio",
+     "Oregon",
+     "Pennsylvania",
+     "South Dakota",
+     "Utah",
+     "Vermont",
+     "Washington",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Johnson (Progressive)"
+   },
+   {
+    "t": 1912,
+    "view": "real",
+    "regions": [
+     "California",
+     "Michigan",
+     "Minnesota",
+     "Pennsylvania",
+     "South Dakota",
+     "Washington"
+    ],
+    "owner": "Roosevelt (Progressive)"
+   },
+   {
+    "t": 1912,
+    "view": "real",
+    "regions": [
+     "Utah",
+     "Vermont"
+    ],
+    "owner": "Taft (R)"
+   },
+   {
+    "t": 1912,
+    "view": "real",
+    "regions": [
+     "Alabama",
+     "Arizona",
+     "Arkansas",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Florida",
+     "Georgia",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Kentucky",
+     "Louisiana",
+     "Maine",
+     "Maryland",
+     "Massachusetts",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "Rhode Island",
+     "South Carolina",
+     "Tennessee",
+     "Texas",
+     "Virginia",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Wilson (D)"
+   },
+   {
+    "t": 1916,
+    "view": "real",
+    "regions": [
+     "Connecticut",
+     "Delaware",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Maine",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "New Jersey",
+     "New York",
+     "Oregon",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Dakota",
+     "Vermont",
+     "West Virginia",
+     "Wisconsin"
+    ],
+    "owner": "Hughes (R)"
+   },
+   {
+    "t": 1916,
+    "view": "real",
+    "regions": [
+     "Alabama",
+     "Arizona",
+     "Arkansas",
+     "California",
+     "Colorado",
+     "Florida",
+     "Georgia",
+     "Idaho",
+     "Kansas",
+     "Kentucky",
+     "Louisiana",
+     "Maryland",
+     "Mississippi",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Mexico",
+     "North Carolina",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "South Carolina",
+     "Tennessee",
+     "Texas",
+     "Utah",
+     "Virginia",
+     "Washington",
+     "Wyoming"
+    ],
+    "owner": "Wilson (D)"
+   },
+   {
+    "t": 1920,
+    "view": "real",
+    "regions": [
+     "Alabama",
+     "Arkansas",
+     "Florida",
+     "Georgia",
+     "Kentucky",
+     "Louisiana",
+     "Mississippi",
+     "North Carolina",
+     "South Carolina",
+     "Texas",
+     "Virginia"
+    ],
+    "owner": "Cox (D)"
+   },
+   {
+    "t": 1920,
+    "view": "real",
+    "regions": [
+     "Arizona",
+     "California",
+     "Colorado",
+     "Connecticut",
+     "Delaware",
+     "Idaho",
+     "Illinois",
+     "Indiana",
+     "Iowa",
+     "Kansas",
+     "Maine",
+     "Maryland",
+     "Massachusetts",
+     "Michigan",
+     "Minnesota",
+     "Missouri",
+     "Montana",
+     "Nebraska",
+     "Nevada",
+     "New Hampshire",
+     "New Jersey",
+     "New Mexico",
+     "New York",
+     "North Dakota",
+     "Ohio",
+     "Oklahoma",
+     "Oregon",
+     "Pennsylvania",
+     "Rhode Island",
+     "South Dakota",
+     "Tennessee",
+     "Utah",
+     "Vermont",
+     "Washington",
+     "West Virginia",
+     "Wisconsin",
+     "Wyoming"
+    ],
+    "owner": "Harding (R)"
+   }
+  ],
+  "events": [
+   {
+    "t": 1912,
+    "title": "Roosevelt wins as a Bull Moose",
+    "text": "Taft withdraws in September and tells his voters to stop Wilson, so most Republicans back Roosevelt. He carries New York, Pennsylvania, the Midwest and the West.",
+    "at": [
+     41.88,
+     -87.63
+    ]
+   },
+   {
+    "t": 1916,
+    "title": "A war president wins again",
+    "text": "Roosevelt took the US into the war after the Lusitania sank in 1915. Taft's old Republican Party is down to Vermont and Utah.",
+    "at": [
+     40.71,
+     -74.0
+    ]
+   },
+   {
+    "t": 1920,
+    "title": "Hiram Johnson keeps the Progressives in power",
+    "text": "Roosevelt died in January 1919, as in our timeline. His running mate from 1912 beats William McAdoo.",
+    "at": [
+     38.58,
+     -121.49
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1912,
+    "title": "Wilson wins a three-way race",
+    "text": "Roosevelt and Taft split the Republican vote. Wilson wins with 42% of the popular vote."
+   },
+   {
+    "t": 1916,
+    "title": "'He kept us out of war'",
+    "text": "Wilson narrowly beats Charles Evans Hughes, then takes the US into the war in 1917."
+   },
+   {
+    "t": 1920,
+    "title": "Harding's landslide",
+    "text": "'A return to normalcy.' The Progressive Party is long gone."
+   }
+  ],
+  "speed": 1800,
+  "note": "Electoral votes use the 1910 census apportionment (531 in all). In 1912, Roosevelt won 11 of California's 13 electors; in 1916, Wilson won one of West Virginia's 8."
+ },
+ "compare": {
+  "pod": 1912,
+  "podLabel": "Taft drops out and backs Roosevelt",
+  "rows": [
+   {
+    "t": 1912,
+    "same": true,
+    "text": "June: Taft's allies control the Republican convention. Roosevelt walks out and founds the Progressive, or 'Bull Moose', Party."
+   },
+   {
+    "t": 1912,
+    "real": "Taft stays in, the Republican vote splits, and Wilson wins 435 electoral votes.",
+    "alt": "Polls show a Wilson landslide, so in September Taft withdraws and tells Republicans to vote for Roosevelt. TR wins.",
+    "key": true
+   },
+   {
+    "t": 1913,
+    "real": "Wilson signs the Federal Reserve Act and the first income tax.",
+    "alt": "Roosevelt passes the Progressive platform: a federal minimum wage for women, workers' compensation and a national health service plan. (Suggested)"
+   },
+   {
+    "t": 1915,
+    "real": "The Lusitania sinks; Wilson protests but stays neutral.",
+    "alt": "The Lusitania sinks, and Roosevelt asks Congress to declare war on Germany.",
+    "key": true
+   },
+   {
+    "t": 1916,
+    "real": "Wilson is re-elected: 'He kept us out of war.'",
+    "alt": "Roosevelt is re-elected as a war president. The Republicans are a rump in Vermont and Utah."
+   },
+   {
+    "t": 1918,
+    "real": "The war ends in November with 116,000 Americans dead.",
+    "alt": "With American troops in France since 1916, the war ends in 1917. (Suggested)"
+   },
+   {
+    "t": 1919,
+    "same": true,
+    "text": "January 6: Theodore Roosevelt dies in his sleep at Sagamore Hill, aged 60."
+   },
+   {
+    "t": 1920,
+    "real": "Harding wins in a landslide, and the Progressive moment is over.",
+    "alt": "Hiram Johnson keeps the Progressives in the White House.",
+    "key": true
+   },
+   {
+    "t": 2026,
+    "real": "The Republicans and Democrats have held every presidency since 1853.",
+    "alt": "The Progressive Party is one of America's two big parties, and the Republicans are a footnote. (Suggested)"
+   }
+  ]
+ },
+ "butterfly": {
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1912,
+    "title": "Roosevelt wins the 1912 election",
+    "big": true
+   },
+   {
+    "id": "prog",
+    "parent": "pod",
+    "year": 1913,
+    "title": "The Progressive platform becomes law"
+   },
+   {
+    "id": "health",
+    "parent": "prog",
+    "year": 1916,
+    "title": "An early national health insurance plan",
+    "text": "(Suggested)"
+   },
+   {
+    "id": "war",
+    "parent": "pod",
+    "year": 1915,
+    "title": "The US enters the war two years early"
+   },
+   {
+    "id": "end",
+    "parent": "war",
+    "year": 1917,
+    "title": "The war ends a year sooner",
+    "text": "Perhaps before the Russian Revolution goes Bolshevik. (Suggested)"
+   },
+   {
+    "id": "gop",
+    "parent": "pod",
+    "year": 1916,
+    "title": "The Republican Party collapses"
+   },
+   {
+    "id": "parties",
+    "parent": "gop",
+    "year": 1920,
+    "title": "Progressives vs. Democrats becomes the new two-party system"
+   },
+   {
+    "id": "nowilson",
+    "parent": "pod",
+    "year": 1919,
+    "title": "No Wilson, no Fourteen Points",
+    "text": "Roosevelt's peace is harsher on Germany. (Suggested)"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1912,
+    "masthead": "The New York Times",
+    "city": "New York",
+    "date": "November 6, 1912",
+    "price": "One Cent",
+    "headline": "Roosevelt Elected; Bull Moose Sweeps West",
+    "deck": "Colonel carries Pennsylvania, Illinois and Ohio; Taft's withdrawal decided the race",
+    "columns": [
+     {
+      "head": "At Oyster Bay",
+      "text": "The Colonel received the returns at Sagamore Hill and told reporters he felt 'as strong as a bull moose.'"
+     },
+     {
+      "head": "Wilson concedes",
+      "text": "Governor Wilson of New Jersey wired his congratulations shortly after midnight."
+     }
+    ]
+   },
+   {
+    "t": 1915,
+    "masthead": "The New York Tribune",
+    "city": "New York",
+    "date": "May 1915",
+    "price": "One Cent",
+    "headline": "President Asks for War",
+    "deck": "After the Lusitania, Roosevelt goes before Congress: 'We cannot stand by while women and children are murdered on the high seas'",
+    "columns": [
+     {
+      "head": "In the House",
+      "text": "The war resolution is expected to pass by a wide margin. Mr. Bryan's Democrats are divided."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "The Bull Moose banner",
+    "years": "1912",
+    "blurb": "A campaign banner in Progressive red and white, with the moose. (Suggested)",
+    "field": "#b8312f",
+    "emblem": "🫎"
+   },
+   {
+    "name": "The 48-star flag",
+    "years": "1912–1959",
+    "blurb": "Arizona and New Mexico joined in 1912, so Roosevelt's flag has 48 stars.",
+    "stripes": {
+     "n": 13,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#3c3b6e",
+     "stars": 48
+    }
+   }
+  ],
+  "lists": [
+   {
+    "title": "Presidents",
+    "columns": [
+     "Years",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "1913–1917",
+      "**Theodore Roosevelt** (Progressive)",
+      "Woodrow Wilson (D)"
+     ],
+     [
+      "1917–1919",
+      "**Theodore Roosevelt**, dies January 1919",
+      "Woodrow Wilson (D)"
+     ],
+     [
+      "1919–1921",
+      "**Hiram Johnson** (Progressive)",
+      "Woodrow Wilson (D)"
+     ],
+     [
+      "1921–1925",
+      "**Hiram Johnson** (Progressive)",
+      "Warren G. Harding (R)"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "title": "What if Teddy Roosevelt Won in 1912?",
+  "hook": "In 1912 Theodore Roosevelt ran as a third-party candidate and beat the sitting Republican president. He still lost to Woodrow Wilson. But what if the Republicans had dropped out and backed him instead?",
+  "outro": "So the Bull Moose wins, America goes to war two years early, and the Republican Party fades away. Which thread next: Roosevelt shot dead in Milwaukee, or Roosevelt living long enough for a third term?"
+ },
+ "threads": {
+  "main": {
+   "title": "The Bull Moose Presidency",
+   "summary": "Taft drops out, Roosevelt wins, the US enters the war in 1915, and the Progressives replace the Republicans.",
+   "outcome": "Progressives and Democrats are America's two parties, and Hiram Johnson succeeds Roosevelt."
+  },
+  "list": [
+   {
+    "id": "shot-in-milwaukee",
+    "from": "main",
+    "year": 1912,
+    "title": "Shot in Milwaukee",
+    "question": "What if the bullet in Milwaukee had killed Roosevelt?",
+    "summary": "On October 14, 1912, John Schrank shot Roosevelt outside a Milwaukee hotel. A folded 50-page speech and a glasses case stopped the bullet. In this thread they don't.",
+    "beats": [
+     {
+      "t": 1912,
+      "title": "Roosevelt dies in Milwaukee",
+      "text": "Hiram Johnson leads the Progressive ticket, and Wilson wins easily."
+     },
+     {
+      "t": 1916,
+      "title": "A three-way race again",
+      "text": "The martyred Bull Moose's party wins the Pacific coast and the northern Plains."
+     },
+     {
+      "t": 1920,
+      "title": "The Progressives hold on as a regional party"
+     }
+    ],
+    "outcome": "Wilson and Harding win as in our timeline, but a Progressive Party survives in the West, like Canada's prairie parties. (Suggested)",
+    "changes": [
+     {
+      "t": 1912,
+      "view": "alt",
+      "regions": [
+       "California",
+       "Michigan",
+       "Minnesota",
+       "Oregon",
+       "Pennsylvania",
+       "South Dakota",
+       "Washington"
+      ],
+      "owner": "Johnson (Progressive)"
+     },
+     {
+      "t": 1912,
+      "view": "alt",
+      "regions": [
+       "Utah",
+       "Vermont"
+      ],
+      "owner": "Taft (R)"
+     },
+     {
+      "t": 1912,
+      "view": "alt",
+      "regions": [
+       "Alabama",
+       "Arizona",
+       "Arkansas",
+       "Colorado",
+       "Connecticut",
+       "Delaware",
+       "Florida",
+       "Georgia",
+       "Idaho",
+       "Illinois",
+       "Indiana",
+       "Iowa",
+       "Kansas",
+       "Kentucky",
+       "Louisiana",
+       "Maine",
+       "Maryland",
+       "Massachusetts",
+       "Mississippi",
+       "Missouri",
+       "Montana",
+       "Nebraska",
+       "Nevada",
+       "New Hampshire",
+       "New Jersey",
+       "New Mexico",
+       "New York",
+       "North Carolina",
+       "North Dakota",
+       "Ohio",
+       "Oklahoma",
+       "Rhode Island",
+       "South Carolina",
+       "Tennessee",
+       "Texas",
+       "Virginia",
+       "West Virginia",
+       "Wisconsin",
+       "Wyoming"
+      ],
+      "owner": "Wilson (D)"
+     },
+     {
+      "t": 1916,
+      "view": "alt",
+      "regions": [
+       "California",
+       "Idaho",
+       "Minnesota",
+       "Montana",
+       "North Dakota",
+       "Oregon",
+       "South Dakota",
+       "Washington"
+      ],
+      "owner": "Johnson (Progressive)"
+     },
+     {
+      "t": 1916,
+      "view": "alt",
+      "regions": [
+       "Connecticut",
+       "Delaware",
+       "Illinois",
+       "Iowa",
+       "Maine",
+       "Massachusetts",
+       "Michigan",
+       "New Jersey",
+       "New York",
+       "Pennsylvania",
+       "Rhode Island",
+       "Vermont",
+       "Wisconsin"
+      ],
+      "owner": "Hughes (R)"
+     },
+     {
+      "t": 1916,
+      "view": "alt",
+      "regions": [
+       "Alabama",
+       "Arizona",
+       "Arkansas",
+       "Colorado",
+       "Florida",
+       "Georgia",
+       "Indiana",
+       "Kansas",
+       "Kentucky",
+       "Louisiana",
+       "Maryland",
+       "Mississippi",
+       "Missouri",
+       "Nebraska",
+       "Nevada",
+       "New Hampshire",
+       "New Mexico",
+       "North Carolina",
+       "Ohio",
+       "Oklahoma",
+       "South Carolina",
+       "Tennessee",
+       "Texas",
+       "Utah",
+       "Virginia",
+       "West Virginia",
+       "Wyoming"
+      ],
+      "owner": "Wilson (D)"
+     },
+     {
+      "t": 1920,
+      "view": "alt",
+      "regions": [
+       "California",
+       "Idaho",
+       "Minnesota",
+       "Montana",
+       "North Dakota",
+       "Oregon",
+       "South Dakota",
+       "Washington",
+       "Wisconsin"
+      ],
+      "owner": "Johnson (Progressive)"
+     },
+     {
+      "t": 1920,
+      "view": "alt",
+      "regions": [
+       "Alabama",
+       "Arkansas",
+       "Florida",
+       "Georgia",
+       "Kentucky",
+       "Louisiana",
+       "Mississippi",
+       "North Carolina",
+       "South Carolina",
+       "Texas",
+       "Virginia"
+      ],
+      "owner": "Cox (D)"
+     },
+     {
+      "t": 1920,
+      "view": "alt",
+      "regions": [
+       "Arizona",
+       "Colorado",
+       "Connecticut",
+       "Delaware",
+       "Illinois",
+       "Indiana",
+       "Iowa",
+       "Kansas",
+       "Maine",
+       "Maryland",
+       "Massachusetts",
+       "Michigan",
+       "Missouri",
+       "Nebraska",
+       "Nevada",
+       "New Hampshire",
+       "New Jersey",
+       "New Mexico",
+       "New York",
+       "Ohio",
+       "Oklahoma",
+       "Pennsylvania",
+       "Rhode Island",
+       "Tennessee",
+       "Utah",
+       "Vermont",
+       "West Virginia",
+       "Wyoming"
+      ],
+      "owner": "Harding (R)"
+     }
+    ],
+    "tallies": {
+     "1912": "Wilson 428 · Johnson 95 · Taft 8",
+     "1916": "Wilson 266 · Hughes 210 · Johnson 55",
+     "1920": "Harding 336 · Cox 127 · Johnson 68"
+    },
+    "events": [
+     {
+      "t": 1912,
+      "title": "Roosevelt is killed in Milwaukee",
+      "text": "Johnson finishes the campaign; the Progressives win seven states on sympathy.",
+      "at": [
+       43.04,
+       -87.91
+      ]
+     },
+     {
+      "t": 1916,
+      "title": "Wilson holds on in a three-way race",
+      "at": [
+       38.9,
+       -77.04
+      ]
+     },
+     {
+      "t": 1920,
+      "title": "Harding wins, but Johnson carries nine Western states",
+      "at": [
+       38.58,
+       -121.49
+      ]
+     }
+    ]
+   },
+   {
+    "id": "third-term",
+    "from": "main",
+    "year": 1919,
+    "title": "Roosevelt's third term",
+    "question": "What if Roosevelt survived his illness in January 1919?",
+    "summary": "Roosevelt died in his sleep of a blood clot on January 6, 1919. Here he recovers, runs again in 1920, and breaks the two-term tradition 20 years before Franklin Roosevelt.",
+    "beats": [
+     {
+      "t": 1919,
+      "title": "Roosevelt recovers",
+      "text": "He leads the American delegation at the peace conference."
+     },
+     {
+      "t": 1920,
+      "title": "A third term",
+      "text": "He beats McAdoo in a landslide."
+     }
+    ],
+    "outcome": "The two-term tradition breaks in 1920, and Roosevelt serves until 1925. (Suggested)",
+    "changes": [
+     {
+      "t": 1920,
+      "view": "alt",
+      "regions": [
+       "Alabama",
+       "Arkansas",
+       "Florida",
+       "Georgia",
+       "Kentucky",
+       "Louisiana",
+       "Mississippi",
+       "North Carolina",
+       "Oklahoma",
+       "South Carolina",
+       "Tennessee",
+       "Texas",
+       "Virginia"
+      ],
+      "owner": "McAdoo (D)"
+     },
+     {
+      "t": 1920,
+      "view": "alt",
+      "regions": [
+       "Arizona",
+       "California",
+       "Colorado",
+       "Connecticut",
+       "Delaware",
+       "Idaho",
+       "Illinois",
+       "Indiana",
+       "Iowa",
+       "Kansas",
+       "Maine",
+       "Maryland",
+       "Massachusetts",
+       "Michigan",
+       "Minnesota",
+       "Missouri",
+       "Montana",
+       "Nebraska",
+       "Nevada",
+       "New Hampshire",
+       "New Jersey",
+       "New Mexico",
+       "New York",
+       "North Dakota",
+       "Ohio",
+       "Oregon",
+       "Pennsylvania",
+       "Rhode Island",
+       "South Dakota",
+       "Utah",
+       "Vermont",
+       "Washington",
+       "West Virginia",
+       "Wisconsin",
+       "Wyoming"
+      ],
+      "owner": "Roosevelt (Progressive)"
+     }
+    ],
+    "tallies": {
+     "1920": "Roosevelt 382 · McAdoo 149"
+    },
+    "events": [
+     {
+      "t": 1920,
+      "title": "Roosevelt wins a third term",
+      "at": [
+       40.87,
+       -73.53
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

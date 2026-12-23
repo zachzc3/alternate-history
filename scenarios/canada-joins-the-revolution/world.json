@@ -1,0 +1,659 @@
+{
+ "map": {
+  "title": "Canada and the Revolution, 1774–1880",
+  "kind": "Borders",
+  "times": [
+   1774,
+   1775,
+   1776,
+   1778,
+   1783,
+   1791,
+   1794,
+   1800,
+   1812,
+   1815,
+   1821,
+   1840,
+   1867,
+   1871,
+   1880
+  ],
+  "view": {
+   "center": [
+    47.5,
+    -74
+   ],
+   "zoom": 3.6
+  },
+  "bases": [
+   {
+    "from": 1774,
+    "file": "data/basemaps/world_1783.geojson",
+    "label": "real borders of 1783"
+   },
+   {
+    "from": 1815,
+    "file": "data/basemaps/world_1815.geojson",
+    "label": "real borders of 1815"
+   },
+   {
+    "from": 1880,
+    "file": "data/basemaps/world_1880.geojson",
+    "label": "real borders of 1880"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "France": "British Empire",
+   "Quebec": "British Empire",
+   "UK": "British Empire",
+   "United Kingdom": "British Empire",
+   "Rupert's Land": "British Empire",
+   "Canada": "British Empire",
+   "United Kingdom of Great Britain and Ireland": "British Empire",
+   "United States of America": "United States",
+   "Spain": "Spain",
+   "Viceroyalty of New Spain": "Spain",
+   "Mexico": "Mexico"
+  },
+  "colors": {
+   "United States": "#5b8ee0",
+   "British Empire": "#c8463d",
+   "Free Canada (with Congress)": "#7ea8ec",
+   "Canada (US state)": "#5b8ee0",
+   "Ontario (US state)": "#5b8ee0",
+   "US-occupied Quebec": "#9bb8e8",
+   "Spain": "#d9a441",
+   "Mexico": "#5fa86a",
+   "Russian Empire": "#8a7fb8",
+   "Denmark-Norway": "#c9b27a"
+  },
+  "changes": [
+   {
+    "t": 1775,
+    "until": 1776,
+    "region": "quebec",
+    "owner": "US-occupied Quebec"
+   },
+   {
+    "t": 1776,
+    "regions": [
+     "quebec",
+     "upper-canada"
+    ],
+    "owner": "Free Canada (with Congress)"
+   },
+   {
+    "t": 1783,
+    "regions": [
+     "quebec",
+     "upper-canada"
+    ],
+    "owner": "Canada (US state)"
+   },
+   {
+    "t": 1821,
+    "region": "upper-canada",
+    "owner": "Ontario (US state)"
+   }
+  ],
+  "events": [
+   {
+    "t": 1775,
+    "title": "Montreal falls and Quebec City is stormed",
+    "text": "General Richard Montgomery takes Montreal on November 13. On New Year's Eve, in a blizzard, his column breaks into Quebec's Lower Town.",
+    "at": [
+     46.81,
+     -71.21
+    ]
+   },
+   {
+    "t": 1776,
+    "title": "Quebec surrenders, and Canada sends delegates to Congress",
+    "text": "Governor Guy Carleton surrenders on January 3. When the British relief fleet arrives in May, the guns of Quebec turn it back to Halifax.",
+    "at": [
+     46.81,
+     -71.21
+    ]
+   },
+   {
+    "t": 1778,
+    "title": "No Saratoga, but France joins anyway",
+    "text": "With no British army in Canada, Burgoyne never marches south. The fall of Quebec convinces France to sign an alliance a year early, in 1777.",
+    "at": [
+     48.86,
+     2.35
+    ]
+   },
+   {
+    "t": 1783,
+    "title": "Canada becomes the fourteenth state",
+    "text": "The Treaty of Paris hands the St. Lawrence and the Great Lakes to the United States. Britain keeps Nova Scotia, Newfoundland and the Hudson's Bay lands.",
+    "at": [
+     48.86,
+     2.35
+    ]
+   },
+   {
+    "t": 1791,
+    "title": "A French-speaking state ratifies the Constitution",
+    "text": "Canada ratifies after Congress guarantees its French civil law and the Catholic Church's rights, the same promises Britain made in the Quebec Act.",
+    "at": [
+     45.5,
+     -73.57
+    ]
+   },
+   {
+    "t": 1812,
+    "title": "The War of 1812 has no Canadian front",
+    "text": "The fighting is at sea and on the Nova Scotia border. Neither side gains ground.",
+    "at": [
+     45.27,
+     -66.06
+    ]
+   },
+   {
+    "t": 1821,
+    "title": "The English-speaking west becomes Ontario",
+    "text": "Just as Maine split from Massachusetts in 1820, the Great Lakes country leaves Canada and becomes the State of Ontario.",
+    "at": [
+     43.65,
+     -79.38
+    ]
+   },
+   {
+    "t": 1867,
+    "title": "Britain's last colonies form the Dominion of Nova Scotia",
+    "text": "Nova Scotia, New Brunswick, Prince Edward Island and the Hudson's Bay lands unite under the Crown. (Suggested)",
+    "at": [
+     44.65,
+     -63.57
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1775,
+    "title": "The attack on Quebec fails",
+    "text": "Montgomery is killed in the first volley and Benedict Arnold is wounded. The Americans hold Montreal until spring."
+   },
+   {
+    "t": 1776,
+    "title": "The Americans retreat from Canada",
+    "text": "A British fleet relieves Quebec in May, and the Continental Army falls back to Lake Champlain."
+   },
+   {
+    "t": 1783,
+    "title": "Canada stays British",
+    "text": "Some 40,000 Loyalists flee north to Nova Scotia and Quebec."
+   },
+   {
+    "t": 1791,
+    "title": "Britain creates Upper and Lower Canada",
+    "text": "The Constitutional Act splits Quebec into a French and an English province."
+   },
+   {
+    "t": 1812,
+    "title": "American invasions of Canada fail",
+    "text": "Detroit falls to the British; Toronto, then called York, is burned by the Americans."
+   },
+   {
+    "t": 1867,
+    "title": "Confederation",
+    "text": "Ontario, Quebec, Nova Scotia and New Brunswick form the Dominion of Canada."
+   }
+  ],
+  "speed": 1300,
+  "note": "Regions are drawn by hand from the 1815 map and are approximate."
+ },
+ "compare": {
+  "pod": 1775,
+  "podLabel": "The New Year's Eve attack on Quebec City succeeds",
+  "rows": [
+   {
+    "t": 1774,
+    "same": true,
+    "text": "The Quebec Act protects French civil law and the Catholic Church in Canada. The Thirteen Colonies call it one of the Intolerable Acts."
+   },
+   {
+    "t": 1775,
+    "same": true,
+    "text": "November 13: General Richard Montgomery takes Montreal."
+   },
+   {
+    "t": 1775,
+    "real": "December 31: the attack on Quebec City fails in a blizzard. Montgomery is killed and Benedict Arnold is wounded.",
+    "alt": "December 31: Montgomery survives the first volley, and his column breaks into the Lower Town. Governor Carleton surrenders on January 3.",
+    "key": true
+   },
+   {
+    "t": 1776,
+    "real": "A British fleet relieves Quebec in May, and the Americans retreat from Canada.",
+    "alt": "The British fleet finds Quebec's guns in American hands and turns back to Halifax. Canada sends delegates to Congress.",
+    "key": true
+   },
+   {
+    "t": 1777,
+    "real": "Burgoyne invades from Canada and surrenders at Saratoga. France joins the war in 1778.",
+    "alt": "With no British army in Canada there is no Saratoga, but the fall of Quebec brings France in a year early."
+   },
+   {
+    "t": 1783,
+    "real": "Canada stays British, and about 40,000 Loyalists flee north.",
+    "alt": "The Treaty of Paris makes Canada the fourteenth state. The Loyalists go to Nova Scotia, Bermuda and Britain.",
+    "key": true
+   },
+   {
+    "t": 1791,
+    "real": "Britain splits Quebec into Upper and Lower Canada.",
+    "alt": "Canada, French-speaking and Catholic, ratifies the Constitution with its civil law guaranteed."
+   },
+   {
+    "t": 1812,
+    "real": "American invasions of Canada fail, and York (Toronto) is burned.",
+    "alt": "The war is fought at sea and on the Nova Scotia border, and ends where it began."
+   },
+   {
+    "t": 1821,
+    "real": "Upper Canada fills with English-speaking settlers under the Crown.",
+    "alt": "The Great Lakes country splits off as the State of Ontario."
+   },
+   {
+    "t": 1867,
+    "real": "Confederation creates the Dominion of Canada.",
+    "alt": "Britain's remaining colonies unite as the Dominion of Nova Scotia. (Suggested)",
+    "key": true
+   },
+   {
+    "t": 2026,
+    "real": "Canada is a country of about 41 million, officially bilingual, with Ottawa as its capital.",
+    "alt": "There is no country called Canada. Montreal is the largest French-speaking city in the United States, and Quebec City a state capital."
+   }
+  ]
+ },
+ "butterfly": {
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1775,
+    "title": "Quebec City falls on New Year's Eve",
+    "big": true
+   },
+   {
+    "id": "state",
+    "parent": "pod",
+    "year": 1783,
+    "title": "Canada becomes the fourteenth state"
+   },
+   {
+    "id": "french",
+    "parent": "state",
+    "year": 1791,
+    "title": "A French-speaking, Catholic state inside the Union",
+    "text": "Anti-Catholic politics never get as strong a grip on national parties."
+   },
+   {
+    "id": "louis",
+    "parent": "french",
+    "year": 1803,
+    "title": "Napoleon trusts the Americans more, and the Louisiana sale goes smoothly"
+   },
+   {
+    "id": "lakes",
+    "parent": "state",
+    "year": 1800,
+    "title": "All five Great Lakes are American",
+    "text": "The Erie Canal still gets built, but Montreal competes with New York as the gateway to the West."
+   },
+   {
+    "id": "mont",
+    "parent": "lakes",
+    "year": 1850,
+    "title": "Montreal becomes one of America's great cities"
+   },
+   {
+    "id": "noinv",
+    "parent": "pod",
+    "year": 1777,
+    "title": "No Burgoyne, no Saratoga",
+    "text": "France joins a year early, after Quebec."
+   },
+   {
+    "id": "loyal",
+    "parent": "pod",
+    "year": 1783,
+    "title": "The Loyalists go to Nova Scotia and the Caribbean",
+    "text": "No Upper Canada, no Toronto under the Crown."
+   },
+   {
+    "id": "dom",
+    "parent": "loyal",
+    "year": 1867,
+    "title": "A small Dominion of Nova Scotia instead of Canada"
+   },
+   {
+    "id": "slave",
+    "parent": "state",
+    "year": 1821,
+    "title": "Ontario enters as a free state, tipping the Senate north",
+    "text": "The fight over slavery in the West starts with the free states ahead. (Suggested)"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1776,
+    "masthead": "The Pennsylvania Evening Post",
+    "city": "Philadelphia",
+    "date": "January 1776",
+    "price": "Two Coppers",
+    "headline": "Quebec Is Ours!",
+    "deck": "General Montgomery storms the Lower Town in a snowstorm; Governor Carleton yields the citadel",
+    "columns": [
+     {
+      "head": "From the camp before Quebec",
+      "text": "Our brave army, having endured a march through the wilderness of Maine and the cold of a Canadian winter, carried the barricades of the Lower Town on the last night of the year."
+     },
+     {
+      "head": "Congress receives the news",
+      "text": "The Delegates have resolved that the Province of Quebec be invited to send members to this Congress, as one of the United Colonies."
+     }
+    ]
+   },
+   {
+    "t": 1821,
+    "masthead": "La Gazette de Montréal",
+    "city": "Montréal, État du Canada",
+    "date": "1821",
+    "price": "Deux sous",
+    "headline": "L'Ontario devient un État",
+    "deck": "Congress admits the western counties as a new state; Canada keeps the St. Lawrence",
+    "columns": [
+     {
+      "head": "Une séparation à l'amiable",
+      "text": "The English-speaking settlers of the Great Lakes, now more numerous than the old French parishes of the west, have their own state, as Maine did last year."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "The fourteen-star flag",
+    "years": "1783–1795",
+    "blurb": "Fourteen stripes and fourteen stars, one for Canada.",
+    "stripes": {
+     "n": 14,
+     "colors": [
+      "#b22234",
+      "#ffffff"
+     ]
+    },
+    "canton": {
+     "color": "#3c3b6e",
+     "stars": 14
+    }
+   },
+   {
+    "name": "State of Canada",
+    "years": "1783",
+    "blurb": "The French-speaking state's flag, with the fleur-de-lis of New France and the blue of the Union. (Suggested)",
+    "bands": {
+     "dir": "v",
+     "colors": [
+      "#2a4e9b",
+      "#ffffff",
+      "#2a4e9b"
+     ]
+    },
+    "emblem": "⚜"
+   }
+  ],
+  "lists": [
+   {
+    "title": "Canada today, in two timelines",
+    "columns": [
+     "",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "Country",
+      "Part of the **United States**",
+      "Independent **Canada**"
+     ],
+     [
+      "Montreal",
+      "Largest French-speaking city in the US",
+      "Largest city in Quebec"
+     ],
+     [
+      "Toronto",
+      "A city in the State of Ontario",
+      "Canada's largest city"
+     ],
+     [
+      "Great Lakes",
+      "All American",
+      "Shared with Canada"
+     ],
+     [
+      "British North America",
+      "Dominion of Nova Scotia (Suggested)",
+      "All of Canada until 1867"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "title": "What if Canada Joined the American Revolution?",
+  "hook": "On the last night of 1775, in a blizzard, about 900 Americans tried to storm the walls of Quebec City. In our timeline it was a slaughter. But what if they'd won?",
+  "outro": "So that's how Canada becomes the fourteenth state, and how the Great Lakes end up entirely American. Which thread would you follow next: a Republic of Quebec, or a British New Ireland in Maine?"
+ },
+ "threads": {
+  "main": {
+   "title": "The Fourteenth State",
+   "summary": "Quebec falls, Canada joins Congress, and the Treaty of Paris makes it the fourteenth state. Ontario splits off in 1821.",
+   "outcome": "The United States runs from the Gulf to Hudson Bay, with a French-speaking State of Canada on the St. Lawrence and no Canadian country."
+  },
+  "list": [
+   {
+    "id": "republic-of-quebec",
+    "from": "main",
+    "year": 1794,
+    "title": "Republic of Quebec",
+    "question": "What if Canada left the Union during the French Revolution?",
+    "summary": "French agents promise help, and Quebec's assembly votes to leave over a federal push for English-only courts. With the Whiskey Rebellion on his hands, Washington lets it go.",
+    "beats": [
+     {
+      "t": 1793,
+      "title": "Citizen Genêt comes to Quebec",
+      "text": "France's envoy promises ships and guns."
+     },
+     {
+      "t": 1794,
+      "title": "Quebec leaves the Union",
+      "text": "The western counties stay and become the State of Ontario in 1796."
+     },
+     {
+      "t": 1803,
+      "title": "Napoleon guarantees Quebec",
+      "text": "The Louisiana sale includes a promise to respect the new republic."
+     },
+     {
+      "t": 1812,
+      "title": "Quebec stays neutral",
+      "text": "Its ports trade with both sides."
+     }
+    ],
+    "outcome": "A French-speaking republic on the St. Lawrence, about 9 million people, bordered by the United States on three sides.",
+    "changes": [
+     {
+      "t": 1794,
+      "region": "quebec",
+      "owner": "Republic of Quebec"
+     },
+     {
+      "t": 1794,
+      "region": "upper-canada",
+      "owner": "Ontario (US state)"
+     }
+    ],
+    "events": [
+     {
+      "t": 1794,
+      "title": "Quebec leaves the Union",
+      "text": "The assembly in Quebec City votes for independence, and France recognizes the new republic within a month.",
+      "at": [
+       46.81,
+       -71.21
+      ]
+     },
+     {
+      "t": 1812,
+      "title": "Neutral Quebec trades with both sides",
+      "at": [
+       46.81,
+       -71.21
+      ]
+     }
+    ],
+    "colors": {
+     "Republic of Quebec": "#5fb7a8"
+    }
+   },
+   {
+    "id": "quebec-rejoins",
+    "from": "republic-of-quebec",
+    "year": 1871,
+    "title": "Quebec rejoins",
+    "question": "What if France's defeat in 1870 left Quebec on its own?",
+    "summary": "When Prussia crushes Napoleon III, Quebec loses its protector. After a referendum it rejoins the Union as the State of Canada.",
+    "beats": [
+     {
+      "t": 1870,
+      "title": "France falls to Prussia"
+     },
+     {
+      "t": 1871,
+      "title": "Quebec votes to rejoin",
+      "text": "It keeps its civil law and official French."
+     }
+    ],
+    "outcome": "The same map as the main thread, but with a state that spent 77 years as its own country.",
+    "changes": [
+     {
+      "t": 1871,
+      "region": "quebec",
+      "owner": "Canada (US state)"
+     }
+    ],
+    "events": [
+     {
+      "t": 1871,
+      "title": "Quebec rejoins the United States",
+      "at": [
+       46.81,
+       -71.21
+      ]
+     }
+    ]
+   },
+   {
+    "id": "new-ireland",
+    "from": "main",
+    "year": 1779,
+    "title": "New Ireland",
+    "question": "What if Britain kept eastern Maine for the Loyalists?",
+    "summary": "In 1779 the British fort Castine on Penobscot Bay and plan a Loyalist colony called New Ireland. In this thread they keep it in 1783, and it grows into a British dominion.",
+    "beats": [
+     {
+      "t": 1779,
+      "title": "The British take Penobscot Bay",
+      "text": "This really happened; the Americans' attempt to retake it was a disaster."
+     },
+     {
+      "t": 1783,
+      "title": "Britain keeps New Ireland",
+      "text": "Loyalists who would have gone to Canada settle between the Penobscot and the St. Croix."
+     },
+     {
+      "t": 1867,
+      "title": "The Dominion of Acadia",
+      "text": "New Ireland, Nova Scotia and New Brunswick unite under the Crown."
+     }
+    ],
+    "outcome": "A small British dominion called Acadia runs from Penobscot Bay to Newfoundland, and Maine is half its real size.",
+    "changes": [
+     {
+      "t": 1779,
+      "region": "new-ireland",
+      "owner": "British Empire"
+     },
+     {
+      "t": 1783,
+      "regions": [
+       "quebec",
+       "upper-canada"
+      ],
+      "owner": "Canada (US state)"
+     },
+     {
+      "t": 1821,
+      "region": "upper-canada",
+      "owner": "Ontario (US state)"
+     },
+     {
+      "t": 1867,
+      "regions": [
+       "new-ireland",
+       "maritimes"
+      ],
+      "owner": "Dominion of Acadia"
+     }
+    ],
+    "events": [
+     {
+      "t": 1779,
+      "title": "Britain takes Penobscot Bay",
+      "at": [
+       44.39,
+       -68.8
+      ]
+     },
+     {
+      "t": 1783,
+      "title": "Canada becomes a state, but Britain keeps New Ireland",
+      "text": "Loyalists settle between the Penobscot and the St. Croix.",
+      "at": [
+       44.39,
+       -68.8
+      ]
+     },
+     {
+      "t": 1821,
+      "title": "The Great Lakes country becomes Ontario",
+      "at": [
+       43.65,
+       -79.38
+      ]
+     },
+     {
+      "t": 1867,
+      "title": "The Dominion of Acadia",
+      "at": [
+       44.65,
+       -63.57
+      ]
+     }
+    ],
+    "colors": {
+     "Dominion of Acadia": "#d46b5a"
+    }
+   }
+  ]
+ }
+}

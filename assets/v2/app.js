@@ -9,6 +9,7 @@
 'use strict';
 
 const app = document.getElementById('app');
+const BETA = !!window.SITE_BETA;
 const state = { scenarios: null, ideas: null, stories: null, map: null, lastBase: null,
   ideasFilter: { q: '', group: 'era', sel: 'all' } };
 const cache = new Map();
@@ -97,8 +98,10 @@ function parseScenarioReadme(md) {
 async function loadScenarios() {
   if (state.scenarios) return state.scenarios;
   const md = await getText('README.md');
+  // The test page (beta.html sets SITE_BETA) also lists the scenarios in data/beta-scenarios.md, same table format.
+  const extra = BETA ? await getText('data/beta-scenarios.md').catch(() => '') : '';
   const list = [];
-  for (const row of md.split('\n')) {
+  for (const row of (md + '\n' + extra).split('\n')) {
     if (!/^\|\s*\[/.test(row)) continue;
     const cells = row.split('|').slice(1, -1).map(c => c.trim());
     const m = cells[0].match(/\[\*{0,2}(.+?)\*{0,2}\]\((?:\.\.\/)?(scenarios\/([^/)]+)[^)]*)\)/);
@@ -247,6 +250,7 @@ async function viewScenario(slug, file) {
     w && w.compare && ['@compare', 'Real vs. alt'],
     w && w.butterfly && ['@butterfly', 'Butterfly effect'],
     w && w.artifacts && ['@artifacts', 'Artifacts'],
+    BETA && w && w.threads && ['@threads', '🧵 Threads'],
     ['@script', '🎬 Script'],
   ].filter(Boolean);
   document.title = `${stripMd(title)} · Alternate History`;
@@ -257,7 +261,7 @@ async function viewScenario(slug, file) {
     ...(s.regions ? s.regions.split(/\s*,\s*/).filter(Boolean).map(r => `<span class="chip">${esc(r)}</span>`) : []),
   ].filter(Boolean).join('');
   const tabs = [`<a href="#/s/${slug}" class="${!file ? 'active' : ''}">Overview</a>`,
-    ...extras.map(([k, l]) => `<a href="#/s/${slug}/${k}" class="extra ${file === k ? 'active' : ''}">${l}</a>`),
+    ...extras.map(([k, l]) => `<a href="#/s/${slug}/${k}" class="extra ${(file || '').split('/')[0] === k ? 'active' : ''}">${l}</a>`),
     ...files.map(f => `<a href="#/s/${slug}/${encodeURI(f)}" class="${file === f ? 'active' : ''}">${esc(prettyFile(f))}</a>`)].join('');
   const prev = scen[idx - 1], next = scen[idx + 1];
 
@@ -279,7 +283,9 @@ async function viewScenario(slug, file) {
   if (file && file.startsWith('@')) {
     doc.className = 'world-view';
     app.querySelector('.scen-head').classList.add('compact');
-    if (file === '@map' && w && w.map) await renderWorldMap(doc, slug, w);
+    const [tab, sub] = file.split('/');
+    if (tab === '@map' && w && w.map) await renderWorldMap(doc, slug, w, BETA ? sub : null);
+    else if (tab === '@threads' && BETA && w && w.threads) renderThreads(doc, slug, w, s);
     else if (file === '@compare' && w && w.compare) renderCompare(doc, w);
     else if (file === '@butterfly' && w && w.butterfly) renderButterfly(doc, w);
     else if (file === '@artifacts' && w && w.artifacts) renderArtifacts(doc, w);
@@ -443,6 +449,52 @@ async function viewAtlas() {
     <p class="section-sub">Each scenario's map, timelines, artifacts and script come from one file, <code>world.json</code>, in its folder. See <a href="#/doc/templates/world-template.md">the world.json guide</a>.</p>`;
 }
 
+
+/* ---------- American Threads (test page only for now) ---------- */
+async function viewAmerica() {
+  const [scen, hub] = await Promise.all([loadScenarios(), getText('data/american-threads.json').then(JSON.parse)]);
+  document.title = 'American Threads · Alternate History';
+  const forks = scen.filter(s => hub.forks.includes(s.slug));
+  const nThreads = forks.reduce((n, s) => n + ((s.world && s.world.threads && s.world.threads.list) || []).length, 0);
+  const rows = new Map();
+  const row = y => { if (!rows.has(y)) rows.set(y, { y, real: [], forks: [] }); return rows.get(y); };
+  hub.spine.forEach(e => row(e.t).real.push(e));
+  forks.forEach(s => row(s.podYear).forks.push(s));
+  const sorted = [...rows.values()].sort((a, b) => a.y - b.y);
+  const forkCard = s => {
+    const th = (s.world && s.world.threads) || null;
+    const list = th ? th.list || [] : [];
+    const kids = (parent, depth) => list.filter(t => (t.from || 'main') === parent).map(t => `
+      <li style="--d:${depth}"><a href="#/s/${s.slug}/@threads/${t.id}"><b>${esc(yearLabel(t.year))}</b> ${esc(t.title)}</a></li>${kids(t.id, depth + 1)}`).join('');
+    return `<div class="am-fork">
+      <a class="am-fork-head" href="#/s/${s.slug}"><span class="eyebrow">${esc(yearLabel(s.podYear))} · alternate thread</span><h3>${esc(s.title)}</h3></a>
+      <p>${inline(s.premise)}</p>
+      ${list.length ? `<ul class="am-threads"><li class="main"><a href="#/s/${s.slug}/@threads"><b>Main</b> ${esc((th.main && th.main.title) || s.title)}</a></li>${kids('main', 1)}</ul>` : ''}
+      <div class="am-links">${s.world && s.world.map ? `<a href="#/s/${s.slug}/@map">🗺 Map</a>` : ''}${list.length ? `<a href="#/s/${s.slug}/@threads">🧵 ${list.length + 1} threads</a>` : ''}<a href="#/s/${s.slug}/@script">🎬 Script</a></div>
+    </div>`;
+  };
+  app.innerHTML = `
+    <section class="hero am-hero">
+      <div class="eyebrow">American Threads</div>
+      <h1>One American timeline,<br>${forks.length} ways it splits</h1>
+      <p>${esc(hub.intro)}</p>
+      <div class="stats">
+        <div class="stat"><b>${forks.length}</b><span>Alternate Americas</span></div>
+        <div class="stat"><b>${nThreads + forks.length}</b><span>Threads to follow</span></div>
+        <div class="stat"><b>${hub.spine.length}</b><span>Real turning points</span></div>
+      </div>
+    </section>
+    <div class="am-legend"><span><i class="real"></i>What really happened</span><span><i class="alt"></i>Where a timeline splits off</span></div>
+    <div class="am-spine">${sorted.map(r => `
+      <div class="am-row ${r.forks.length ? 'has-fork' : ''}">
+        <div class="am-year">${esc(yearLabel(r.y))}</div>
+        <div class="am-real">${r.real.map(e => `<div class="am-event"><h4>${esc(e.title)}</h4>${e.text ? `<p>${esc(e.text)}</p>` : ''}</div>`).join('') || '<div class="am-event quiet"></div>'}</div>
+        <div class="am-alt">${r.forks.map(forkCard).join('')}</div>
+      </div>`).join('')}
+    </div>
+    <p class="section-sub am-foot">${esc(hub.footer || '')}</p>`;
+}
+
 /* ---------- CSV + chart ---------- */
 function fmtLabel(v) {
   const m = String(v).match(/^(\d{4})-(\d{2})-(\d{2})$/);
@@ -522,6 +574,7 @@ async function route() {
     else if (section === 'ideas') await viewIdeas();
     else if (section === 'map') await viewMap();
     else if (section === 'atlas') await viewAtlas();
+    else if (section === 'america' && BETA) await viewAmerica();
     else if (section === 'doc') await viewDoc(parts.slice(1).join('/'));
     else app.innerHTML = '<div class="empty">Page not found. <a href="#/">Go home</a></div>';
   } catch (err) { viewError(err); }

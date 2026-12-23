@@ -1,0 +1,27 @@
+{
+ "intro": "Every alternate America on this site, hung off the real timeline at the moment it splits away. Follow a fork to its maps and scripts, or one of its threads to see it split again.",
+ "footer": "Inspired by the Timeline Explorer on the Alternate American Elections site. To add a fork, give a scenario a world.json with threads and add its folder name to data/american-threads.json.",
+ "forks": ["american-imperial-empire", "canada-joins-the-revolution", "napoleon-keeps-louisiana", "us-victory-war-of-1812", "mexico-keeps-the-southwest", "independent-deseret", "russia-stays-in-north-america", "reconstruction-endures", "roosevelt-wins-1912", "an-american-lost-in-paris", "nixon-wins-1960", "1986-usa-world-cup"],
+ "spine": [
+  {"t": 1763, "title": "Britain wins the Seven Years' War", "text": "France gives up Canada; the Proclamation Line angers the colonists."},
+  {"t": 1775, "title": "The Revolution begins", "text": "Lexington and Concord in April; the invasion of Canada in the fall."},
+  {"t": 1776, "title": "The Declaration of Independence"},
+  {"t": 1787, "title": "The Constitution is written in Philadelphia"},
+  {"t": 1803, "title": "The Louisiana Purchase", "text": "The country doubles in size for $15 million."},
+  {"t": 1812, "title": "The War of 1812", "text": "American invasions of Canada fail; the war ends in a draw."},
+  {"t": 1846, "title": "The Mexican–American War", "text": "Mexico gives up the Southwest in 1848, days after gold is found in California."},
+  {"t": 1857, "title": "The Utah War", "text": "It ends in 1858 with a pardon and a new governor."},
+  {"t": 1861, "title": "The Civil War", "text": "Four years and about 700,000 dead."},
+  {"t": 1867, "title": "The Alaska Purchase"},
+  {"t": 1877, "title": "Reconstruction ends", "text": "The Compromise of 1877 pulls the last troops out of the South."},
+  {"t": 1898, "title": "The Spanish–American War"},
+  {"t": 1912, "title": "The four-way election of 1912", "text": "Wilson wins as Roosevelt and Taft split the Republicans."},
+  {"t": 1917, "title": "The US enters the First World War"},
+  {"t": 1929, "title": "The Great Depression begins"},
+  {"t": 1941, "title": "Pearl Harbor"},
+  {"t": 1960, "title": "Kennedy beats Nixon", "text": "By about 9,000 votes in Illinois."},
+  {"t": 1969, "title": "Apollo 11 lands on the Moon"},
+  {"t": 1974, "title": "Nixon resigns"},
+  {"t": 2001, "title": "September 11"}
+ ]
+}

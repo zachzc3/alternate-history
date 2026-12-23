@@ -1,0 +1,553 @@
+{
+ "map": {
+  "title": "The Southwest, 1845–1910",
+  "kind": "Borders",
+  "times": [
+   1845,
+   1846,
+   1847,
+   1848,
+   1849,
+   1856,
+   1861,
+   1867,
+   1880,
+   1910
+  ],
+  "view": {
+   "center": [
+    33.5,
+    -108
+   ],
+   "zoom": 4
+  },
+  "bases": [
+   {
+    "from": 1845,
+    "file": "data/basemaps/world_1815.geojson",
+    "label": "real borders of 1815"
+   },
+   {
+    "from": 1880,
+    "file": "data/basemaps/world_1880.geojson",
+    "label": "real borders of 1880"
+   }
+  ],
+  "regions": "regions.geojson",
+  "merge": {
+   "Viceroyalty of New Spain": "Mexico",
+   "Spain": "Mexico",
+   "Florida (Spain)": "United States",
+   "United States of America": "United States",
+   "Canada": "British Empire",
+   "Mayas": "Mexico"
+  },
+  "colors": {
+   "United States": "#7ea0dc",
+   "Mexico": "#4fa36a",
+   "US-occupied": "#a9c0e6",
+   "British Empire": "#c8463d",
+   "Guatemala": "#c9b27a"
+  },
+  "changes": [
+   {
+    "t": 1845,
+    "view": "both",
+    "region": "texas",
+    "owner": "United States"
+   },
+   {
+    "t": 1845,
+    "regions": [
+     "california",
+     "great-basin",
+     "arizona",
+     "new-mexico",
+     "colorado-west"
+    ],
+    "owner": "Mexico"
+   },
+   {
+    "t": 1846,
+    "until": 1848,
+    "view": "both",
+    "regions": [
+     "california",
+     "new-mexico"
+    ],
+    "owner": "US-occupied"
+   },
+   {
+    "t": 1846,
+    "until": 1847,
+    "regions": [
+     "california",
+     "new-mexico"
+    ],
+    "owner": "US-occupied"
+   },
+   {
+    "t": 1847,
+    "regions": [
+     "california",
+     "new-mexico"
+    ],
+    "owner": "Mexico"
+   },
+   {
+    "t": 1848,
+    "view": "real",
+    "regions": [
+     "california",
+     "great-basin",
+     "arizona",
+     "new-mexico",
+     "colorado-west"
+    ],
+    "owner": "United States"
+   }
+  ],
+  "events": [
+   {
+    "t": 1845,
+    "title": "The US annexes Texas",
+    "text": "Mexico never recognized Texas independence, and war follows the next year.",
+    "at": [
+     30.27,
+     -97.74
+    ]
+   },
+   {
+    "t": 1846,
+    "title": "American troops take Santa Fe and California",
+    "at": [
+     35.69,
+     -105.94
+    ]
+   },
+   {
+    "t": 1847,
+    "title": "Santa Anna wins at Buena Vista",
+    "text": "On February 23 the second day goes the other way: Zachary Taylor's army breaks and retreats to Monterrey. The Whig House cuts off war funding, and a peace treaty gives the US Texas to the Rio Grande and nothing else.",
+    "at": [
+     25.36,
+     -101.04
+    ]
+   },
+   {
+    "t": 1848,
+    "title": "Gold at Sutter's Mill, in Mexican California",
+    "text": "James Marshall finds gold on January 24. It belongs to Mexico.",
+    "at": [
+     38.8,
+     -120.89
+    ]
+   },
+   {
+    "t": 1849,
+    "title": "The gold rush comes to Mexico",
+    "text": "About 90,000 forty-niners arrive, most of them Americans, with Mexican mining licenses.",
+    "at": [
+     37.77,
+     -122.42
+    ]
+   },
+   {
+    "t": 1856,
+    "title": "Mexico gives California home rule",
+    "text": "With Americans now a majority, Mexico City trades autonomy for loyalty and a share of the gold. (Suggested)",
+    "at": [
+     37.77,
+     -122.42
+    ]
+   },
+   {
+    "t": 1861,
+    "title": "California gold pays for Juárez's war",
+    "text": "When France invades Mexico, Benito Juárez's government holds out with Californian money.",
+    "at": [
+     19.43,
+     -99.13
+    ]
+   },
+   {
+    "t": 1867,
+    "title": "Juárez wins, and Mexico stretches to the Pacific",
+    "at": [
+     19.43,
+     -99.13
+    ]
+   },
+   {
+    "t": 1880,
+    "title": "A railroad from Mexico City to Los Angeles",
+    "text": "Mexico's second city is booming. (Suggested)",
+    "at": [
+     34.05,
+     -118.24
+    ]
+   },
+   {
+    "t": 1910,
+    "title": "The Mexican Revolution reaches Arizona",
+    "text": "Fighting spreads to the mining towns around Fénix, which we call Phoenix. (Suggested)",
+    "at": [
+     33.45,
+     -112.07
+    ]
+   }
+  ],
+  "realEvents": [
+   {
+    "t": 1846,
+    "title": "The Mexican–American War begins"
+   },
+   {
+    "t": 1847,
+    "title": "Taylor wins at Buena Vista, and Scott takes Mexico City"
+   },
+   {
+    "t": 1848,
+    "title": "Mexico gives up the Southwest",
+    "text": "The Treaty of Guadalupe Hidalgo hands over 55% of Mexico's territory for $15 million, nine days after gold is found in California."
+   },
+   {
+    "t": 1849,
+    "title": "The California gold rush"
+   },
+   {
+    "t": 1861,
+    "title": "France invades Mexico; the US Civil War begins"
+   },
+   {
+    "t": 1867,
+    "title": "Juárez executes Emperor Maximilian"
+   }
+  ],
+  "speed": 1400,
+  "note": "Regions follow modern state lines, so the borders are approximate."
+ },
+ "compare": {
+  "pod": 1847,
+  "podLabel": "Santa Anna wins the Battle of Buena Vista",
+  "rows": [
+   {
+    "t": 1845,
+    "same": true,
+    "text": "The United States annexes Texas."
+   },
+   {
+    "t": 1846,
+    "same": true,
+    "text": "War begins on the Rio Grande. American troops take Santa Fe and California."
+   },
+   {
+    "t": 1847,
+    "real": "February 23: Zachary Taylor narrowly beats Santa Anna at Buena Vista. Scott lands at Veracruz and takes Mexico City in September.",
+    "alt": "February 23: Santa Anna breaks Taylor's line at Buena Vista. Taylor retreats, the Whig House cuts off funding, and Polk makes peace.",
+    "key": true
+   },
+   {
+    "t": 1848,
+    "real": "The Treaty of Guadalupe Hidalgo gives the US California, New Mexico and more, nine days after gold is found at Sutter's Mill.",
+    "alt": "The peace gives the US only Texas to the Rio Grande. The gold at Sutter's Mill is Mexican.",
+    "key": true
+   },
+   {
+    "t": 1849,
+    "real": "The forty-niners rush into American California, which becomes a state in 1850.",
+    "alt": "The forty-niners rush into Mexican California with Mexican mining licenses."
+   },
+   {
+    "t": 1856,
+    "real": "Kansas bleeds over slavery.",
+    "alt": "Mexico gives California home rule to keep it. (Suggested)"
+   },
+   {
+    "t": 1861,
+    "real": "France invades Mexico while the US fights its Civil War.",
+    "alt": "France invades, and California's gold keeps Juárez's government alive."
+   },
+   {
+    "t": 1867,
+    "real": "Juárez defeats the French.",
+    "alt": "Juárez defeats the French, and Mexico runs from Texas to the Pacific.",
+    "key": true
+   },
+   {
+    "t": 2026,
+    "real": "California, Arizona and Nevada are US states. Phoenix is America's fifth-largest city.",
+    "alt": "Mexico has about 190 million people. Los Angeles is its second city, and Phoenix is Fénix, a desert city of Mexico. (Suggested)"
+   }
+  ]
+ },
+ "butterfly": {
+  "nodes": [
+   {
+    "id": "pod",
+    "year": 1847,
+    "title": "Santa Anna wins at Buena Vista",
+    "big": true
+   },
+   {
+    "id": "tay",
+    "parent": "pod",
+    "year": 1848,
+    "title": "No President Zachary Taylor",
+    "text": "The hero of Buena Vista is now its loser. The Whigs nominate Henry Clay again."
+   },
+   {
+    "id": "gold",
+    "parent": "pod",
+    "year": 1848,
+    "title": "The gold rush happens in Mexico"
+   },
+   {
+    "id": "rich",
+    "parent": "gold",
+    "year": 1861,
+    "title": "Californian gold funds Juárez against France"
+   },
+   {
+    "id": "strong",
+    "parent": "rich",
+    "year": 1880,
+    "title": "A richer, bigger Mexico"
+   },
+   {
+    "id": "slav",
+    "parent": "pod",
+    "year": 1850,
+    "title": "No fight over slavery in the Mexican Cession",
+    "text": "No Compromise of 1850 and no Fugitive Slave Act. The Civil War may come later. (Suggested)"
+   },
+   {
+    "id": "rail",
+    "parent": "pod",
+    "year": 1869,
+    "title": "The transcontinental railroad ends in Oregon",
+    "text": "The US route to the Pacific goes to Portland, not San Francisco."
+   },
+   {
+    "id": "tex",
+    "parent": "slav",
+    "year": 1861,
+    "title": "Texas is the US's only Southwestern state"
+   },
+   {
+    "id": "today",
+    "parent": "strong",
+    "year": 2026,
+    "title": "Los Angeles is Mexico's second city"
+   }
+  ]
+ },
+ "artifacts": {
+  "papers": [
+   {
+    "t": 1847,
+    "masthead": "El Siglo Diez y Nueve",
+    "city": "México",
+    "date": "Febrero de 1847",
+    "price": "Un real",
+    "headline": "¡Victoria en La Angostura!",
+    "deck": "General Santa Anna routs the invaders at Buena Vista; the Americans fall back on Monterrey",
+    "columns": [
+     {
+      "head": "La batalla",
+      "text": "After two days of fighting in the mountain pass south of Saltillo, the army of the Republic has broken the lines of General Taylor."
+     },
+     {
+      "head": "En Washington",
+      "text": "Reports from the United States say the opposition party in their Congress will refuse more money for the war."
+     }
+    ]
+   },
+   {
+    "t": 1849,
+    "masthead": "Alta California",
+    "city": "San Francisco, Mexico",
+    "date": "1849",
+    "price": "25 Cents",
+    "headline": "Gold! Under the Mexican Flag",
+    "deck": "Thousands of Americans arrive each week; the governor in Monterey issues mining licenses",
+    "columns": [
+     {
+      "head": "At the diggings",
+      "text": "A license costs twenty pesos a month, payable in gold dust. Most of the miners speak no Spanish, and the alcaldes speak little English."
+     }
+    ]
+   }
+  ],
+  "flags": [
+   {
+    "name": "Mexico",
+    "years": "1847",
+    "blurb": "The flag of the Mexican Republic, flying over San Francisco and Santa Fe.",
+    "bands": {
+     "dir": "v",
+     "colors": [
+      "#006847",
+      "#ffffff",
+      "#ce1126"
+     ]
+    },
+    "emblem": "🦅"
+   },
+   {
+    "name": "California Republic",
+    "years": "1856 (thread)",
+    "blurb": "The Bear Flag returns in the Republic of California thread.",
+    "field": "#ffffff",
+    "emblem": "🐻"
+   }
+  ],
+  "lists": [
+   {
+    "title": "The Southwest today",
+    "columns": [
+     "",
+     "Alternate",
+     "Real"
+    ],
+    "rows": [
+     [
+      "Los Angeles",
+      "Mexico's second city",
+      "America's second city"
+     ],
+     [
+      "Phoenix",
+      "**Fénix**, a desert city of Mexico (Suggested)",
+      "Capital of Arizona"
+     ],
+     [
+      "Las Vegas",
+      "A small Mexican ranching town (Suggested)",
+      "A casino city of 650,000"
+     ],
+     [
+      "Zachary Taylor",
+      "Loses at Buena Vista, never president",
+      "12th president"
+     ],
+     [
+      "Gold rush",
+      "In Mexico",
+      "In the US"
+     ]
+    ]
+   }
+  ]
+ },
+ "script": {
+  "title": "What if Mexico Kept the American Southwest?",
+  "hook": "Nine days. That's how close it was. Gold was found in California on January 24, 1848, and Mexico signed California away on February 2. So what if Mexico had won the war instead?",
+  "outro": "So the gold rush happens in Mexico, Los Angeles becomes Mexico's second city, and Arizona never joins the Union. Which thread next: an independent California Republic, or a Mexico that trades Arizona for American help against France?"
+ },
+ "threads": {
+  "main": {
+   "title": "Mexican California",
+   "summary": "Santa Anna wins at Buena Vista, the US gets only Texas, and the gold rush happens in Mexico.",
+   "outcome": "Mexico keeps everything from California to New Mexico, richer and much larger than in our timeline."
+  },
+  "list": [
+   {
+    "id": "california-republic",
+    "from": "main",
+    "year": 1856,
+    "title": "Republic of California",
+    "question": "What if the forty-niners rebelled against Mexico?",
+    "summary": "Instead of home rule, Mexico sends troops to collect the gold tax. American and Californio miners raise the Bear Flag again, and this time it stays up.",
+    "beats": [
+     {
+      "t": 1856,
+      "title": "The second Bear Flag Revolt",
+      "text": "San Francisco's vigilance committee becomes a revolutionary army."
+     },
+     {
+      "t": 1858,
+      "title": "Mexico gives up California",
+      "text": "It is fighting its own civil war, the Reform War."
+     },
+     {
+      "t": 1861,
+      "title": "California stays out of the Civil War",
+      "text": "It sells gold to both sides."
+     }
+    ],
+    "outcome": "An independent Republic of California on the Pacific, today a country of about 40 million.",
+    "changes": [
+     {
+      "t": 1856,
+      "region": "california",
+      "owner": "California Republic"
+     }
+    ],
+    "events": [
+     {
+      "t": 1856,
+      "title": "The Bear Flag goes up in San Francisco",
+      "at": [
+       37.77,
+       -122.42
+      ]
+     },
+     {
+      "t": 1861,
+      "title": "Neutral California sells gold to both sides",
+      "at": [
+       37.77,
+       -122.42
+      ]
+     }
+    ],
+    "colors": {
+     "California Republic": "#d9a441"
+    }
+   },
+   {
+    "id": "juarez-deal",
+    "from": "main",
+    "year": 1865,
+    "title": "The Juárez deal",
+    "question": "What if Mexico traded Arizona and New Mexico for American help against France?",
+    "summary": "In 1865 the US Army really did send 50,000 troops to the Rio Grande to pressure the French. Here they cross it, and a grateful Juárez cedes Arizona and New Mexico.",
+    "beats": [
+     {
+      "t": 1866,
+      "title": "Sheridan crosses the Rio Grande",
+      "text": "American troops help Juárez drive out the French."
+     },
+     {
+      "t": 1867,
+      "title": "The Treaty of Chihuahua",
+      "text": "Mexico cedes Arizona and New Mexico. California and the Great Basin stay Mexican. (Suggested)"
+     }
+    ],
+    "outcome": "Arizona and New Mexico are American, and California, Nevada and Utah stay Mexican.",
+    "changes": [
+     {
+      "t": 1867,
+      "regions": [
+       "arizona",
+       "new-mexico"
+      ],
+      "owner": "United States"
+     }
+    ],
+    "events": [
+     {
+      "t": 1867,
+      "title": "Mexico cedes Arizona and New Mexico",
+      "text": "Phoenix is founded as an American town the next year, as in our timeline.",
+      "at": [
+       33.45,
+       -112.07
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
