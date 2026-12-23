@@ -24,20 +24,12 @@
   "bases": [
    {
     "from": 1845,
-    "file": "data/basemaps/world_1815.geojson",
-    "label": "real borders of 1815"
-   },
-   {
-    "from": 1880,
     "file": "data/basemaps/world_1880.geojson",
-    "label": "real borders of 1880"
+    "label": "real borders of 1880, with the Southwest redrawn"
    }
   ],
   "regions": "regions.geojson",
   "merge": {
-   "Viceroyalty of New Spain": "Mexico",
-   "Spain": "Mexico",
-   "Florida (Spain)": "United States",
    "United States of America": "United States",
    "Canada": "British Empire",
    "Mayas": "Mexico"
@@ -58,6 +50,19 @@
    },
    {
     "t": 1845,
+    "regions": [
+     "california",
+     "great-basin",
+     "arizona",
+     "new-mexico",
+     "colorado-west"
+    ],
+    "owner": "Mexico"
+   },
+   {
+    "t": 1845,
+    "until": 1848,
+    "view": "real",
     "regions": [
      "california",
      "great-basin",
