@@ -113,7 +113,7 @@ function renderThreads(el, slug, w, s) {
         ${(t.beats || []).length ? `<ol class="th-beats">${t.beats.map(b => `<li><b>${esc(yearLabel(b.t))}</b><span><strong>${esc(b.title)}</strong>${b.text ? ` ${inline(b.text)}` : ''}</span></li>`).join('')}</ol>` : ''}
         ${t.outcome ? `<div class="th-out"><span class="eyebrow">Where this thread ends up</span>${inline(t.outcome)}</div>` : ''}
         ${w.map ? `<a class="btn ghost small" href="#/s/${slug}/@map/${t.id}">🗺 Watch this thread on the map</a>` : ''}
-      </div></div>${list.filter(k => k.from === t.id).map(k => node(k, depth + 1)).join('')}`;
+      </div></div>${list.filter(k => k.from === t.id).sort((x, y) => x.year - y.year).map(k => node(k, depth + 1)).join('')}`;
   };
   const mainEv = ((w.map && w.map.events) || []).slice(0, 6);
   el.innerHTML = `<div class="th-wrap">
@@ -129,7 +129,7 @@ function renderThreads(el, slug, w, s) {
           ${main.outcome ? `<div class="th-out"><span class="eyebrow">Where this thread ends up</span>${inline(main.outcome)}</div>` : ''}
           ${w.map ? `<a class="btn ghost small" href="#/s/${slug}/@map">🗺 Watch the main thread</a>` : ''}
         </div></div>
-      ${list.filter(t => !t.from || t.from === 'main').map(t => node(t, 1)).join('')}
+      ${list.filter(t => !t.from || t.from === 'main').sort((x, y) => x.year - y.year).map(t => node(t, 1)).join('')}
     </div></div>`;
   if (pick) { const n = el.querySelector('#th-' + CSS.escape(pick)); if (n) setTimeout(() => n.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80); }
 }
