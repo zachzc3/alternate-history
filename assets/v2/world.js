@@ -151,7 +151,7 @@ async function renderWorldMap(el, slug, w, threadId) {
         <div><div class="eyebrow">${esc(m.title || 'The map')}</div><div class="wm-year" id="wmYear"></div></div>
         <div class="seg" id="wmView"><button data-v="alt" class="active">Alternate</button><button data-v="real">Real history</button><button data-v="split">Split</button></div>
       </div>
-      ${window.SITE_BETA && w.threads && (w.threads.list || []).length ? `<div class="wm-threads"><span class="eyebrow">Thread</span>
+      ${w.threads && (w.threads.list || []).length ? `<div class="wm-threads"><span class="eyebrow">Thread</span>
         <a href="#/s/${slug}/@map" class="${th ? '' : 'active'}">Main</a>${w.threads.list.map(t => `<a href="#/s/${slug}/@map/${t.id}" class="${th && th.id === t.id ? 'active' : ''}">${esc(t.title)}</a>`).join('')}
         <a class="wm-threads-all" href="#/s/${slug}/@threads">About threads</a></div>
         ${th ? `<div class="wm-thread-note">Following <b>${esc(th.title)}</b>: the timeline splits again in ${esc(yearLabel(th.year))}. ${inline(th.question || '')}</div>` : ''}` : ''}
@@ -624,7 +624,7 @@ async function renderScript(el, s, w, readme) {
       L.push(`So one change ${pod != null ? `in ${yearLabel(pod)} ` : ''}set off a chain reaction:`);
       leaves.slice(0, 4).forEach(l => L.push(`- ${chain(l.id).join(' → ')}`));
     }
-    const thl = (window.SITE_BETA && w && w.threads && w.threads.list) || [];
+    const thl = (w && w.threads && w.threads.list) || [];
     if (thl.length) {
       L.push(`## Other ways it could have gone`);
       L.push(`And this is just one thread. Change one more thing and the timeline splits again:`);

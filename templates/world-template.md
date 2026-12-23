@@ -9,7 +9,7 @@ Each scenario can have a `world.json` file next to its `README.md`. It adds thes
 | Butterfly effect | `butterfly` | A tree of knock-on effects from the point of divergence |
 | Artifacts | `artifacts` | Newspaper front pages, flags and lists (leaders, winners…) |
 | 🎬 Script | `script` + everything above | A narrated YouTube script with map cues, a 60-second Short, a teleprompter |
-| 🧵 Threads | `threads` | Branches off the alternate timeline, each with its own map (test page only for now) |
+| 🧵 Threads | `threads` | Branches off the alternate timeline, each with its own map |
 
 Every part is optional. The Script tab works even without `world.json`: it builds a script from the scenario's timeline files.
 Look at `scenarios/us-victory-war-of-1812/world.json` for a complete example.

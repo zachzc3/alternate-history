@@ -250,7 +250,7 @@ async function viewScenario(slug, file) {
     w && w.compare && ['@compare', 'Real vs. alt'],
     w && w.butterfly && ['@butterfly', 'Butterfly effect'],
     w && w.artifacts && ['@artifacts', 'Artifacts'],
-    BETA && w && w.threads && ['@threads', '🧵 Threads'],
+    w && w.threads && ['@threads', '🧵 Threads'],
     ['@script', '🎬 Script'],
   ].filter(Boolean);
   document.title = `${stripMd(title)} · Alternate History`;
@@ -284,8 +284,8 @@ async function viewScenario(slug, file) {
     doc.className = 'world-view';
     app.querySelector('.scen-head').classList.add('compact');
     const [tab, sub] = file.split('/');
-    if (tab === '@map' && w && w.map) await renderWorldMap(doc, slug, w, BETA ? sub : null);
-    else if (tab === '@threads' && BETA && w && w.threads) renderThreads(doc, slug, w, s);
+    if (tab === '@map' && w && w.map) await renderWorldMap(doc, slug, w, sub);
+    else if (tab === '@threads' && w && w.threads) renderThreads(doc, slug, w, s);
     else if (file === '@compare' && w && w.compare) renderCompare(doc, w);
     else if (file === '@butterfly' && w && w.butterfly) renderButterfly(doc, w);
     else if (file === '@artifacts' && w && w.artifacts) renderArtifacts(doc, w);
@@ -450,7 +450,7 @@ async function viewAtlas() {
 }
 
 
-/* ---------- American Threads (test page only for now) ---------- */
+/* ---------- American Threads ---------- */
 async function viewAmerica() {
   const [scen, hub] = await Promise.all([loadScenarios(), getText('data/american-threads.json').then(JSON.parse)]);
   document.title = 'American Threads · Alternate History';
@@ -574,7 +574,7 @@ async function route() {
     else if (section === 'ideas') await viewIdeas();
     else if (section === 'map') await viewMap();
     else if (section === 'atlas') await viewAtlas();
-    else if (section === 'america' && BETA) await viewAmerica();
+    else if (section === 'america') await viewAmerica();
     else if (section === 'doc') await viewDoc(parts.slice(1).join('/'));
     else app.innerHTML = '<div class="empty">Page not found. <a href="#/">Go home</a></div>';
   } catch (err) { viewError(err); }
